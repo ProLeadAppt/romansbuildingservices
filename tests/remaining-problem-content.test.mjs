@@ -35,7 +35,7 @@ const identities = {
   "rising-damp": {
     "name": "Rising Damp",
     "slug": "rising-damp",
-    "metaTitle": "Sydney Rising Damp | Signs, Causes & Fix | Romans",
+    "metaTitle": "Rising Damp Sydney | Signs, Causes & Repair | Romans",
     "urgency": "medium",
     "relatedServices": [
       {

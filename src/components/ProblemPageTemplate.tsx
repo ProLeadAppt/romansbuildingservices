@@ -32,6 +32,8 @@ export interface ProblemFAQ {
 
 export interface ProblemPageProps {
   name: string;
+  /** Visible page heading. Defaults to name so breadcrumbs, cards and area pages stay short. */
+  h1?: string;
   slug: string;
   metaTitle: string;
   metaDescription: string;
@@ -169,6 +171,7 @@ const buildProblemSchema = (props: ProblemPageProps) => {
 export const ProblemPageTemplate = (props: ProblemPageProps) => {
   const {
     name,
+    h1,
     slug,
     metaTitle,
     metaDescription,
@@ -246,7 +249,7 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
           </div>
           <h1
             className="font-heading text-4xl md:text-5xl text-white mb-4">
-            {name}
+            {h1 ?? name}
           </h1>
           <p
             className="font-body text-white/80 max-w-2xl mx-auto text-lg">
