@@ -1,3 +1,4 @@
+import { pageDates } from '@/data/pageDates';
 import { toCanonicalPageUrl } from '@/lib/seoUrls';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2, Phone } from 'lucide-react';
@@ -24,12 +25,23 @@ const steps = [
   },
 ];
 
+const articleDates = pageDates('learn/repointing-signs');
+
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   headline: 'Signs You Need Repointing in Sydney | Romans',
   description: 'How to spot failed mortar before the wall gets worse. A plain-English guide to the signs you need repointing on Sydney brick and stone walls.',
   url: toCanonicalPageUrl('https://romansbuildingservices.com/learn/repointing-signs'),
+  datePublished: articleDates.datePublished,
+  dateModified: articleDates.dateModified,
+  inLanguage: 'en-AU',
+  image: {
+    '@type': 'ImageObject',
+    url: 'https://romansbuildingservices.com/og-image.png',
+    width: 1200,
+    height: 630,
+  },
   mainEntityOfPage: {
     '@type': 'WebPage',
     '@id': toCanonicalPageUrl('https://romansbuildingservices.com/learn/repointing-signs'),
@@ -46,7 +58,12 @@ const articleSchema = {
   publisher: {
     '@type': 'Organization',
     name: 'Romans Building Services',
-    logo: { '@type': 'ImageObject', url: 'https://romansbuildingservices.com/og-image.png' },
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://romansbuildingservices.com/lovable-uploads/03e057ec-f76b-425e-99fd-289e0c734fa3.webp',
+      width: 525,
+      height: 370,
+    },
   },
   about: [
     { '@type': 'Thing', name: 'Repointing' },

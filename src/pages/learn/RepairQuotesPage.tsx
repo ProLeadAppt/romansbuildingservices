@@ -12,7 +12,23 @@ const articleSchema = {
  url: 'https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/',
  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/' },
  author: { '@type': 'Organization', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },
- publisher: { '@type': 'Organization', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },
+ publisher: {
+  '@type': 'Organization',
+  name: 'Romans Building Services',
+  url: 'https://romansbuildingservices.com',
+  logo: {
+   '@type': 'ImageObject',
+   url: 'https://romansbuildingservices.com/lovable-uploads/03e057ec-f76b-425e-99fd-289e0c734fa3.webp',
+   width: 525,
+   height: 370,
+  },
+ },
+ image: {
+  '@type': 'ImageObject',
+  url: 'https://romansbuildingservices.com/og-image.png',
+  width: 1200,
+  height: 630,
+ },
  inLanguage: 'en-AU',
 };
 

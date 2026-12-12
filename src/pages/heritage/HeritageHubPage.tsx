@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronRight, Phone, Calendar } from 'lucide-react';
 import { SEOHead } from '@/components/SEOHead';
-import { CollectionPageSchema, FAQSchema } from '@/components/LocalSEO/StructuredData';
+import { CollectionPageSchema, FAQSchema, buildArticleSchema } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import { getAllHeritageEras } from '@/data/heritage';
 
@@ -49,6 +49,12 @@ const HeritageHubPage = () => {
         title="Heritage Building Restoration Sydney: Era Guide | Romans"
         description="Explore Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages."
         canonical="/heritage"
+        schemaJson={buildArticleSchema({
+          headline: 'Heritage Building Restoration Sydney: Era Guide | Romans',
+          description: 'Explore Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages.',
+          url: '/heritage',
+          dateKey: 'heritage',
+        })}
       />
       <BreadcrumbSchema items={breadcrumbs} />
       <CollectionPageSchema
@@ -57,7 +63,7 @@ const HeritageHubPage = () => {
         url={`${SITE_URL}/heritage`}
         items={eras.map((e) => ({ name: e.name, url: `${SITE_URL}/heritage/${e.slug}`, description: e.heroTagline }))}
       />
-      <FAQSchema faqs={heritageFaqs} />
+      <FAQSchema faqs={heritageFaqs} url="/heritage" />
 
       <nav className="bg-stone-50 border-b border-stone-200">
         <div className="container mx-auto px-4 py-3">

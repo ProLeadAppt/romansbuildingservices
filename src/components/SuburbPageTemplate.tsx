@@ -88,7 +88,7 @@ export const SuburbPageTemplate = ({
         description={metaDescription}
         url={fullUrl}
       />
-      {faqs.length> 0 && <FAQSchema faqs={faqs} />}
+      {faqs.length> 0 && <FAQSchema faqs={faqs} url={fullUrl} />}
       <BreadcrumbSchema
         items={[
           { label: 'Areas', href: '/areas' },

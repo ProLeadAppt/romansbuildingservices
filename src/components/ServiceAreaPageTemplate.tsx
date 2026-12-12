@@ -52,7 +52,7 @@ export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPag
         description={metaDescription}
         url={canonicalUrl}
       />
-      <FAQSchema faqs={localFaqs} />
+      <FAQSchema faqs={localFaqs} url={canonicalUrl} />
 
       {/* Breadcrumb strip */}
       <nav aria-label="Breadcrumb" className="bg-stone-50 border-b border-stone-200 pt-20">

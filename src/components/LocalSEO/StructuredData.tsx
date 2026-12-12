@@ -1,3 +1,4 @@
+import { pageDates } from '@/data/pageDates';
 import { toCanonicalPageUrl, toAbsoluteMediaUrl } from '@/lib/seoUrls';
 
 // Business information constants for NAP consistency
@@ -107,6 +108,14 @@ const localBusinessSchema: SchemaObject = {
   email: BUSINESS_INFO.email,
   foundingDate: BUSINESS_INFO.foundingDate,
   priceRange: "$$",
+  taxID: BUSINESS_INFO.abn,
+  identifier: {
+    "@type": "PropertyValue",
+    name: "Australian Business Number",
+    value: BUSINESS_INFO.abn,
+    propertyID: "ABN"
+  },
+  hasMap: "https://maps.app.goo.gl/UpfsPkQJJpw5avzw6",
   // Service-area business: no public street address or home coordinates.
   areaServed: BUSINESS_INFO.areaServed.map((area) => ({
     "@type": "Place",
@@ -165,8 +174,20 @@ const organizationSchema: SchemaObject = {
     width: 525,
     height: 370
   },
+  telephone: BUSINESS_INFO.telephone,
+  email: BUSINESS_INFO.email,
+  taxID: BUSINESS_INFO.abn,
+  hasMap: "https://maps.app.goo.gl/UpfsPkQJJpw5avzw6",
   sameAs: BUSINESS_INFO.sameAs,
   foundingDate: BUSINESS_INFO.foundingDate,
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: BUSINESS_INFO.telephone,
+    email: BUSINESS_INFO.email,
+    contactType: "customer service",
+    availableLanguage: "English",
+    areaServed: "AU"
+  },
   founder: {
     "@type": "Person",
     name: BUSINESS_INFO.founder.name
@@ -200,36 +221,69 @@ export const LocalBusinessSchema = () => (
 );
 
 // ---------- Service (used on every service page via template) ----------
+const BUSINESS_LOGO = {
+  "@type": "ImageObject",
+  url: BUSINESS_INFO.logo,
+  width: 525,
+  height: 370
+};
+
+const DEFAULT_ARTICLE_IMAGE = {
+  "@type": "ImageObject",
+  url: `${BUSINESS_INFO.website}/og-image.png`,
+  width: 1200,
+  height: 630
+};
+
+// Shared provider facts already published for the business. No street address,
+// coordinates, opening hours, reviews or prices are added here.
+const serviceProvider: SchemaObject = {
+  "@type": "LocalBusiness",
+  "@id": BUSINESS_ID,
+  name: BUSINESS_INFO.name,
+  telephone: BUSINESS_INFO.telephone,
+  email: BUSINESS_INFO.email,
+  url: toCanonicalPageUrl(BUSINESS_INFO.website),
+  priceRange: "$$",
+  taxID: BUSINESS_INFO.abn,
+  foundingDate: BUSINESS_INFO.foundingDate,
+  image: [BUSINESS_INFO.images.main, BUSINESS_INFO.images.masonry, BUSINESS_INFO.images.heritage],
+  logo: BUSINESS_LOGO,
+  sameAs: BUSINESS_INFO.sameAs
+};
+
 export const ServiceSchema = ({
   service,
   description,
-  url
+  url,
+  image
 }: {
   service: string;
   description?: string;
   url?: string;
+  image?: string;
 }) => {
+  const pageUrl = toCanonicalPageUrl(url || BUSINESS_INFO.website);
   const schema: SchemaObject = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: service,
     serviceType: service,
     ...(description ? { description } : {}),
-    ...(url ? { url: toCanonicalPageUrl(url) } : {}),
-    provider: {
-      "@type": "LocalBusiness",
-      "@id": BUSINESS_ID,
-      name: BUSINESS_INFO.name,
-      telephone: BUSINESS_INFO.telephone,
-      url: toCanonicalPageUrl(BUSINESS_INFO.website)
+    url: pageUrl,
+    image: image ? toAbsoluteMediaUrl(image) : BUSINESS_INFO.images.main,
+    brand: {
+      "@type": "Brand",
+      name: BUSINESS_INFO.name
     },
+    provider: serviceProvider,
     areaServed: BUSINESS_INFO.areaServed.map((area) => ({
       "@type": "Place",
       name: area
     })),
     availableChannel: {
       "@type": "ServiceChannel",
-      serviceUrl: toCanonicalPageUrl(url || BUSINESS_INFO.website),
+      serviceUrl: pageUrl,
       servicePhone: {
         "@type": "ContactPoint",
         telephone: BUSINESS_INFO.telephone,
@@ -237,19 +291,7 @@ export const ServiceSchema = ({
       },
       availableLanguage: "en-AU"
     },
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: `${service} in Sydney`,
-      itemListElement: [
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: service
-          }
-        }
-      ]
-    }
+    slogan: "Masonry. Restoration. Remedial."
   };
 
   return <SchemaScript schema={schema} />;
@@ -257,14 +299,19 @@ export const ServiceSchema = ({
 
 // ---------- FAQ (used anywhere we have Q&A) ----------
 export const FAQSchema = ({
-  faqs
+  faqs,
+  url
 }: {
   faqs: Array<{ question: string; answer: string }>;
+  url?: string;
 }) => {
   if (!faqs || faqs.length === 0) return null;
   const schema: SchemaObject = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    inLanguage: "en-AU",
+    ...(url ? { url: toCanonicalPageUrl(url) } : {}),
+    publisher: { "@id": ORG_ID },
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
       name: faq.question,
@@ -275,6 +322,69 @@ export const FAQSchema = ({
     }))
   };
   return <SchemaScript schema={schema} />;
+};
+
+export const buildArticleSchema = ({
+  headline,
+  description,
+  url,
+  dateKey,
+  image,
+  about,
+  isPartOf,
+  mentions
+}: {
+  headline: string;
+  description: string;
+  url: string;
+  dateKey: string;
+  image?: { url: string; width?: number; height?: number; caption?: string };
+  about?: unknown;
+  isPartOf?: SchemaObject;
+  mentions?: unknown;
+}) => {
+  const dates = pageDates(dateKey);
+  const pageUrl = toCanonicalPageUrl(url);
+  const imageObject: SchemaObject = image
+    ? {
+        "@type": "ImageObject",
+        url: image.url.startsWith("http") ? image.url : toAbsoluteMediaUrl(image.url),
+        ...(image.width ? { width: image.width } : {}),
+        ...(image.height ? { height: image.height } : {}),
+        ...(image.caption ? { caption: image.caption } : {})
+      }
+    : DEFAULT_ARTICLE_IMAGE;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline,
+    description,
+    image: imageObject,
+    datePublished: dates.datePublished,
+    dateModified: dates.dateModified,
+    inLanguage: "en-AU",
+    url: pageUrl,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": pageUrl
+    },
+    author: {
+      "@type": "Organization",
+      "@id": ORG_ID,
+      name: BUSINESS_INFO.name,
+      url: toCanonicalPageUrl(BUSINESS_INFO.website)
+    },
+    publisher: {
+      "@type": "Organization",
+      name: BUSINESS_INFO.name,
+      url: toCanonicalPageUrl(BUSINESS_INFO.website),
+      logo: BUSINESS_LOGO
+    },
+    ...(about ? { about } : {}),
+    ...(mentions ? { mentions } : {}),
+    ...(isPartOf ? { isPartOf } : {})
+  };
 };
 
 // ---------- Place (for area pages — tells Google this page is about a place) ----------

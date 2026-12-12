@@ -1,12 +1,10 @@
 import { Link } from 'react-router-dom';
 import { CheckCircle, ChevronRight, Phone, ArrowRight, Calendar } from 'lucide-react';
 import { SEOHead } from '@/components/SEOHead';
-import { FAQSchema } from '@/components/LocalSEO/StructuredData';
+import { FAQSchema, buildArticleSchema } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import type { HeritageEraData } from '@/data/heritage';
 import { toCanonicalPageUrl } from '@/lib/seoUrls';
-
-const SITE_URL = 'https://romansbuildingservices.com';
 
 export const HeritageEraPageTemplate = ({ data }: { data: HeritageEraData }) => {
   const canonicalUrl = toCanonicalPageUrl(`/heritage/${data.slug}`);
@@ -17,26 +15,19 @@ export const HeritageEraPageTemplate = ({ data }: { data: HeritageEraData }) => 
     { label: data.name, href: `/heritage/${data.slug}` },
   ];
 
-  const articleSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
+  const articleSchema = buildArticleSchema({
     headline: data.metaTitle,
     description: data.metaDescription,
     url: canonicalUrl,
-    author: { '@type': 'Organization', name: 'Romans Building Services' },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Romans Building Services',
-      logo: { '@type': 'ImageObject', url: `${SITE_URL}/og-image.png` },
-    },
+    dateKey: `heritage/${data.slug}`,
     about: { '@type': 'Thing', name: data.name },
-  };
+  });
 
   return (
     <>
       <SEOHead title={data.metaTitle} description={data.metaDescription} canonical={canonicalUrl} schemaJson={articleSchema} />
       <BreadcrumbSchema items={breadcrumbs} />
-      <FAQSchema faqs={data.faqs} />
+      <FAQSchema faqs={data.faqs} url={canonicalUrl} />
 
       {/* Breadcrumb strip */}
       <nav aria-label="Breadcrumb" className="bg-stone-50 border-b border-stone-200 pt-20">
