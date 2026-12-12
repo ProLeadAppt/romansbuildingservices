@@ -4,6 +4,7 @@ const blockedThirdParties = [
   'googletagmanager.com',
   'google-analytics.com',
   'clarity.ms',
+  'analytics.ahrefs.com',
   'searchatlas.com',
   'fonts.googleapis.com',
   'fonts.gstatic.com',
