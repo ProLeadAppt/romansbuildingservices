@@ -58,6 +58,8 @@ const serviceToQuoteType = (title: string): QuoteService => {
 
 interface ServicePageProps {
   title: string;
+  /** Visible page heading. Defaults to title so cards and generated sentences stay short. */
+  h1?: string;
   metaTitle: string;
   metaDescription: string;
   heroImage: string;
@@ -75,6 +77,7 @@ interface ServicePageProps {
 
 export const ServicePageTemplate = ({
   title,
+  h1,
   metaTitle,
   metaDescription,
   heroImage,
@@ -235,7 +238,7 @@ export const ServicePageTemplate = ({
             </Link>
           )}
           <h1 className="font-heading text-4xl md:text-5xl text-white text-shadow-strong">
-            {title}
+            {h1 ?? title}
           </h1>
         </div>
       </section>

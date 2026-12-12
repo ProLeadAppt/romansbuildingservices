@@ -8,8 +8,9 @@ const PierBeamPage = () => {
   return (
     <ServicePageTemplate
       title="Pier & Beam Foundation Work"
-      metaTitle="Sydney Pier & Beam Foundation | Romans"
-      metaDescription="Sydney pier and beam repair enquiries. Subfloor assessment, support repairs, timber selection and carefully planned floor reinstatement."
+      h1="Pier and Beam Foundation Repair in Sydney"
+      metaTitle="Pier & Beam Foundation Repair Sydney | Romans"
+      metaDescription="Pier and beam foundation repair in Sydney. We inspect subfloors, piers, bearers and joists, then plan support repairs and floor reinstatement. Get a quote."
       heroImage="/gallery/thumbs/romansstone_1569273163_2139540821744323162_2394650725.webp"
       parentService={{ title: 'Foundation Repairs', href: '/services/foundation-repairs' }}
       siblingServices={siblings}
@@ -19,7 +20,7 @@ const PierBeamPage = () => {
         { label: 'Pier & Beam Foundation Work', href: '' },
       ]}
       intro={[
-        "Raised timber floors rely on a connected system of foundations, piers, bearers, joists and bracing. Deterioration or movement in one part can affect the floor above. Sloping or springy floors, new gaps and sticking doors are reasons for assessment, but do not establish which component needs repair.",
+        "Pier and beam foundation repair looks at the connected system under a raised timber floor: foundations, piers, bearers, joists and bracing. Deterioration or movement in one part can affect the floor above. Sloping or springy floors, new gaps and sticking doors are reasons for assessment, but do not establish which component needs repair.",
         "A subfloor assessment should consider moisture, drainage, ventilation, timber condition, pests, connections and ground support. Restricted spaces can contain electrical, structural and other hazards. Do not crawl beneath a suspect floor or try to jack it up to investigate.",
         "Contact Romans to discuss pier, bearer and joist repair requirements. The agreed scope should identify structural design, any pest or plumbing specialists, access arrangements and the extent of floor reinstatement. Restumping and re-levelling need a planned support sequence; a level finish cannot be promised before the building’s condition is understood."
       ]}

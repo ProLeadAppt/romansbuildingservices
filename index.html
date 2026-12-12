@@ -109,6 +109,19 @@
           y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       })(window, document, "clarity", "script", "t6v9xkgrej");
     </script>
+
+    <!-- Ahrefs Web Analytics. Inject the provider tag only on the production hosts. -->
+    <script id="ahrefs-analytics-loader">
+      (function () {
+        var host = window.location.hostname;
+        if (host !== 'romansbuildingservices.com' && host !== 'www.romansbuildingservices.com') return;
+        var script = document.createElement('script');
+        script.src = 'https://analytics.ahrefs.com/analytics.js';
+        script.setAttribute('data-key', 'xaIHiWf2qxBmkb2AZZlK2g');
+        script.async = true;
+        document.head.appendChild(script);
+      })();
+    </script>
     <!-- Metadata and image descriptions are maintained in the reviewed site source.
          Do not load third-party scripts that rewrite this content at runtime. -->
   </head>

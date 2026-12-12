@@ -267,9 +267,10 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   },
   "rising-damp": {
     "name": "Rising Damp",
+    "h1": "Rising Damp Repair in Sydney",
     "slug": "rising-damp",
-    "metaTitle": "Sydney Rising Damp | Signs, Causes & Fix | Romans",
-    "metaDescription": "Damp at the base of a wall can have several causes. Learn what to investigate before choosing damp-course work or replacing finishes.",
+    "metaTitle": "Rising Damp Sydney | Signs, Causes & Repair | Romans",
+    "metaDescription": "Rising damp in Sydney brick and sandstone walls? We find the moisture source first, then plan the right repair, from drainage to damp-course work. Ask us.",
     "heroTagline": "Find the moisture source before covering the stain or choosing a damp treatment.",
     "quickAnswer": "Rising damp describes ground moisture moving into masonry. Staining, salts and damaged finishes near floor level can also have other causes, including leaks and condensation. Investigation should establish the moisture source and condition of the wall before deciding whether damp-course, drainage or finishing work is suitable.",
     "whatItIs": [

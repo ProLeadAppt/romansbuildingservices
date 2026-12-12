@@ -63,6 +63,7 @@ test('prerender output does not serialize runtime-injected scripts or lazy modul
     const html = fs.readFileSync(htmlFile, 'utf8');
     assert.doesNotMatch(html, /<link\b[^>]*rel="modulepreload"[^>]*as="script"[^>]*>/i, htmlFile);
     assert.doesNotMatch(html, /<script\b[^>]*src="https:\/\/www\.clarity\.ms\/tag\//i, htmlFile);
+    assert.doesNotMatch(html, /<script\b[^>]*src="https:\/\/analytics\.ahrefs\.com\/analytics\.js"/i, htmlFile);
     assert.doesNotMatch(html, /<script\b[^>]*id="sa-dynamic-optimization-loader"/i, htmlFile);
     assert.doesNotMatch(html, /<style\b[^>]*>[\s\S]*?data-sonner-toaster[\s\S]*?<\/style>/i, htmlFile);
   }

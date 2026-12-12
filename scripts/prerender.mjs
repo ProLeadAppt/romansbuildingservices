@@ -128,7 +128,7 @@ async function prerenderRoute(browser, route, port, outputPath = null) {
     const url = req.url();
     const type = req.resourceType();
     if (['image', 'media', 'font'].includes(type)) return;
-    if (url.includes('googletagmanager.com') || url.includes('google-analytics.com') || url.includes('clarity.ms') || url.includes('searchatlas.com')) return;
+    if (url.includes('googletagmanager.com') || url.includes('google-analytics.com') || url.includes('clarity.ms') || url.includes('analytics.ahrefs.com') || url.includes('searchatlas.com')) return;
     if (url.startsWith('http://127.0.0.1')) {
       errors.push(`requestfailed ${url} (${req.failure()?.errorText})`);
     }
@@ -147,6 +147,7 @@ async function prerenderRoute(browser, route, port, outputPath = null) {
         url.includes('googletagmanager.com') ||
         url.includes('google-analytics.com') ||
         url.includes('clarity.ms') ||
+        url.includes('analytics.ahrefs.com') ||
         url.includes('leadconnector') ||
         url.includes('fonts.googleapis.com') ||
         url.includes('fonts.gstatic.com') ||
@@ -284,6 +285,7 @@ function stripRuntimeCaptureArtifacts(html) {
     // Clarity's inline bootstrap recreates its runtime tag after hydration.
     // Also discard any legacy SEO rewrite loader captured in an older build.
     .replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/www\.clarity\.ms\/tag\/)[^>]*><\/script>/gi, '')
+    .replace(/<script\b(?=[^>]*\bsrc=["']https:\/\/analytics\.ahrefs\.com\/analytics\.js["'])[^>]*><\/script>/gi, '')
     .replace(/<script\b(?=[^>]*\bid=["']sa-dynamic-optimization-loader["'])[^>]*><\/script>/gi, '')
     // Sonner injects this stylesheet at runtime. Capturing it adds tens of
     // kilobytes to every HTML document and it is injected again on hydration.
