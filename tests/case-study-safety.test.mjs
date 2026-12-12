@@ -88,7 +88,16 @@ for (const cs of caseStudies) {
     assert.equal(doc.querySelectorAll('h1').length, 1);
     assert.equal(doc.querySelector('link[rel="canonical"]').href, `${production}${route}`);
     assert.equal(schemas.find(s => s['@type'] === 'WebPage').url, `${production}${route}`);
-    assert.ok(schemas.every(s => !s.contentLocation && !s.datePublished));
+    const article = schemas.find(s => s['@type'] === 'Article');
+    assert.equal(article.headline, cs.metaTitle);
+    assert.equal(article.author.name, 'Romans Building Services');
+    assert.equal(article.publisher.name, 'Romans Building Services');
+    assert.equal(article.mainEntityOfPage['@id'], `${production}${route}`);
+    assert.match(article.datePublished, /^\d{4}-\d{2}-\d{2}$/);
+    assert.match(article.dateModified, /^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(article.image.url, `${production}/og-image.png`);
+    assert.ok(schemas.every(s => !s.contentLocation));
+    assert.ok(schemas.filter(s => s['@type'] !== 'Article').every(s => !s.datePublished && !s.dateModified));
     assert.equal(doc.querySelectorAll('img').length, 0);
     assert.match(doc.body.textContent, /not a completed-project record/);
     assert.doesNotMatch(doc.body.textContent, /weeks on site|Completed 202|What the client got|38%|signed off the work/);

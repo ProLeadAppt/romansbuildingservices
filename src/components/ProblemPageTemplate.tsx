@@ -9,7 +9,7 @@ import {
   Clock,
   MapPin,
 } from 'lucide-react';
-import { FAQSchema } from '@/components/LocalSEO/StructuredData';
+import { FAQSchema, buildArticleSchema } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import { RelatedLinksBlock } from '@/components/RelatedLinksBlock';
 import { getAreasForProblem } from '@/data/areas';
@@ -49,8 +49,6 @@ export interface ProblemPageProps {
   faqs: ProblemFAQ[];
   relatedServices: RelatedService[];
 }
-
-const SITE_URL = 'https://romansbuildingservices.com';
 
 const urgencyBadge: Record<UrgencyLevel, { label: string; classes: string }> = {
   low: {
@@ -138,32 +136,13 @@ const buildProblemSchema = (props: ProblemPageProps) => {
   const entities = PROBLEM_ENTITY_MAP[props.slug] ?? [];
   const aboutRefs = entities.map((e) => ({ '@type': 'Thing', name: e.name, sameAs: e.sameAs }));
 
-  // Article schema — helps the page show up for informational queries
-  const articleSchema: Record<string, unknown> = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
+  const articleSchema = buildArticleSchema({
     headline: props.metaTitle,
     description: props.metaDescription,
     url: toCanonicalPageUrl(`/problems/${props.slug}`),
-    author: {
-      '@type': 'Organization',
-      name: 'Romans Building Services',
-      url: SITE_URL,
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Romans Building Services',
-      logo: {
-        '@type': 'ImageObject',
-        url: `${SITE_URL}/lovable-uploads/03e057ec-f76b-425e-99fd-289e0c734fa3.webp`,
-      },
-    },
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': toCanonicalPageUrl(`/problems/${props.slug}`),
-    },
-    ...(aboutRefs.length> 0 ? { about: aboutRefs } : {}),
-  };
+    dateKey: `problems/${props.slug}`,
+    ...(aboutRefs.length > 0 ? { about: aboutRefs } : {}),
+  });
 
   return [articleSchema];
 };
@@ -209,7 +188,7 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
   return (
     <>
       <SEO title={metaTitle} description={metaDescription} canonical={canonical} />
-      {faqs.length> 0 && <FAQSchema faqs={faqs} />}
+      {faqs.length> 0 && <FAQSchema faqs={faqs} url={canonical} />}
       <BreadcrumbSchema
         items={[
           { label: 'Problems', href: '/problems' },

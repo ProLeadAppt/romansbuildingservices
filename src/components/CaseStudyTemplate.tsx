@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ChevronRight, ArrowRight } from 'lucide-react';
 import { SEO } from '@/components/SEO';
-import { FAQSchema } from '@/components/LocalSEO/StructuredData';
+import { FAQSchema, buildArticleSchema } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import { QuoteCTAButton } from '@/components/quote';
 import type { CaseStudy } from '@/data/caseStudies';
@@ -16,10 +16,18 @@ export const CaseStudyTemplate = ({ cs }: { cs: CaseStudy }) => {
     isPartOf: { '@type': 'CollectionPage', '@id': toCanonicalPageUrl('/case-studies') },
     about: { '@type': 'Thing', name: cs.primaryService },
   };
+  const articleSchema = buildArticleSchema({
+    headline: cs.metaTitle,
+    description: cs.metaDescription,
+    url: canonical,
+    dateKey: `case-studies/${cs.slug}`,
+    about: { '@type': 'Thing', name: cs.primaryService },
+  });
   return (
     <>
       <SEO title={cs.metaTitle} description={cs.metaDescription} canonical={canonical} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <FAQSchema faqs={cs.faqs} />
       <BreadcrumbSchema items={[{ label: 'Home', href: '/' }, { label: 'Repair references', href: '/case-studies' }, { label: cs.metaTitle, href: canonical }]} />
       <nav aria-label="Breadcrumb" className="bg-bg-light border-b border-border pt-20">

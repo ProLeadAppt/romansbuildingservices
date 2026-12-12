@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
@@ -23,7 +23,7 @@ function loadSource(file) {
     if (!specifier.startsWith('.') && !specifier.startsWith('@/')) return require(specifier);
     const base = specifier.startsWith('@/')
       ? path.join(root, 'src', specifier.slice(2)) : path.resolve(path.dirname(file), specifier);
-    const resolved = ['', '.tsx', '.ts'].map(extension => base + extension).find(existsSync);
+    const resolved = ['', '.tsx', '.ts', '/index.tsx', '/index.ts'].map(extension => base + extension).find(candidate => existsSync(candidate) && statSync(candidate).isFile());
     assert.ok(resolved, `Resolve ${specifier}`);
     return loadSource(resolved);
   };
@@ -95,7 +95,13 @@ test('structured page and collection URLs share the canonical policy', () => {
   assert.equal(service.provider.url, `${production}/`);
   assert.equal(service.availableChannel.servicePhone['@type'], 'ContactPoint');
   assert.equal(service.availableChannel.servicePhone.telephone, service.provider.telephone);
-  assert.equal(service.hasOfferCatalog.itemListElement[0].availability, undefined);
+  assert.equal(service.hasOfferCatalog, undefined);
+  assert.equal(service.provider.priceRange, '$$');
+  assert.equal(service.provider.taxID, '85 004 290 080');
+  assert.equal(service.provider.address, undefined);
+  assert.equal(service.provider.geo, undefined);
+  assert.equal(service.image, 'https://romansbuildingservices.com/gallery/full/romansstone_1572378831_2165593056404182319_2394650725.webp');
+  assert.equal(service.brand.name, 'Romans Building Services');
   const business = renderSchema(schemas.LocalBusinessSchema).find(entry => [].concat(entry['@type']).includes('LocalBusiness'));
   for (const field of ['address', 'geo', 'about', 'serviceType']) assert.equal(business[field], undefined);
   assert.ok(business.knowsAbout.includes('Heritage restoration'));
@@ -203,6 +209,18 @@ test('all area and heritage template schemas use canonical URLs and visible FAQ 
       if (schema.url) assert.equal(schema.url, `${production}${route}`, route);
       assert.equal(schema.reviewedBy, undefined, 'Do not infer editorial review from a template');
     }
+    if (route.startsWith('/problems/') || route.startsWith('/heritage/')) {
+      const article = structured.find((schema) => schema['@type'] === 'Article');
+      assert.ok(article, `${route}: missing Article schema`);
+      assert.match(article.datePublished, /^\d{4}-\d{2}-\d{2}$/);
+      assert.match(article.dateModified, /^\d{4}-\d{2}-\d{2}$/);
+      assert.equal(article.author.name, 'Romans Building Services');
+      assert.equal(article.publisher.name, 'Romans Building Services');
+      assert.equal(article.publisher.logo.width, 525);
+      assert.equal(article.image.width, 1200);
+      assert.equal(article.mainEntityOfPage['@id'], `${production}${route}`);
+      assert.equal(article.aggregateRating, undefined);
+    }
     doc.querySelectorAll('script, style').forEach((element) => element.remove());
     const visibleContent = doc.body.textContent.replace(/\s+/g, ' ');
     for (const question of faq.mainEntity) {
@@ -210,5 +228,44 @@ test('all area and heritage template schemas use canonical URLs and visible FAQ 
       assert.ok(visibleContent.includes(question.acceptedAnswer.text.replace(/\s+/g, ' ')), `${route}: hidden answer`);
     }
     dom.window.close();
+  }
+});
+
+test('flagged article pages publish Article schema with git dates and a real image', () => {
+  const { pageDates } = loadSource(path.join(root, 'src/data/pageDates.ts'));
+  const { default: HeritageHubPage } = loadSource(path.join(root, 'src/pages/heritage/HeritageHubPage.tsx'));
+  const { default: MasonryVsRemedialPage } = loadSource(path.join(root, 'src/pages/learn/MasonryVsRemedialPage.tsx'));
+  const { default: RepointingSignsPage } = loadSource(path.join(root, 'src/pages/learn/RepointingSignsPage.tsx'));
+  const { ProblemPageTemplate } = loadSource(path.join(root, 'src/components/ProblemPageTemplate.tsx'));
+  const { PROBLEMS } = loadSource(path.join(root, 'src/data/problems.ts'));
+  const { caseStudies } = loadSource(path.join(root, 'src/data/caseStudies.ts'));
+  const { QuoteModalProvider } = loadSource(path.join(root, 'src/components/quote/QuoteSurveyContext.tsx'));
+  const pages = [
+    ['/heritage/', HeritageHubPage, {}],
+    ['/learn/masonry-vs-remedial-building/', MasonryVsRemedialPage, {}],
+    ['/learn/repointing-signs/', RepointingSignsPage, {}],
+    ['/problems/rising-damp/', ProblemPageTemplate, PROBLEMS['rising-damp']],
+  ];
+  for (const [route, Component, props] of pages) {
+    const context = {};
+    const html = renderToStaticMarkup(createElement(HelmetProvider, { context },
+      createElement(StaticRouter, { location: route }, createElement(QuoteModalProvider, null, createElement(Component, props)))));
+    const dom = new JSDOM(`<head>${context.helmet.script.toString()}</head><body>${html}</body>`);
+    const structured = [...dom.window.document.querySelectorAll('script[type="application/ld+json"]')].flatMap((script) => JSON.parse(script.textContent));
+    const article = structured.find((schema) => schema['@type'] === 'Article');
+    const key = route.replace(/^\/|\/$/g, '');
+    const dates = pageDates(key);
+    assert.equal(article.datePublished, dates.datePublished, route);
+    assert.equal(article.dateModified, dates.dateModified, route);
+    assert.equal(article.image.url, `${production}/og-image.png`, route);
+    assert.ok(article.headline && article.description, route);
+    assert.equal(article.author.name, 'Romans Building Services');
+    dom.window.close();
+  }
+  assert.equal(pageDates('problems/rising-damp').dateModified, '2026-12-12');
+  for (const study of caseStudies) {
+    const dates = pageDates(`case-studies/${study.slug}`);
+    assert.match(dates.datePublished, /^\d{4}-\d{2}-\d{2}$/);
+    assert.ok(dates.dateModified >= dates.datePublished, study.slug);
   }
 });

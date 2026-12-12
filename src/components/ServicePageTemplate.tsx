@@ -187,8 +187,9 @@ export const ServicePageTemplate = ({
         service={title}
         description={metaDescription}
         url={`https://romansbuildingservices.com${location.pathname}`}
+        image={isArchiveImageWithheld(heroImage) ? undefined : heroImage}
       />
-      {faqs.length> 0 && <FAQSchema faqs={faqs} />}
+      {faqs.length> 0 && <FAQSchema faqs={faqs} url={location.pathname} />}
       {breadcrumbs.length> 0 && <BreadcrumbSchema items={breadcrumbs} />}
 
       {/* Breadcrumb bar */}

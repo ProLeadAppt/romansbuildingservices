@@ -3,7 +3,7 @@ import { AlertCircle, CheckCircle, ChevronRight, Phone, MapPin, ArrowRight } fro
 import type { ProblemPageProps } from '@/components/ProblemPageTemplate';
 import type { AreaProfile } from '@/data/areas';
 import { SEOHead } from '@/components/SEOHead';
-import { FAQSchema } from '@/components/LocalSEO/StructuredData';
+import { FAQSchema, buildArticleSchema } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import { toCanonicalPageUrl } from '@/lib/seoUrls';
 
@@ -46,30 +46,23 @@ export const ProblemAreaPageTemplate = ({ problem, area, areaNote }: ProblemArea
     ...problem.faqs.slice(0, 3),
   ];
 
-  const articleSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
+  const articleSchema = buildArticleSchema({
     headline: metaTitle,
     description: metaDescription,
     url: canonicalUrl,
+    dateKey: `problems/${problem.slug}/${area.slug}`,
     about: { '@type': 'Place', name: area.name, containedInPlace: { '@type': 'City', name: 'Sydney' } },
     mentions: area.suburbs.slice(0, 5).map((s) => ({
       '@type': 'Place',
       name: s.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' '),
     })),
-    author: { '@type': 'Organization', name: 'Romans Building Services' },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Romans Building Services',
-      logo: { '@type': 'ImageObject', url: `${SITE_URL}/og-image.png` },
-    },
-  };
+  });
 
   return (
     <>
       <SEOHead title={metaTitle} description={metaDescription} canonical={canonicalUrl} schemaJson={articleSchema} />
       <BreadcrumbSchema items={breadcrumbs} />
-      <FAQSchema faqs={localFaqs} />
+      <FAQSchema faqs={localFaqs} url={canonicalUrl} />
 
       {/* Breadcrumb strip */}
       <nav aria-label="Breadcrumb" className="bg-stone-50 border-b border-stone-200 pt-20">
