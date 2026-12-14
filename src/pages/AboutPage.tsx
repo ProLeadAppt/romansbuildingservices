@@ -57,7 +57,7 @@ export default function AboutPage() {
   return (
     <>
       <SEO
-        title="About Romans | Minas Romanakis, Sydney Stonemason Since 1995"
+        title="Minas Romanakis, Sydney Stonemason Since 1995 | Romans"
         description="Meet Minas Romanakis of Romans Building Services. Masonry and heritage restoration since 1995 across the Sydney CBD, Inner West and wider Sydney."
         canonical="/about"
       />
@@ -72,6 +72,9 @@ export default function AboutPage() {
               className="font-heading text-4xl md:text-5xl text-white">
               About Romans Building Services
             </h1>
+            <p className="text-white/80 text-lg max-w-2xl mx-auto mt-4">
+              Romans Building Services does masonry, heritage restoration and structural repairs. Minas Romanakis runs the business. Call <a href="tel:0414922276" className="underline">0414 922 276</a> or email <a href="mailto:romanspropertyservices@gmail.com" className="underline">romanspropertyservices@<wbr />gmail.com</a>.
+            </p>
           </div>
         </section>
 

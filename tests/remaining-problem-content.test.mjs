@@ -15,7 +15,7 @@ const identities = {
   "failing-retaining-walls": {
     "name": "Failing Retaining Walls",
     "slug": "failing-retaining-walls",
-    "metaTitle": "Sydney Failing Retaining Walls | Drainage & Rebuild | Romans",
+    "metaTitle": "Sydney Failing Retaining Walls | Drainage Repair | Romans",
     "urgency": "high",
     "relatedServices": [
       {
@@ -95,7 +95,7 @@ const identities = {
   "foundation-movement": {
     "name": "Foundation Movement & Settlement",
     "slug": "foundation-movement",
-    "metaTitle": "Sydney Foundation Movement | Signs, Causes & Repair | Romans",
+    "metaTitle": "Sydney Foundation Movement | Signs & Repair | Romans",
     "urgency": "high",
     "relatedServices": [
       {
@@ -183,7 +183,7 @@ const identities = {
   "tuckpointing-restoration": {
     "name": "Tuckpointing Restoration",
     "slug": "tuckpointing-restoration",
-    "metaTitle": "Sydney Tuckpointing Restoration | Repointing & Lime Mortar | Romans",
+    "metaTitle": "Sydney Tuckpointing Restoration | Lime Mortar | Romans",
     "urgency": "low",
     "relatedServices": [
       {
@@ -223,7 +223,7 @@ const identities = {
   "damaged-lintels": {
     "name": "Damaged Lintels Above Windows & Doors",
     "slug": "damaged-lintels",
-    "metaTitle": "Sydney Damaged Lintels | Rusting Steel & Brick Cracks | Romans",
+    "metaTitle": "Sydney Damaged Lintels | Steel & Brick Cracks | Romans",
     "urgency": "high",
     "relatedServices": [
       {

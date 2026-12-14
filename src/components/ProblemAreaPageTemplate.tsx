@@ -21,9 +21,16 @@ const urgencyBadge = {
   high: { label: 'Get it assessed urgently', classes: 'bg-red-100 text-red-900 border-red-300' },
 };
 
+function fitMetaTitle(problemName: string, areaName: string) {
+  const full = `${problemName} in ${areaName} | Romans`;
+  if (full.length < 60) return full;
+  const shorter = `${problemName.replace(' Above Windows & Doors', '')} in ${areaName} | Romans`;
+  return shorter.length <= 60 ? shorter : full;
+}
+
 export const ProblemAreaPageTemplate = ({ problem, area, areaNote }: ProblemAreaPageProps) => {
   const canonicalUrl = toCanonicalPageUrl(`/problems/${problem.slug}/${area.slug}`);
-  const metaTitle = `${problem.name} in ${area.name} | Romans`;
+  const metaTitle = fitMetaTitle(problem.name, area.name);
   const metaDescription = `${problem.name} in ${area.name}: warning signs, repair considerations and how to prepare for an assessment with Romans.`;
 
   const breadcrumbs = [

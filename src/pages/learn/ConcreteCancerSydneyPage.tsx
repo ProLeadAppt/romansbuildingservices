@@ -28,19 +28,19 @@ const faqs = [
 const articleSchema = {
  '@context': 'https://schema.org', '@type': 'Article',
  headline: "What causes concrete cancer?",
- description: "Learn what causes concrete cancer, which signs need attention and what Sydney owners should ask before repairs. A clear guide from Romans Building Services.",
+ description: "What causes concrete cancer, which signs need attention and what Sydney owners should ask before repairs. A clear guide from Romans Building Services.",
  url: 'https://romansbuildingservices.com/learn/concrete-cancer-sydney/',
  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://romansbuildingservices.com/learn/concrete-cancer-sydney/' },
  dateModified: '2026-10-12',
  inLanguage: 'en-AU',
- author: { '@type': 'Organization', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },
- publisher: { '@type': 'Organization', name: 'Romans Building Services', logo: { '@type': 'ImageObject', url: 'https://romansbuildingservices.com/og-image.png' } },
+ author: { '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },
+ publisher: { '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business', name: 'Romans Building Services', logo: { '@type': 'ImageObject', url: 'https://romansbuildingservices.com/og-image.png' } },
  image: { '@type': 'ImageObject', url: 'https://romansbuildingservices.com/images/learn/concrete-cancer/concrete-cutaway-text-free-1536.webp', width: 1536, height: 1024, caption: "AI-generated educational cutaway showing how reinforcement corrosion can crack and spall concrete. Cover is partly removed to reveal the steel. Not to scale or a construction detail." },
 };
 
 export default function ConcreteCancerSydneyPage() {
  return <>
- <SEOHead title="What Causes Concrete Cancer? Sydney Guide | Romans" description="Learn what causes concrete cancer, which signs need attention and what Sydney owners should ask before repairs. A clear guide from Romans Building Services." canonical="/learn/concrete-cancer-sydney" ogType="article" ogImage="/images/learn/concrete-cancer/concrete-cutaway-text-free-1536.webp" schemaJson={articleSchema} />
+ <SEOHead title="What Causes Concrete Cancer? Sydney Guide | Romans" description="What causes concrete cancer, which signs need attention and what Sydney owners should ask before repairs. A clear guide from Romans Building Services." canonical="/learn/concrete-cancer-sydney" ogType="article" ogImage="/images/learn/concrete-cancer/concrete-cutaway-text-free-1536.webp" schemaJson={articleSchema} />
  <BreadcrumbSchema items={[{label:'Home',href:'/'},{label:'Learn',href:'/learn'},{label:'Concrete cancer in Sydney',href:'/learn/concrete-cancer-sydney'}]} />
  <FAQSchema faqs={faqs} />
  <article aria-labelledby="concrete-guide-title">

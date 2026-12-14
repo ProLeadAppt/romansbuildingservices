@@ -57,7 +57,7 @@ export default function ContactPage() {
             </h1>
             <p
               className="text-white/80 text-lg max-w-2xl mx-auto">
-              Call Minas directly, or fill in the quick form with your suburb and repair details to discuss the next step.
+              Romans Building Services does masonry, heritage restoration and structural repairs. Call Minas on 0414 922 276, or fill in the form with your suburb and repair details.
             </p>
           </div>
         </section>

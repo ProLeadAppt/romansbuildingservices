@@ -65,7 +65,10 @@ export const BUSINESS_INFO = {
 };
 
 const BUSINESS_ID = `${BUSINESS_INFO.website}#business`;
-const ORG_ID = `${BUSINESS_INFO.website}#organization`;
+const FOUNDER_ID = `${BUSINESS_INFO.website}#founder`;
+// LocalBusiness is a subtype of Organization. Reuse one id so pages do not
+// publish a second business entity.
+const ORG_ID = BUSINESS_ID;
 const WEBSITE_ID = `${BUSINESS_INFO.website}#website`;
 
 type SchemaObject = Record<string, unknown>;
@@ -97,7 +100,7 @@ const SchemaScript = ({ schema }: { schema: SchemaObject | SchemaObject[] }) => 
 // ---------- LocalBusiness (used on home) ----------
 const localBusinessSchema: SchemaObject = {
   "@context": "https://schema.org",
-  "@type": ["LocalBusiness", "GeneralContractor", "HomeAndConstructionBusiness"],
+  "@type": ["LocalBusiness", "GeneralContractor", "HomeAndConstructionBusiness", "Organization"],
   "@id": BUSINESS_ID,
   name: BUSINESS_INFO.name,
   legalName: BUSINESS_INFO.legalName,
@@ -140,6 +143,7 @@ const localBusinessSchema: SchemaObject = {
   // Visits are by appointment; omit clock times until actual hours are confirmed.
   founder: {
     "@type": "Person",
+    "@id": FOUNDER_ID,
     name: BUSINESS_INFO.founder.name,
     jobTitle: BUSINESS_INFO.founder.jobTitle
   },
@@ -159,39 +163,6 @@ const localBusinessSchema: SchemaObject = {
     { "@type": "Thing", name: "Underpinning", sameAs: "https://en.wikipedia.org/wiki/Underpinning" },
     { "@type": "Place", name: "Sydney", sameAs: "https://en.wikipedia.org/wiki/Sydney" }
   ]
-};
-
-// Organization — parent entity, sits alongside LocalBusiness
-const organizationSchema: SchemaObject = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": ORG_ID,
-  name: BUSINESS_INFO.name,
-  url: toCanonicalPageUrl(BUSINESS_INFO.website),
-  logo: {
-    "@type": "ImageObject",
-    url: BUSINESS_INFO.logo,
-    width: 525,
-    height: 370
-  },
-  telephone: BUSINESS_INFO.telephone,
-  email: BUSINESS_INFO.email,
-  taxID: BUSINESS_INFO.abn,
-  hasMap: "https://maps.app.goo.gl/UpfsPkQJJpw5avzw6",
-  sameAs: BUSINESS_INFO.sameAs,
-  foundingDate: BUSINESS_INFO.foundingDate,
-  contactPoint: {
-    "@type": "ContactPoint",
-    telephone: BUSINESS_INFO.telephone,
-    email: BUSINESS_INFO.email,
-    contactType: "customer service",
-    availableLanguage: "English",
-    areaServed: "AU"
-  },
-  founder: {
-    "@type": "Person",
-    name: BUSINESS_INFO.founder.name
-  }
 };
 
 // WebSite identity and the real on-site search action.
@@ -217,7 +188,7 @@ const websiteSchema: SchemaObject = {
 };
 
 export const LocalBusinessSchema = () => (
-  <SchemaScript schema={[localBusinessSchema, organizationSchema, websiteSchema]} />
+  <SchemaScript schema={[localBusinessSchema, websiteSchema]} />
 );
 
 // ---------- Service (used on every service page via template) ----------
@@ -377,6 +348,7 @@ export const buildArticleSchema = ({
     },
     publisher: {
       "@type": "Organization",
+      "@id": ORG_ID,
       name: BUSINESS_INFO.name,
       url: toCanonicalPageUrl(BUSINESS_INFO.website),
       logo: BUSINESS_LOGO
@@ -433,6 +405,7 @@ export const PersonSchema = () => {
   const schema: SchemaObject = {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": FOUNDER_ID,
     name: BUSINESS_INFO.founder.name,
     jobTitle: BUSINESS_INFO.founder.jobTitle,
     description: BUSINESS_INFO.founder.description,

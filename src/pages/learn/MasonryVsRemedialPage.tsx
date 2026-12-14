@@ -50,12 +50,12 @@ const articleSchema = {
     '@id': toCanonicalPageUrl('https://romansbuildingservices.com/learn'),
   },
   author: {
-    '@type': 'Organization',
+    '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business',
     name: 'Romans Building Services',
     url: toCanonicalPageUrl('https://romansbuildingservices.com'),
   },
   publisher: {
-    '@type': 'Organization',
+    '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business',
     name: 'Romans Building Services',
     logo: {
       '@type': 'ImageObject',
@@ -82,7 +82,7 @@ const MasonryVsRemedialPage = () => {
   return (
     <>
       <SEOHead
-        title="Masonry vs Remedial Building in Sydney | What’s the Difference?"
+        title="Masonry vs Remedial Building in Sydney | Romans"
         description="Plain-English guide to the difference between masonry and remedial building in Sydney. Know which one you actually need before you call a builder."
         canonical="/learn/masonry-vs-remedial-building"
         ogType="article"

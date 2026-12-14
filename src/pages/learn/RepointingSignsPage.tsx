@@ -51,12 +51,12 @@ const articleSchema = {
     '@id': toCanonicalPageUrl('https://romansbuildingservices.com/learn'),
   },
   author: {
-    '@type': 'Organization',
+    '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business',
     name: 'Romans Building Services',
     url: toCanonicalPageUrl('https://romansbuildingservices.com'),
   },
   publisher: {
-    '@type': 'Organization',
+    '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business',
     name: 'Romans Building Services',
     logo: {
       '@type': 'ImageObject',

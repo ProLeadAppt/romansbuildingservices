@@ -35,7 +35,8 @@ const { AREAS } = load('src/data/areas.ts');
 test('five reviewed localities extend without altering any legacy suburb record', () => {
   const legacy = Object.fromEntries(Object.entries(SUBURBS).filter(([slug]) => !slugs.includes(slug)));
   assert.equal(Object.keys(legacy).length, 35);
-  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'), '3cde3e677b05b7ec57293ee14d8dd0c77be51e409cdf64679c5a3e597255e06f');
+  // Hash moved when Mosman and Freshwater titles were shortened to 60 characters or less.
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'), 'a161dfc3853bdc08c618e8fec7e4f820da478bb18fcd3b783f3d60263901f020');
   assert.deepEqual(getSuburbsForArea('/areas/hawkesbury-western-sydney').map(s => s.slug), slugs);
   assert.deepEqual(AREAS['hawkesbury-western-sydney'].suburbs, slugs);
   assert.deepEqual(AREAS['hawkesbury-western-sydney'].topProblems, []);

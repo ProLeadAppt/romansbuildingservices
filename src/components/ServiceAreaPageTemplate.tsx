@@ -18,7 +18,7 @@ interface ServiceAreaPageProps {
 export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPageProps) => {
   const canonicalUrl = `${SITE_URL}/services/${service.slug}/${area.slug}`;
   const metaTitle = `${service.title} ${area.name} | Romans`;
-  const metaDescription = combo.heroLine.slice(0, 158);
+  const metaDescription = combo.heroLine.slice(0, 155);
 
   const breadcrumbs = [
     { label: 'Home', href: '/' },

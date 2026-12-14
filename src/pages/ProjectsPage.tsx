@@ -97,7 +97,7 @@ const GalleryPage = () => {
     <>
       <SEO
         title="Photo archive | Stonework, Brickwork & Details | Romans"
-        description="Explore visible stonework, brickwork, concrete, tools and garden details from the Romans photo archive. Project histories and locations are not verified here."
+        description="Visible stonework, brickwork, concrete, tools and garden details from the Romans photo archive. Project histories and locations are not verified here."
         canonical="/gallery"
         ogImage="/gallery/thumbs/romansstone_1700556302_3240823616257706375_2394650725.webp"
       />

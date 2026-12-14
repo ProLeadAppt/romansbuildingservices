@@ -316,7 +316,7 @@ const SUBURBS: Record<string, SuburbData> = {
     slug: 'mosman',
     parentAreaName: 'North Shore',
     parentAreaHref: '/areas/north-shore',
-    metaTitle: 'Mosman Heritage Masonry & Federation Home Restoration | Romans',
+    metaTitle: 'Mosman Heritage Masonry & Home Restoration | Romans',
     metaDescription:
       'Mosman masonry repair guidance. Discuss property condition, materials, access and assessment with Romans Building Services.',
     heroTagline:
@@ -1233,7 +1233,7 @@ const SUBURBS: Record<string, SuburbData> = {
     slug: 'freshwater',
     parentAreaName: 'Northern Beaches',
     parentAreaHref: '/areas/northern-beaches',
-    metaTitle: 'Freshwater Coastal Masonry & Heritage Home Restoration | Romans',
+    metaTitle: 'Freshwater Masonry & Heritage Home Restoration | Romans',
     metaDescription:
       'Freshwater masonry repair guidance. Discuss property condition, materials, access and assessment with Romans Building Services.',
     heroTagline:
@@ -1594,7 +1594,7 @@ const SUBURBS: Record<string, SuburbData> = {
     "parentAreaHref": "/areas/hawkesbury-western-sydney",
     "placeLabel": "Richmond, NSW",
     "metaTitle": "Richmond Masonry & Heritage Repair Guidance | Romans",
-    "metaDescription": "Richmond masonry and heritage repair enquiries: record mortar joints, check the property listing and gather earlier repair details before agreeing a scope.",
+    "metaDescription": "Richmond masonry and heritage enquiries: record mortar joints, check the property listing and gather earlier repair details before agreeing a scope.",
     "heroTagline": "Plan masonry repairs with attention to existing joints, original materials and property-specific heritage checks.",
     "intro": [
       "For older brick or stonework in Richmond, photograph the joint shape as well as the damaged area. A close view of sound neighbouring joints can be as useful as a view of missing mortar. Note any contrasting patches, paint layers or replaced bricks without scraping or cleaning them for the enquiry.",

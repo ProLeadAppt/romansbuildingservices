@@ -10,7 +10,7 @@ const PierBeamPage = () => {
       title="Pier & Beam Foundation Work"
       h1="Pier and Beam Foundation Repair in Sydney"
       metaTitle="Pier & Beam Foundation Repair Sydney | Romans"
-      metaDescription="Pier and beam foundation repair in Sydney. We inspect subfloors, piers, bearers and joists, then plan support repairs and floor reinstatement. Get a quote."
+      metaDescription="Pier and beam foundation repair in Sydney. We inspect subfloors, piers, bearers and joists, then plan support repairs and floor reinstatement."
       heroImage="/gallery/thumbs/romansstone_1569273163_2139540821744323162_2394650725.webp"
       parentService={{ title: 'Foundation Repairs', href: '/services/foundation-repairs' }}
       siblingServices={siblings}
