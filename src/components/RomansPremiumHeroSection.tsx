@@ -82,7 +82,7 @@ export const RomansPremiumHeroSection = ({ videoSrc = REVIEW_HERO_LOOP }: { vide
             Skilled stonework. Careful restoration.
           </h1>
           <p className="mt-6 max-w-lg font-body text-base leading-7 text-white sm:text-lg">
-            Talk directly with Minas Romanakis about masonry repairs, structural work and heritage restoration. Owner-led since 1995.
+            Romans Building Services does masonry, heritage restoration and structural repairs. Minas Romanakis has run the business since 1995. Call <a href="tel:0414922276" className="underline">0414 922 276</a> or email <a href="mailto:romanspropertyservices@gmail.com" className="underline">romanspropertyservices@<wbr />gmail.com</a>.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <QuoteCTAButton className="inline-flex min-h-12 items-center justify-center rounded-md bg-amber px-7 py-3 font-body font-semibold text-navy transition-colors hover:bg-amber-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">

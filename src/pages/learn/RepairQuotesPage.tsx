@@ -11,9 +11,9 @@ const articleSchema = {
  dateModified: '2026-10-11',
  url: 'https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/',
  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/' },
- author: { '@type': 'Organization', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },
+ author: { '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },
  publisher: {
-  '@type': 'Organization',
+  '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business',
   name: 'Romans Building Services',
   url: 'https://romansbuildingservices.com',
   logo: {

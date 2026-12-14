@@ -148,6 +148,9 @@ export default function ServicesPage() {
         <section className="bg-white py-16 md:py-20 px-4">
           <div className="max-w-3xl mx-auto font-body text-text-muted space-y-5 text-base md:text-lg leading-relaxed">
             <p>
+              Romans Building Services, run by Minas Romanakis, does masonry, heritage restoration, structural repairs, concrete repairs and foundation repairs. Call <a href="tel:0414922276" className="font-semibold text-navy underline">0414 922 276</a> to talk about a job, or read the <Link to="/learn" className="font-semibold text-navy underline">repair guides</Link> first.
+            </p>
+            <p>
               The seven services below cover different parts of building repair and restoration.
               They can overlap: a facade repair may need masonry work, attention to water entry
               and structural advice. The assessment establishes which work is needed and who

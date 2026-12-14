@@ -4,7 +4,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   "concrete-cancer": {
     "name": "Concrete Cancer",
     "slug": "concrete-cancer",
-    "metaTitle": "Sydney Concrete Cancer Repair | Signs, Causes & Fix | Romans",
+    "metaTitle": "Sydney Concrete Cancer Repair | Signs & Causes | Romans",
     "metaDescription": "Understand rust stains, spalling and exposed reinforcement, when to keep clear and what a concrete repair assessment should cover.",
     "heroTagline": "Rust stains and breaking concrete deserve assessment before a repair is chosen.",
     "quickAnswer": "Concrete cancer is a common name for damage associated with corroding steel reinforcement. Corrosion products can expand and crack or break away the surrounding concrete. Spalling can also have other causes, so visible damage or a photograph cannot confirm the diagnosis or structural safety. Keep away from loose concrete and the area below it, and arrange a site-specific assessment.",
@@ -95,7 +95,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   "cracked-brick-walls": {
     "name": "Cracked Brick Walls",
     "slug": "cracked-brick-walls",
-    "metaTitle": "Sydney Cracked Brick Walls | Causes, Signs & Repair | Romans",
+    "metaTitle": "Sydney Cracked Brick Walls | Causes & Repair | Romans",
     "metaDescription": "Learn which changes in cracked brickwork warrant attention, what an assessment should consider and how the cause guides the repair.",
     "heroTagline": "The pattern is a clue, not a diagnosis. Assess the wall and its movement before choosing a repair.",
     "quickAnswer": "Brickwork can crack because of foundation movement, thermal or moisture movement, deteriorated lintels, wall-tie problems or other defects. Crack width alone cannot establish the cause or confirm safety. Widening cracks, distortion, sticking openings or loose masonry warrant assessment. Keep clear of unstable areas; the repair must suit the wall and the cause, not just fill the visible gap.",
@@ -184,7 +184,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   "failing-retaining-walls": {
     "name": "Failing Retaining Walls",
     "slug": "failing-retaining-walls",
-    "metaTitle": "Sydney Failing Retaining Walls | Drainage & Rebuild | Romans",
+    "metaTitle": "Sydney Failing Retaining Walls | Drainage Repair | Romans",
     "metaDescription": "Leaning, cracking or wet retaining walls need assessment of support, drainage and surrounding ground before a repair or rebuild is chosen.",
     "heroTagline": "A retaining wall supports the ground as well as the garden. Movement needs a closer look.",
     "quickAnswer": "Leaning, bulging or cracking can indicate problems with a retaining wall, its foundations, drainage or the loads behind it. The visible face does not show the full condition. An assessment should consider the retained ground and nearby structures before choosing drainage work, repair, strengthening or rebuilding.",
@@ -521,7 +521,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   "foundation-movement": {
     "name": "Foundation Movement & Settlement",
     "slug": "foundation-movement",
-    "metaTitle": "Sydney Foundation Movement | Signs, Causes & Repair | Romans",
+    "metaTitle": "Sydney Foundation Movement | Signs & Repair | Romans",
     "metaDescription": "Changing cracks, sloping floors or sticking openings need assessment. Learn how investigation guides drainage repairs, monitoring or foundation work.",
     "heroTagline": "Understand the movement before deciding whether the foundations need work.",
     "quickAnswer": "Foundation movement can relate to ground conditions, water, loads or altered support. Cracks, sticking doors and sloping floors are clues, not proof of the cause or a need for underpinning. Structural assessment, and ground investigation where needed, should guide any monitoring and repair.",
@@ -865,7 +865,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   "tuckpointing-restoration": {
     "name": "Tuckpointing Restoration",
     "slug": "tuckpointing-restoration",
-    "metaTitle": "Sydney Tuckpointing Restoration | Repointing & Lime Mortar | Romans",
+    "metaTitle": "Sydney Tuckpointing Restoration | Lime Mortar | Romans",
     "metaDescription": "Repair decorative tuckpointing on Sydney terraces and older brickwork. Start with surviving line detail, a compatible mortar and a sample panel.",
     "heroTagline": "The fine decorative lines deserve the same care as the brickwork behind them.",
     "quickAnswer": "Tuckpointing creates fine contrasting lines against a coloured mortar background. Restoration should follow evidence of the original detail and the condition of the joints, rather than applying a standard pattern to every older facade. A sample panel helps agree colour, line and profile.",
@@ -1033,7 +1033,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
   "damaged-lintels": {
     "name": "Damaged Lintels Above Windows & Doors",
     "slug": "damaged-lintels",
-    "metaTitle": "Sydney Damaged Lintels | Rusting Steel & Brick Cracks | Romans",
+    "metaTitle": "Sydney Damaged Lintels | Steel & Brick Cracks | Romans",
     "metaDescription": "Rust staining or cracking above an opening needs assessment of the lintel, masonry and moisture pathways before a repair is selected.",
     "heroTagline": "Check the support above the opening, not just the crack in the plaster.",
     "quickAnswer": "A lintel supports masonry over an opening. Rust staining, displacement or cracks around windows and doors can indicate a support problem, but are not proof of a failed lintel. Assessment should establish the lintel condition, bearing and surrounding wall before deciding on repair or replacement.",

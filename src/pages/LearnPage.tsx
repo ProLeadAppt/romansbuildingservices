@@ -110,7 +110,7 @@ const LearnPage = () => {
               Understand the problem before choosing the repair
             </h1>
             <p className="text-white/85 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-              Practical advice for diagnosing, pricing and planning masonry, heritage and remedial repairs in Sydney. Start with what you can see, then follow the path to the right method and specialist.
+              Practical advice for diagnosing, pricing and planning masonry, heritage and remedial repairs in Sydney. These guides are from Romans Building Services. Minas Romanakis runs the business. To talk about a repair, call 0414 922 276. Start with what you can see, then follow the path to the right method and specialist.
             </p>
           </div>
         </section>

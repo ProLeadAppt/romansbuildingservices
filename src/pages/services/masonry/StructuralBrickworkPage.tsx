@@ -9,7 +9,7 @@ const StructuralBrickworkPage = () => {
     <ServicePageTemplate
       title="Structural Brickwork"
       metaTitle="Sydney Structural Brickwork | Romans"
-      metaDescription="Structural brickwork repairs across Sydney, including walls, piers, arches and lintels. Building work to an agreed scope with engineer input where required."
+      metaDescription="Structural brickwork repairs in Sydney, including walls, piers, arches and lintels. Building work to an agreed scope with engineer input where required."
       heroImage="/gallery/thumbs/romansstone_1576003161_2195996136622601152_2394650725.webp"
       parentService={{ title: 'Stonemasonry & Masonry', href: '/services/masonry' }}
       siblingServices={[...siblings, { title: 'Structural Repairs', href: '/services/structural-repairs' }, { title: 'Foundation Repairs', href: '/services/foundation-repairs' }]}

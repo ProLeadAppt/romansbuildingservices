@@ -47,11 +47,11 @@ const HeritageHubPage = () => {
     <>
       <SEOHead
         title="Heritage Building Restoration Sydney: Era Guide | Romans"
-        description="Explore Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages."
+        description="Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages."
         canonical="/heritage"
         schemaJson={buildArticleSchema({
           headline: 'Heritage Building Restoration Sydney: Era Guide | Romans',
-          description: 'Explore Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages.',
+          description: 'Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages.',
           url: '/heritage',
           dateKey: 'heritage',
         })}
