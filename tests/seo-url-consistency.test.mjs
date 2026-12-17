@@ -96,7 +96,8 @@ test('structured page and collection URLs share the canonical policy', () => {
   assert.equal(service.availableChannel.servicePhone['@type'], 'ContactPoint');
   assert.equal(service.availableChannel.servicePhone.telephone, service.provider.telephone);
   assert.equal(service.hasOfferCatalog, undefined);
-  assert.equal(service.provider.priceRange, '$$');
+  assert.equal(service.provider['@type'], 'Organization');
+  assert.equal(service.provider.priceRange, undefined);
   assert.equal(service.provider.taxID, '85 004 290 080');
   assert.equal(service.provider.address, undefined);
   assert.equal(service.provider.geo, undefined);
