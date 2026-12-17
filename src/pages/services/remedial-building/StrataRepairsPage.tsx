@@ -7,16 +7,16 @@ const StrataRepairsPage = () => {
 
   return (
     <ServicePageTemplate
-      title="Strata Building Repairs"
-      metaTitle="Sydney Strata Building Repairs | Romans"
-      metaDescription="Sydney strata building repair enquiries. Clear scopes, access planning, resident communication and documentation for masonry and concrete repairs."
+      title="Strata Repairs"
+      metaTitle="Strata Repairs Sydney | Romans"
+      metaDescription="Strata repairs in Sydney for masonry and concrete on common property. Discuss scope, access, resident notices and records with Romans."
       heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
       parentService={{ title: 'Remedial Building', href: '/services/remedial-building' }}
       siblingServices={siblings}
       breadcrumbs={[
         { label: 'Services', href: '/services' },
         { label: 'Remedial Building', href: '/services/remedial-building' },
-        { label: 'Strata Building Repairs', href: '' },
+        { label: 'Strata Repairs', href: '' },
       ]}
       intro={[
         "Strata repairs need a clear scope and agreement about who can authorise the work. Common property boundaries, access through lots and responsibility for particular defects should be checked against the scheme’s records and relevant advice rather than assumed from the visible location.",

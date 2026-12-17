@@ -167,7 +167,7 @@ const identities = {
         "href": "/services/concrete-repairs/concrete-cancer"
       },
       {
-        "title": "Strata Building Repairs",
+        "title": "Strata Repairs",
         "href": "/services/remedial-building/strata-repairs"
       },
       {

@@ -110,7 +110,6 @@ const localBusinessSchema: SchemaObject = {
   telephone: BUSINESS_INFO.telephone,
   email: BUSINESS_INFO.email,
   foundingDate: BUSINESS_INFO.foundingDate,
-  priceRange: "$$",
   taxID: BUSINESS_INFO.abn,
   identifier: {
     "@type": "PropertyValue",
@@ -206,20 +205,23 @@ const DEFAULT_ARTICLE_IMAGE = {
   height: 630
 };
 
-// Shared provider facts already published for the business. No street address,
-// coordinates, opening hours, reviews or prices are added here.
+// Shared provider facts already published for the business. Typed as
+// Organization, not LocalBusiness: Google's local-business rich result
+// requires an address, and these pages do not publish one. Repeating a
+// LocalBusiness here (with no address and no areaServed) was the shared
+// rich-results error. No street address, coordinates, opening hours,
+// reviews, map or prices are added.
 const serviceProvider: SchemaObject = {
-  "@type": "LocalBusiness",
+  "@type": "Organization",
   "@id": BUSINESS_ID,
   name: BUSINESS_INFO.name,
   telephone: BUSINESS_INFO.telephone,
   email: BUSINESS_INFO.email,
   url: toCanonicalPageUrl(BUSINESS_INFO.website),
-  priceRange: "$$",
   taxID: BUSINESS_INFO.abn,
   foundingDate: BUSINESS_INFO.foundingDate,
   image: [BUSINESS_INFO.images.main, BUSINESS_INFO.images.masonry, BUSINESS_INFO.images.heritage],
-  logo: BUSINESS_LOGO,
+  logo: BUSINESS_INFO.logo,
   sameAs: BUSINESS_INFO.sameAs
 };
 

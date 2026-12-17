@@ -20,6 +20,7 @@ const SUBURB_SERVICE_LINKS = [
   { label: 'Foundation Repairs', href: '/services/foundation-repairs', sublabel: 'Underpinning, settlement' },
   { label: 'Building Restoration', href: '/services/building-restoration', sublabel: 'Full facade & interior' },
   { label: 'Remedial Building', href: '/services/remedial-building', sublabel: 'Strata & defects' },
+  { label: 'Strata Repairs', href: '/services/remedial-building/strata-repairs', sublabel: 'Masonry and concrete on common property' },
 ];
 
 export interface NearbySuburb {
@@ -45,6 +46,8 @@ export interface SuburbPageProps {
   services: string[];
   faqs: SuburbFAQ[];
   nearbySuburbs: NearbySuburb[];
+  /** Optional answer shown above the shared suburb summary. */
+  quickAnswer?: string;
   placeLabel?: string;
   localResources?: Array<{ title: string; description: string; url: string }>;
 }
@@ -64,6 +67,7 @@ export const SuburbPageTemplate = ({
   services,
   faqs,
   nearbySuburbs,
+  quickAnswer,
   placeLabel,
   localResources,
 }: SuburbPageProps) => {
@@ -141,6 +145,11 @@ export const SuburbPageTemplate = ({
           <p className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-amber mb-3">
             Quick answer
           </p>
+          {quickAnswer ? (
+            <p className="font-body text-lg text-text-secondary leading-relaxed mb-4">
+              {quickAnswer}
+            </p>
+          ) : null}
           <p className="font-body text-lg text-text-secondary leading-relaxed">
             Discuss masonry, heritage restoration and structural repair in {name} with Romans Building Services.
             Assessment of the property's construction, condition and access informs the proposed scope;
