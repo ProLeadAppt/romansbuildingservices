@@ -1,3 +1,7 @@
+# IndexNow key. Not forced, so the static file is the HTTP 200 text/plain body.
+# Listed before any catch-all. Netlify reads this file before netlify.toml.
+/cde4177c881e16573e218a87cd394262.txt  /cde4177c881e16573e218a87cd394262.txt  200
+
 /case-studies/heritage-sandstone-seawall-vaucluse  /case-studies/heritage-sandstone-seawall-mosman/  301
 /case-studies/heritage-sandstone-seawall-vaucluse/  /case-studies/heritage-sandstone-seawall-mosman/  301
 /suburbs/sydney-cbd  /areas/sydney-cbd/  301
