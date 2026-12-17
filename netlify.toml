@@ -45,8 +45,19 @@
   to = "/index.html"
   status = 200
 
+# IndexNow ownership file. Not forced: when the file is in the publish
+# directory, Netlify serves that file (HTTP 200, text/plain) and does not
+# apply this rewrite. It is listed before the /* 404 so a missing-file
+# lookup still matches this rule first. _redirects repeats the same 200.
+[[redirects]]
+  from = "/cde4177c881e16573e218a87cd394262.txt"
+  to = "/cde4177c881e16573e218a87cd394262.txt"
+  status = 200
+  force = false
+
 # All indexable application routes are prerendered. Unknown paths must return
 # a real HTTP 404 rather than a soft-404 copy of the home-page shell.
+# This splat is not forced, so real files (including the IndexNow key) win.
 [[redirects]]
   from = "/*"
   to = "/404.html"
@@ -100,6 +111,13 @@
     Content-Type = "text/plain; charset=utf-8"
     Cache-Control = "public, max-age=3600"
     X-Robots-Tag = "index, follow"
+
+# IndexNow requires the key file to be text/plain. nosniff makes this explicit.
+[[headers]]
+  for = "/cde4177c881e16573e218a87cd394262.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=300"
 
 [[headers]]
   for = "/sitemap*.xml"
