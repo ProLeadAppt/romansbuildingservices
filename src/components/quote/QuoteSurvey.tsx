@@ -72,7 +72,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
   const [step, setStep] = useState<1 | 2 | 3 | 'success'>(initialService ? 2 : 1);
   const previousStepRef = useRef(step);
   const stepHeadingRef = useRef<HTMLHeadingElement>(null);
-  const containerRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLFormElement>(null);
   const [data, setData] = useState<QuoteData>(() => ({
     ...emptyData(),
     service: initialService ?? null,
@@ -90,13 +90,54 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
   const phoneInputRef = useRef<HTMLInputElement>(null);
   const emailInputRef = useRef<HTMLInputElement>(null);
   const location = useLocation();
+  const engagedRef = useRef(variant === 'modal');
+  const openedTrackedRef = useRef(false);
+  const trackedStepsRef = useRef(new Set<1 | 2 | 3>());
+
+  const trackEngagedProgress = (currentStep: 1 | 2 | 3 | 'success') => {
+    if (!openedTrackedRef.current) {
+      openedTrackedRef.current = true;
+      trackQuoteEvent('quote_opened', { variant });
+    }
+    if (currentStep === 'success' || trackedStepsRef.current.has(currentStep)) return;
+    trackedStepsRef.current.add(currentStep);
+    trackQuoteEvent(`quote_step_${currentStep}`, { variant });
+  };
+
+  const engageFromInteraction = () => {
+    if (engagedRef.current) {
+      if (step !== 'success') trackEngagedProgress(step);
+      return;
+    }
+    engagedRef.current = true;
+    if (step !== 'success') trackEngagedProgress(step);
+  };
 
   useEffect(() => {
-    trackQuoteEvent('quote_opened', { variant });
+    // Modal mount means the visitor already opened the quote. Inline widgets
+    // sit on the page, so page load must not count as quote_opened or step 1.
+    if (variant !== 'modal') return;
+    engagedRef.current = true;
+    if (!openedTrackedRef.current) {
+      openedTrackedRef.current = true;
+      trackQuoteEvent('quote_opened', { variant });
+    }
+    if (step !== 'success' && !trackedStepsRef.current.has(step)) {
+      trackedStepsRef.current.add(step);
+      trackQuoteEvent(`quote_step_${step}`, { variant });
+    }
+    // Track the first modal paint only. Later steps are recorded below.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [variant]);
 
   useEffect(() => {
-    if (step !== 'success') {
+    if (!engagedRef.current || step === 'success') return;
+    if (!openedTrackedRef.current) {
+      openedTrackedRef.current = true;
+      trackQuoteEvent('quote_opened', { variant });
+    }
+    if (!trackedStepsRef.current.has(step)) {
+      trackedStepsRef.current.add(step);
       trackQuoteEvent(`quote_step_${step}`, { variant });
     }
   }, [step, variant]);
@@ -113,6 +154,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
   }, [step]);
 
   const selectService = (service: QuoteService) => {
+    engageFromInteraction();
     setData((d) => ({ ...d, service }));
     setStep(2);
   };
@@ -241,6 +283,10 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
     setData({ ...emptyData(), service: initialService ?? null });
     setStep(initialService ? 2 : 1);
     setError(null);
+    openedTrackedRef.current = false;
+    trackedStepsRef.current = new Set();
+    engagedRef.current = variant === 'modal';
+    if (variant === 'modal') trackEngagedProgress(initialService ? 2 : 1);
   };
 
   const isModal = variant === 'modal';
@@ -249,7 +295,23 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
     : 'w-full max-w-2xl mx-auto';
 
   return (
-    <div ref={containerRef} className={containerClass}>
+    <form
+      ref={containerRef}
+      className={containerClass}
+      name="quote-enquiry"
+      aria-label="Quote enquiry"
+      onPointerDown={engageFromInteraction}
+      onClick={engageFromInteraction}
+      onKeyDown={engageFromInteraction}
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (step === 2) {
+          goNext();
+          return;
+        }
+        if (step === 3) void handleSubmit(event);
+      }}
+    >
       {/* Progress bar */}
       {step !== 'success' && (
         <div className="mb-6">
@@ -276,7 +338,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
       )}
 
       <div>
-        {/* STEP 1 — Service */}
+        {/* STEP 1: Service */}
         {step === 1 && (
           <div
             key="step1"
@@ -308,7 +370,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
           </div>
         )}
 
-        {/* STEP 2 — Where, when, photos */}
+        {/* STEP 2: Where, when, photos */}
         {step === 2 && (
           <div
             key="step2"
@@ -468,12 +530,9 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
           </div>
         )}
 
-        {/* STEP 3 — Contact */}
+        {/* STEP 3: Contact */}
         {step === 3 && (
-          <form
-            key="step3"
-            onSubmit={handleSubmit}
-          >
+          <div key="step3">
             <StepHeading ref={stepHeadingRef} tabIndex={-1} className="font-heading text-2xl md:text-3xl text-navy mb-2">
               How do we reach you?
             </StepHeading>
@@ -595,7 +654,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
                 )}
               </button>
             </div>
-          </form>
+          </div>
         )}
 
         {/* SUCCESS */}
@@ -647,6 +706,6 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
           </div>
         )}
       </div>
-    </div>
+    </form>
   );
 };
