@@ -216,6 +216,7 @@ export default function ServicesPage() {
             { label: 'Repair references', href: '/case-studies', sublabel: 'General repair reference pages' },
             { label: 'Building problems', href: '/problems', sublabel: 'Warning signs and assessment guidance' },
             { label: 'Heritage hub', href: '/heritage', sublabel: 'Period materials and restoration guidance' },
+            { label: 'Pier and beam foundations', href: '/services/foundation-repairs/pier-beam', sublabel: 'Raised timber floors, piers, bearers and joists' },
             { label: 'About Romans', href: '/about', sublabel: 'The owner, the history and the crew' },
           ]}
           columns={3}

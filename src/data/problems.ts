@@ -601,6 +601,10 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
         "href": "/services/foundation-repairs/settlement-stabilisation"
       },
       {
+        "title": "Pier and Beam Foundation Work",
+        "href": "/services/foundation-repairs/pier-beam"
+      },
+      {
         "title": "Structural Crack Repair",
         "href": "/services/structural-repairs/structural-crack-repair"
       }

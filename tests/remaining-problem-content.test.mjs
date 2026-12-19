@@ -111,6 +111,10 @@ const identities = {
         "href": "/services/foundation-repairs/settlement-stabilisation"
       },
       {
+        "title": "Pier and Beam Foundation Work",
+        "href": "/services/foundation-repairs/pier-beam"
+      },
+      {
         "title": "Structural Crack Repair",
         "href": "/services/structural-repairs/structural-crack-repair"
       }
@@ -291,7 +295,7 @@ for (const [slug, identity] of Object.entries(identities)) {
   });
   test(`${slug}: avoids unsupported prices, prescriptive dimensions and fixed outcomes`, () => {
     const copy = JSON.stringify(PROBLEMS[slug]);
-    assert.doesNotMatch(copy, /\$\s*\d|\b\d+\s*(?:mm|years?|months?|weeks?|days?)\b|1:100|50–80|40–60|we see a lot|most homes|guaranteed|effectively unlimited/iu);
+    assert.doesNotMatch(copy, /\$\s*\d|\b\d+\s*(?:mm|years?|months?|weeks?|days?)\b|1:100|50[\u2013-]80|40[\u2013-]60|we see a lot|most homes|guaranteed|effectively unlimited/iu);
     assert.doesNotMatch(PROBLEMS[slug].signs.join(' '), /when (?:you|tapped|pushed)|marble test|scratch|straight edge/i);
     assert.match(copy, /assess|investigat/i);
     assert.match(PROBLEMS[slug].costBand, /scope|depends|affect|reflects|influence|determine/i);

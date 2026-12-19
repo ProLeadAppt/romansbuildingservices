@@ -1,4 +1,5 @@
 import { SEO } from '@/components/SEO';
+import { Link } from 'react-router-dom';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import { PlaceSchema, ServiceSchema } from '@/components/LocalSEO/StructuredData';
 import { AreaSuburbsLinks } from '@/components/AreaSuburbsLinks';
@@ -28,7 +29,7 @@ const InnerWestPage = () => (
       url="https://romansbuildingservices.com/areas/inner-west"
     />
     <ServiceSchema
-      service="Masonry and Heritage Restoration — Inner West"
+      service="Masonry and Heritage Restoration, Inner West"
       description="Terrace house brick restoration, tuckpointing, heritage repointing and retaining wall repairs across Newtown, Marrickville, Leichhardt, Balmain and Strathfield."
       url="https://romansbuildingservices.com/areas/inner-west"
     />
@@ -52,7 +53,7 @@ const InnerWestPage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            We work on terraces, cottages, shopfronts and other masonry buildings in Balmain and across Sydney’s Inner West. Include your suburb, photographs and a short description of the work when discussing scope and availability with Romans.
+            We work on terraces, cottages, shopfronts and other masonry buildings in <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain</Link> and across Sydney’s Inner West. Include your suburb, photographs and a short description of the work when discussing scope and availability with Romans.
           </p>
           <p className="font-body text-text-secondary mb-6">
             On older brickwork, the existing material and joint condition guide repointing and restoration. Later paint, render and repairs can affect the options. Retain sound fabric where appropriate and agree any trial work, material match and finish before extending the repair.
