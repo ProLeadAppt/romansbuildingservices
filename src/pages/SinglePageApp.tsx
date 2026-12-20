@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { SEO } from '@/components/SEO';
 import { RomansPremiumHeroSection } from '@/components/RomansPremiumHeroSection';
 import { HomeProblemNavigator } from '@/components/home/HomeProblemNavigator';
+import { MasonryScopeHelper } from '@/components/home/MasonryScopeHelper';
 import { CraftHomeSections } from '@/components/home/CraftHomeSections';
 import { HowWeWorkSection } from '@/components/HowWeWorkSection';
 import { HomeFAQSection } from '@/components/HomeFAQSection';
@@ -28,6 +29,7 @@ const SinglePageApp = () => (
     <RomansPremiumHeroSection videoSrc="" />
     <CraftHomeSections />
     <HomeProblemNavigator />
+    <MasonryScopeHelper />
     <HowWeWorkSection />
     <HomeFAQSection />
     <Suspense fallback={<div className="min-h-96 bg-navy" aria-hidden="true" />}>
