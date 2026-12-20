@@ -12,6 +12,8 @@ import { getSuburb } from '@/data/suburbs';
 import { QuoteCTAButton } from '@/components/quote';
 import type { QuoteService } from '@/components/quote';
 import { serviceImageMetadata } from '@/data/serviceImageMetadata';
+import { DecisionTable } from '@/components/DecisionTable';
+import { SERVICE_DECISION_TABLES } from '@/data/decisionTables';
 
 interface ServiceFeature {
   icon: LucideIcon;
@@ -109,6 +111,8 @@ export const ServicePageTemplate = ({
       return s ? { label: s.name, href: `/suburbs/${slug}`, sublabel: s.parentAreaName } : null;
     })
     .filter((x): x is { label: string; href: string; sublabel: string } => x !== null);
+
+  const decisionTable = SERVICE_DECISION_TABLES[title];
 
   const relatedGuides = (() => {
     const lower = title.toLowerCase();
@@ -435,6 +439,8 @@ export const ServicePageTemplate = ({
           </div>
         </section>
       )}
+
+      {decisionTable ? <DecisionTable {...decisionTable} /> : null}
 
       {/* FAQs */}
       {faqs.length> 0 && (

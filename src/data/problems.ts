@@ -57,7 +57,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
     "faqs": [
       {
         "question": "Can concrete cancer spread to other parts of the building?",
-        "answer": "It is not an infection. Similar exposure or construction conditions may affect other areas, but one damaged balcony does not establish that every balcony needs the same work. Assessment should consider nearby areas and whether wider investigation or testing is warranted."
+        "answer": "No. Concrete cancer is not an infection. Similar exposure or construction conditions may affect other areas, but one damaged balcony does not establish that every balcony needs the same work. Assessment should consider nearby areas and whether wider investigation or testing is warranted."
       },
       {
         "question": "How long does a concrete cancer repair last?",
@@ -65,7 +65,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
       },
       {
         "question": "We are a strata committee: how do we budget for this?",
-        "answer": "Give the strata manager or committee the location, earlier reports and photographs taken from a safe position. Establish who can authorise investigation and immediate safety measures. A defined scope should distinguish urgent work from work an engineer or relevant specialist considers safe to stage; a budget preference alone cannot determine what can wait."
+        "answer": "Start with location, earlier reports and photographs taken from a safe position, then give those to the strata manager or committee. Establish who can authorise investigation and immediate safety measures. A defined scope should distinguish urgent work from work an engineer or relevant specialist considers safe to stage; a budget preference alone cannot determine what can wait."
       },
       {
         "question": "Is painting over concrete cancer a real fix?",
@@ -235,7 +235,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
     "faqs": [
       {
         "question": "Can drainage repairs save a leaning retaining wall?",
-        "answer": "Possibly, but improved drainage does not restore lost support or reverse every form of movement. An assessment must establish whether the wall can remain and what additional work is needed."
+        "answer": "Drainage repairs may help, but improved drainage does not restore lost support or reverse every form of movement. An assessment must establish whether the wall can remain and what additional work is needed."
       },
       {
         "question": "Do I need council approval?",
@@ -247,7 +247,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
       },
       {
         "question": "How long will the repaired wall last?",
-        "answer": "That depends on the existing condition, repair design, exposure and maintenance. Ask what the proposed work addresses and which written warranty terms apply rather than relying on a generic lifespan."
+        "answer": "No generic lifespan can be given. Durability depends on the existing condition, repair design, exposure and maintenance. Ask what the proposed work addresses and which written warranty terms apply rather than relying on a generic lifespan."
       }
     ],
     "relatedServices": [
@@ -672,7 +672,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
       },
       {
         "question": "How long will the repairs last?",
-        "answer": "That depends on the existing stack, exposure, specified materials and maintenance. Request inspection guidance and the actual warranty terms for the agreed work."
+        "answer": "No fixed repair life can be promised. Durability depends on the existing stack, exposure, specified materials and maintenance. Request inspection guidance and the actual warranty terms for the agreed work."
       },
       {
         "question": "Can a damaged chimney be removed?",
@@ -853,7 +853,7 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
         "href": "/services/concrete-repairs/concrete-cancer"
       },
       {
-        "title": "Strata Building Repairs",
+        "title": "Strata Repairs",
         "href": "/services/remedial-building/strata-repairs"
       },
       {

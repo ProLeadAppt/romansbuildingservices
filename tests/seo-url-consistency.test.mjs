@@ -96,7 +96,8 @@ test('structured page and collection URLs share the canonical policy', () => {
   assert.equal(service.availableChannel.servicePhone['@type'], 'ContactPoint');
   assert.equal(service.availableChannel.servicePhone.telephone, service.provider.telephone);
   assert.equal(service.hasOfferCatalog, undefined);
-  assert.equal(service.provider.priceRange, '$$');
+  assert.equal(service.provider['@type'], 'Organization');
+  assert.equal(service.provider.priceRange, undefined);
   assert.equal(service.provider.taxID, '85 004 290 080');
   assert.equal(service.provider.address, undefined);
   assert.equal(service.provider.geo, undefined);
@@ -262,7 +263,7 @@ test('flagged article pages publish Article schema with git dates and a real ima
     assert.equal(article.author.name, 'Romans Building Services');
     dom.window.close();
   }
-  assert.equal(pageDates('problems/rising-damp').dateModified, '2026-12-12');
+  assert.equal(pageDates('problems/rising-damp').dateModified, '2026-12-20');
   for (const study of caseStudies) {
     const dates = pageDates(`case-studies/${study.slug}`);
     assert.match(dates.datePublished, /^\d{4}-\d{2}-\d{2}$/);

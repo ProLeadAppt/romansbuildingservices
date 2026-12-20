@@ -106,7 +106,7 @@ Work on footings and below-ground structures.
 
 ### Remedial Building
 Compliance-driven repair work, often strata- or insurance-led.
-- Strata Building Repairs - full-scope strata remedial
+- Strata Repairs: masonry and concrete on common property
 - Structural Defect Repair - typically from building defect reports
 - Building Compliance Upgrades - meeting current codes
 - Emergency Building Repairs - discuss safety, scope and availability
