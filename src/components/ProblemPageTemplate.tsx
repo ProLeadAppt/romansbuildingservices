@@ -17,6 +17,8 @@ import { QuoteCTAButton } from '@/components/quote';
 import { toCanonicalPageUrl } from '@/lib/seoUrls';
 import { PROBLEM_TO_SUBURBS } from '@/data/serviceProblemMap';
 import { getSuburb } from '@/data/suburbs';
+import { DecisionTable } from '@/components/DecisionTable';
+import { PROBLEM_DECISION_TABLES } from '@/data/decisionTables';
 
 type UrgencyLevel = 'low' | 'medium' | 'high';
 
@@ -171,7 +173,7 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
   const badge = urgencyBadge[urgency];
   const schemas = buildProblemSchema(props);
 
-  // Suburbs where we commonly see this problem — internal cross-links
+  // Suburbs where we commonly see this problem: internal cross-links
   const suburbSlugs = PROBLEM_TO_SUBURBS[slug] ?? [];
   const relatedSuburbs = suburbSlugs
     .map((s) => {
@@ -180,7 +182,7 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
     })
     .filter((x): x is { label: string; href: string; sublabel: string } => x !== null);
 
-  // Areas where this problem has its own dedicated page — drives crawlers
+  // Areas where this problem has its own dedicated page: drives crawlers
   // down to the area-specific variants and helps users navigate to their
   // region's version of this page.
   const areaVariants = getAreasForProblem(slug);
@@ -376,6 +378,8 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
         </div>
       </section>
 
+      {PROBLEM_DECISION_TABLES[slug] ? <DecisionTable {...PROBLEM_DECISION_TABLES[slug]} /> : null}
+
       {/* FAQ */}
       {faqs.length> 0 && (
         <section className="py-16 bg-white">
@@ -422,7 +426,7 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
         </section>
       )}
 
-      {/* Area-specific guides — link down to the problem×area pages */}
+      {/* Area-specific guides link down to the problem by area pages */}
       {areaVariants.length> 0 && (
         <section className="py-14 bg-bg-light">
           <div className="container mx-auto px-4 max-w-4xl">
@@ -454,7 +458,7 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
       {relatedSuburbs.length> 0 && (
         <RelatedLinksBlock
           heading={`Where we see ${name.toLowerCase()} most often`}
-          intro="Some suburbs have more of this problem than others — the local housing stock, age, and coastal exposure all play a part. Click through for the local context."
+          intro="Some suburbs have more of this problem than others. The local housing stock, age, and coastal exposure all play a part. Click through for the local context."
           items={relatedSuburbs}
           icon={MapPin}
           columns={3}

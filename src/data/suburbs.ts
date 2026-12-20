@@ -795,9 +795,11 @@ const SUBURBS: Record<string, SuburbData> = {
     slug: 'parramatta',
     parentAreaName: 'Sydney Metro',
     parentAreaHref: '/areas/greater-sydney',
-    metaTitle: 'Parramatta Commercial & Heritage Masonry | Romans',
+    metaTitle: 'Facade & Masonry Repairs Parramatta | Romans',
     metaDescription:
-      'Parramatta masonry repair guidance. Discuss property condition, materials, access and assessment with Romans Building Services.',
+      'Commercial facade maintenance and facade repair in Parramatta, plus masonry. Discuss the building, materials and access with Romans.',
+    quickAnswer:
+      'Romans Building Services does commercial facade maintenance and facade repair in Parramatta. Other work on this page includes heritage colonial sandstone restoration, concrete cancer treatment, structural crack stitching, heritage lime mortar repointing and retaining wall construction.',
     heroTagline:
       'Commercial masonry, heritage restoration and structural repairs across Parramatta and Westmead.',
     intro: [

@@ -20,6 +20,7 @@ const SUBURB_SERVICE_LINKS = [
   { label: 'Foundation Repairs', href: '/services/foundation-repairs', sublabel: 'Underpinning, settlement' },
   { label: 'Building Restoration', href: '/services/building-restoration', sublabel: 'Full facade & interior' },
   { label: 'Remedial Building', href: '/services/remedial-building', sublabel: 'Strata & defects' },
+  { label: 'Strata Repairs', href: '/services/remedial-building/strata-repairs', sublabel: 'Masonry and concrete on common property' },
 ];
 
 export interface NearbySuburb {
@@ -45,6 +46,8 @@ export interface SuburbPageProps {
   services: string[];
   faqs: SuburbFAQ[];
   nearbySuburbs: NearbySuburb[];
+  /** Optional answer shown above the shared suburb summary. */
+  quickAnswer?: string;
   placeLabel?: string;
   localResources?: Array<{ title: string; description: string; url: string }>;
 }
@@ -64,6 +67,7 @@ export const SuburbPageTemplate = ({
   services,
   faqs,
   nearbySuburbs,
+  quickAnswer,
   placeLabel,
   localResources,
 }: SuburbPageProps) => {
@@ -84,7 +88,7 @@ export const SuburbPageTemplate = ({
         url={fullUrl}
       />
       <ServiceSchema
-        service={`Masonry and Building Services — ${name}`}
+        service={`Masonry and Building Services in ${name}`}
         description={metaDescription}
         url={fullUrl}
       />
@@ -141,6 +145,11 @@ export const SuburbPageTemplate = ({
           <p className="font-body text-xs font-semibold uppercase tracking-[0.18em] text-amber mb-3">
             Quick answer
           </p>
+          {quickAnswer ? (
+            <p className="font-body text-lg text-text-secondary leading-relaxed mb-4">
+              {quickAnswer}
+            </p>
+          ) : null}
           <p className="font-body text-lg text-text-secondary leading-relaxed">
             Discuss masonry, heritage restoration and structural repair in {name} with Romans Building Services.
             Assessment of the property's construction, condition and access informs the proposed scope;
@@ -198,7 +207,7 @@ export const SuburbPageTemplate = ({
         </section>
       )}
 
-      {/* Recent work — photos from real projects similar to this suburb */}
+      {/* Recent work: photos from real projects similar to this suburb */}
       <SuburbGallery
         suburbSlug={slug}
         suburbName={name}
@@ -224,7 +233,7 @@ export const SuburbPageTemplate = ({
         </div>
       </section>
 
-      {/* Services we offer in this suburb — cross-links to every tier-1 service */}
+      {/* Services we offer in this suburb: cross-links to every tier-1 service */}
       <RelatedLinksBlock
         heading={`Masonry & building services we offer in ${name}`}
         intro="Full scope of work Romans Building Services handles across Sydney. Click through for detail on each service."
@@ -239,7 +248,7 @@ export const SuburbPageTemplate = ({
         <section className="py-16 bg-bg-off-white">
           <div className="container mx-auto px-4 max-w-3xl">
             <h2 className="font-heading text-2xl md:text-3xl text-navy mb-8 text-center">
-              Common Questions — {name}
+              Common Questions in {name}
             </h2>
             <div className="space-y-4">
               {faqs.map((faq, i) => (
@@ -259,7 +268,7 @@ export const SuburbPageTemplate = ({
         </section>
       )}
 
-      {/* Problem × area pages for this suburb's parent area — cross-link
+      {/* Problem by area pages for this suburb's parent area: cross-link
           to the structural/masonry issues common in this region */}
       <AreaProblemLinks areaSlug={parentAreaHref.replace('/areas/', '')} />
 
