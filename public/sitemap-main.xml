@@ -3,6 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://romansbuildingservices.com/</loc>
+    <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/" />
     <changefreq>weekly</changefreq>
@@ -10,6 +11,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/about/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/about/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/about/" />
     <changefreq>monthly</changefreq>
@@ -17,6 +19,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/services/</loc>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/services/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/services/" />
     <changefreq>monthly</changefreq>
@@ -24,6 +27,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/gallery/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/gallery/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/gallery/" />
     <changefreq>weekly</changefreq>
@@ -31,6 +35,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/contact/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/contact/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/contact/" />
     <changefreq>yearly</changefreq>
@@ -38,6 +43,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/areas/</loc>
+    <lastmod>2026-12-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/areas/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/areas/" />
     <changefreq>monthly</changefreq>
@@ -45,6 +51,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/learn/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/learn/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/learn/" />
     <changefreq>monthly</changefreq>
@@ -52,6 +59,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/learn/masonry-vs-remedial-building/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/learn/masonry-vs-remedial-building/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/learn/masonry-vs-remedial-building/" />
     <changefreq>monthly</changefreq>
@@ -59,6 +67,7 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/learn/repointing-signs/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/learn/repointing-signs/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/learn/repointing-signs/" />
     <changefreq>monthly</changefreq>
@@ -66,11 +75,11 @@
   </url>
   <url>
     <loc>https://romansbuildingservices.com/learn/concrete-cancer-sydney/</loc>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://romansbuildingservices.com/learn/concrete-cancer-sydney/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://romansbuildingservices.com/learn/concrete-cancer-sydney/" />
-    <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/</loc><lastmod>2026-10-11</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

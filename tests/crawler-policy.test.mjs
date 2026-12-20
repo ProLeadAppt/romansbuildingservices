@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
 const expectedAgents = ['Googlebot','Googlebot-Image','Googlebot-News','Google-InspectionTool','GoogleOther','Bingbot','msnbot','BingPreview','DuckDuckBot','Applebot','YandexBot','GPTBot','ChatGPT-User','OAI-SearchBot','ClaudeBot','Claude-Web','anthropic-ai','PerplexityBot','Perplexity-User','Google-Extended','Applebot-Extended','Bytespider','CCBot','cohere-ai','FacebookBot','Meta-ExternalAgent','Amazonbot','DiffbotBot','Diffbot','MistralAI-User','MistralAI','YouBot','Timpibot','xAI-Bot','GrokBot','*'];
-const expectedSitemaps = ['sitemap.xml','sitemap-main.xml','sitemap-services.xml','sitemap-areas.xml','sitemap-problems.xml','sitemap-problem-areas.xml','sitemap-service-areas.xml','sitemap-heritage.xml','sitemap-images.xml','sitemap-llms.xml'];
+const expectedSitemaps = ['sitemap.xml','sitemap-main.xml','sitemap-services.xml','sitemap-areas.xml','sitemap-problems.xml','sitemap-problem-areas.xml','sitemap-service-areas.xml','sitemap-heritage.xml','sitemap-case-studies.xml','sitemap-images.xml','sitemap-llms.xml'];
 
 // Evaluate the file's literal-prefix rules with REP group selection and
 // longest-match precedence. No HTTP requests, including excluded paths.
@@ -51,4 +51,19 @@ test('sitemap index keeps ten child URLs without fabricated index modification d
 
  assert.match(fs.readFileSync('src/pages/learn/RepairQuotesPage.tsx','utf8'),/datePublished: '2026-10-11'/);
  if (fs.existsSync('dist/sitemap.xml')) assert.equal(fs.readFileSync('dist/sitemap.xml','utf8'),text);
+});
+
+test('every child sitemap URL publishes a W3C lastmod date',()=>{
+ const files=['main','services','areas','problems','problem-areas','service-areas','heritage','case-studies','images','llms'];
+ for (const name of files) {
+  const xml=fs.readFileSync(`public/sitemap-${name}.xml`,'utf8');
+  const blocks=[...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m=>m[1]);
+  assert.ok(blocks.length>0, name);
+  for (const block of blocks) {
+   const loc=block.match(/<loc>([^<]+)<\/loc>/)?.[1];
+   const lastmod=block.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];
+   assert.ok(loc, name);
+   assert.match(lastmod ?? '', /^\d{4}-\d{2}-\d{2}$/, `${name} ${loc}`);
+  }
+ }
 });
