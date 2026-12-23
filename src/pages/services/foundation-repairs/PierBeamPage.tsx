@@ -9,8 +9,8 @@ const PierBeamPage = () => {
     <ServicePageTemplate
       title="Pier & Beam Foundation Work"
       h1="Pier and Beam Foundation Repair in Sydney"
-      metaTitle="Pier & Beam Foundation Repair Sydney | Romans"
-      metaDescription="Pier and beam foundation repair in Sydney. We inspect subfloors, piers, bearers and joists, then plan support repairs and floor reinstatement."
+      metaTitle="Pier and Beam Foundation Repair Sydney | Romans"
+      metaDescription="Need pier and beam foundation repair in Sydney? Call Romans on 0414 922 276 to discuss subfloor, pier, bearer and joist assessment."
       heroImage="/gallery/thumbs/romansstone_1569273163_2139540821744323162_2394650725.webp"
       parentService={{ title: 'Foundation Repairs', href: '/services/foundation-repairs' }}
       siblingServices={siblings}
@@ -100,6 +100,10 @@ const PierBeamPage = () => {
         }
       ]}
       faqs={[
+        {
+          question: "What is pier and beam foundation repair?",
+          answer: "It is repair of the raised timber floor system, including piers or stumps, bearers, joists and related supports. Assessment looks at the whole assembly, because movement in one part can affect the floor above. Suburb or photographs alone do not establish which component needs work."
+        },
         {
           question: "How do I know if piers or stumps need repair?",
           answer: "Sloping or springy floors, gaps and sticking doors can indicate a problem, but several components may be involved. Arrange a safe assessment rather than entering the subfloor yourself. Sudden movement or an unstable floor requires prompt professional safety advice."
