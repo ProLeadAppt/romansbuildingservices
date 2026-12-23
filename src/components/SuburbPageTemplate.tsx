@@ -40,6 +40,8 @@ export interface SuburbPageProps {
   parentAreaHref: string;
   metaTitle: string;
   metaDescription: string;
+  /** Visible page heading. Defaults to the shared masonry heading so other suburbs stay unchanged. */
+  h1?: string;
   heroTagline: string;
   intro: string[];
   housingContext: string;
@@ -61,6 +63,7 @@ export const SuburbPageTemplate = ({
   parentAreaHref,
   metaTitle,
   metaDescription,
+  h1,
   heroTagline,
   intro,
   housingContext,
@@ -131,7 +134,7 @@ export const SuburbPageTemplate = ({
         <div className="container mx-auto px-4 text-center">
           <h1
             className="font-heading text-4xl md:text-5xl text-white mb-4">
-            Masonry &amp; Restoration in {name}
+            {h1 ?? `Masonry & Restoration in ${name}`}
           </h1>
           <p
             className="font-body text-white/70 max-w-2xl mx-auto text-lg">

@@ -47,7 +47,9 @@ test('canonical pages use production HTTPS and a trailing slash without credenti
     '//preview.invalid/contact', 'https://romansbuildingservices.com/contact////']) {
     assert.equal(toCanonicalPageUrl(input), `${production}/contact/`, input);
   }
-  for (const input of ['', '/', '?email=private', '#private', 'http://[invalid', 'javascript:alert(1)']) {
+  for (const input of ['', '/', '?email=private', '#private', 'http://[invalid', 'javascript:alert(1)',
+    '/?utm_source=google&utm_medium=cpc&utm_campaign=spring',
+    'https://romansbuildingservices.com/?utm_source=newsletter&utm_medium=email']) {
     assert.equal(toCanonicalPageUrl(input), `${production}/`, input);
   }
   assert.equal(toCanonicalPageUrl('/guide.v2'), `${production}/guide.v2/`);
