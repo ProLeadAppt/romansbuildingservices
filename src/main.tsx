@@ -102,7 +102,7 @@ const FoundationStonePage = lazy(() => import('./pages/services/foundation-repai
 const PierBeamPage = lazy(() => import('./pages/services/foundation-repairs/PierBeamPage'))
 const SettlementStabilisationPage = lazy(() => import('./pages/services/foundation-repairs/SettlementStabilisationPage'))
 
-// Service × Area combos (dynamic — rendered from data/serviceAreas.ts)
+// Service × Area combos (dynamic: rendered from data/serviceAreas.ts)
 const ServiceAreaPage = lazy(() => import('./pages/services/ServiceAreaPage'))
 
 // Remedial building sub-services
@@ -122,19 +122,19 @@ const HawkesburyWesternSydneyPage = lazy(() => import('./pages/areas/HawkesburyW
 const RepairQuotesPage = lazy(() => import('./pages/learn/RepairQuotesPage'))
 const GreaterSydneyPage = lazy(() => import('./pages/areas/GreaterSydneyPage'))
 
-// Suburb pages (dynamic — rendered from data/suburbs.ts)
+// Suburb pages (dynamic: rendered from data/suburbs.ts)
 const SuburbPage = lazy(() => import('./pages/areas/suburbs/SuburbPage'))
 
-// Problem pages (dynamic — rendered from data/problems.ts)
+// Problem pages (dynamic: rendered from data/problems.ts)
 const ProblemsHubPage = lazy(() => import('./pages/problems/ProblemsHubPage'))
 const ProblemPage = lazy(() => import('./pages/problems/ProblemPage'))
 const ProblemAreaPage = lazy(() => import('./pages/problems/ProblemAreaPage'))
 
-// Heritage era pages (dynamic — rendered from data/heritage.ts)
+// Heritage era pages (dynamic: rendered from data/heritage.ts)
 const HeritageHubPage = lazy(() => import('./pages/heritage/HeritageHubPage'))
 const HeritageEraPage = lazy(() => import('./pages/heritage/HeritageEraPage'))
 
-// Case studies (dynamic — rendered from data/caseStudies.ts)
+// Case studies (dynamic: rendered from data/caseStudies.ts)
 const CaseStudiesIndexPage = lazy(() => import('./pages/case-studies/CaseStudiesIndexPage'))
 const CaseStudyPage = lazy(() => import('./pages/case-studies/CaseStudyPage'))
 
@@ -235,7 +235,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/services/remedial-building/emergency-repairs" element={<L><EmergencyRepairsPage /></L>} />
           <Route path="/services/remedial-building/emergency-structural" element={<L><EmergencyStructuralSupportPage /></L>} />
 
-          {/* Service × Area combo pages (dynamic — only hand-written combos render) */}
+          {/* Service × Area combo pages (dynamic: only hand-written combos render) */}
           <Route path="/services/:service/:area" element={<L><ServiceAreaPage /></L>} />
 
           {/* Area pages */}

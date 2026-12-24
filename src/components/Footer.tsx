@@ -16,7 +16,7 @@ const quickLinks = [
   { label: 'Contact', to: '/contact' },
 ];
 
-// Popular suburbs — one column of high-value internal links for SEO + navigation
+// Popular suburbs: one column of high-value internal links for SEO + navigation
 const popularSuburbs = [
   { label: 'Paddington', to: '/suburbs/paddington' },
   { label: 'Mosman', to: '/suburbs/mosman' },

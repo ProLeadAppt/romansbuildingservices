@@ -10,7 +10,7 @@ const expected = [
   {
     "slug": "federation-home-restoration",
     "name": "Federation Home Restoration",
-    "era": "1890 – 1915",
+    "era": "1890 to 1915",
     "relatedServices": [
       {
         "title": "Heritage Brick Repairs",
@@ -39,7 +39,7 @@ const expected = [
   {
     "slug": "victorian-terrace-restoration",
     "name": "Victorian Terrace Restoration",
-    "era": "1840 – 1900",
+    "era": "1840 to 1900",
     "relatedServices": [
       {
         "title": "Heritage Brick Repairs",
@@ -68,7 +68,7 @@ const expected = [
   {
     "slug": "colonial-sandstone-buildings",
     "name": "Colonial Sandstone Building Restoration",
-    "era": "1788 – 1880",
+    "era": "1788 to 1880",
     "relatedServices": [
       {
         "title": "Heritage Stone Restoration",
@@ -97,7 +97,7 @@ const expected = [
   {
     "slug": "art-deco-building-restoration",
     "name": "Art Deco Building Restoration",
-    "era": "1925 – 1945",
+    "era": "1925 to 1945",
     "relatedServices": [
       {
         "title": "Building Restoration",
@@ -126,7 +126,7 @@ const expected = [
   {
     "slug": "inter-war-cottage-restoration",
     "name": "Inter-war Cottage Restoration",
-    "era": "1918 – 1945",
+    "era": "1918 to 1945",
     "relatedServices": [
       {
         "title": "Heritage Brick Repairs",

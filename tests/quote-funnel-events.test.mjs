@@ -97,6 +97,16 @@ test('choosing a service advances from step 1 to step 2 and records the real fun
   assert.deepEqual(tracked.map(entry => entry.eventName), ['quote_opened', 'quote_step_1', 'quote_step_2']);
 });
 
+test('Not Sure advances from step 1 and a tap-to-call link is available first', async () => {
+  await mount('inline');
+  const call = document.querySelector('a[href="tel:0414922276"]');
+  assert.ok(call, 'step 1 should offer a tap-to-call link');
+  assert.match(call.textContent, /0414 922 276/);
+  await click(button('Not Sure: we will work it out'));
+  assert.match(document.body.textContent, /Where and when/);
+  assert.deepEqual(tracked.map(entry => entry.eventName), ['quote_opened', 'quote_step_1', 'quote_step_2']);
+});
+
 test('opening the modal quote records quote_opened and the first visible step', async () => {
   await mount('modal');
   assert.deepEqual(tracked.map(entry => entry.eventName), ['quote_opened', 'quote_step_1']);

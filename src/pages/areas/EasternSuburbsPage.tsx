@@ -28,7 +28,7 @@ const EasternSuburbsPage = () => (
       url="https://romansbuildingservices.com/areas/eastern-suburbs"
     />
     <ServiceSchema
-      service="Masonry and Heritage Restoration — Eastern Suburbs"
+      service="Masonry and Heritage Restoration, Eastern Suburbs"
       description="Sandstone terrace restoration, period home brick repairs, retaining walls and heritage repointing across Paddington, Woollahra, Bondi, Double Bay and Rose Bay."
       url="https://romansbuildingservices.com/areas/eastern-suburbs"
     />

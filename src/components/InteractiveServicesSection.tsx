@@ -47,7 +47,7 @@ export const InteractiveServicesSection = () => {
   return (
     <section className="bg-navy texture-grain py-28 px-6">
       <div className="max-w-7xl mx-auto">
-        {/* Heading — left-aligned */}
+        {/* Heading: left-aligned */}
         <div>
           <h2 className="font-heading text-3xl lg:text-4xl text-white">What We Do</h2>
           <span className="accent-line mt-4 mb-6" />
@@ -56,7 +56,7 @@ export const InteractiveServicesSection = () => {
           </p>
         </div>
 
-        {/* Featured services — large photo cards */}
+        {/* Featured services: large photo cards */}
         <div
           className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
           {featuredServices.map((service) => (
@@ -83,7 +83,7 @@ export const InteractiveServicesSection = () => {
           ))}
         </div>
 
-        {/* Secondary services — compact horizontal cards */}
+        {/* Secondary services: compact horizontal cards */}
         <div
           className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
           {secondaryServices.map((service) => (

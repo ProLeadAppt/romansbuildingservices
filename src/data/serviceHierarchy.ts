@@ -96,7 +96,7 @@ export const serviceHierarchy: ServiceCategory[] = [
       { title: 'Foundation Underpinning', slug: 'underpinning', metaTitle: 'Foundation Underpinning Sydney | Romans', metaDescription: 'Sydney foundation underpinning enquiries. Assessment-led repair planning, engineering, access considerations and property-specific approvals.' },
       { title: 'Structural Foundation Repairs', slug: 'structural-foundation', metaTitle: 'Sydney Foundation Repairs | Romans', metaDescription: 'Sydney structural foundation repair enquiries. Investigating footing defects, selecting repairs and planning safe access, design and approvals.' },
       { title: 'Foundation Stone Repairs', slug: 'foundation-stone', metaTitle: 'Foundation Stone Repairs Sydney | Romans', metaDescription: 'Sydney stone and brick foundation repair enquiries. Compatible materials, moisture investigation and assessment-led heritage repair planning.' },
-      { title: 'Pier & Beam Foundation Work', slug: 'pier-beam', metaTitle: 'Pier and Beam Foundation Repair Sydney | Romans', metaDescription: 'Need pier and beam foundation repair in Sydney? Call Romans on 0414 922 276 to discuss subfloor, pier, bearer and joist assessment.' },
+      { title: 'Pier & Beam Foundation Work', slug: 'pier-beam', metaTitle: 'Pier and Beam Floor Repair Sydney | Romans', metaDescription: 'Sloping or springy floors? Call Romans on 0414 922 276 to discuss pier, bearer and joist assessment in Sydney.' },
       { title: 'Settlement Stabilisation', slug: 'settlement-stabilisation', metaTitle: 'Settlement Stabilisation Sydney | Romans', metaDescription: 'Sydney settlement investigation and repair enquiries. Movement assessment, ground and drainage considerations, and engineer-led stabilisation planning.' },
     ],
   },
@@ -107,7 +107,7 @@ export const serviceHierarchy: ServiceCategory[] = [
     metaTitle: 'Sydney Remedial Building | Romans',
     metaDescription: 'Sydney remedial building, strata repairs and make-safe work. Discuss repair scope and any engineering or consultant input required with Minas.',
     subServices: [
-      { title: 'Strata Repairs', slug: 'strata-repairs', metaTitle: 'Strata Repairs Sydney | Romans', metaDescription: 'Strata repairs in Sydney for masonry and concrete on common property. Discuss scope, access, resident notices and records with Romans.' },
+      { title: 'Strata Repairs', slug: 'strata-repairs', metaTitle: 'Strata Masonry and Concrete Repairs Sydney | Romans', metaDescription: 'Strata masonry and concrete repairs on Sydney common property. Discuss scope, access, notices and records with Romans.' },
       { title: 'Structural Defect Repair', slug: 'structural-defect', metaTitle: 'Structural Defect Repairs Sydney | Romans', metaDescription: 'Sydney structural defect repair enquiries. Engineer-defined repair scopes, safe access, documentation and coordination of required specialist work.' },
       { title: 'Building Compliance Upgrades', slug: 'compliance-upgrades', metaTitle: 'Compliance Upgrades Sydney | Romans Building Services', metaDescription: 'Sydney building upgrade enquiries. Defined compliance scopes, specialist design, approvals and documented construction work for existing buildings.' },
       { title: 'Emergency Building Repairs', slug: 'emergency-repairs', metaTitle: 'Emergency Building Repairs Sydney | Romans', metaDescription: 'Sydney emergency building repair enquiries. Safety precautions, assessment, temporary works and permanent repair planning, subject to availability.' },

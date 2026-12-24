@@ -70,7 +70,7 @@ export const HeritageEraPageTemplate = ({ data }: { data: HeritageEraData }) => 
               href="tel:0414922276"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-amber text-navy font-body font-medium hover:bg-amber-light transition-colors">
               <Phone className="w-4 h-4" />
-              Call Minas — 0414 922 276
+              Call Minas on 0414 922 276
             </a>
           </div>
         </div>

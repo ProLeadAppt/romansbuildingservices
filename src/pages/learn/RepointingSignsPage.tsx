@@ -118,7 +118,7 @@ const RepointingSignsPage = () => {
         schemaJson={articleSchema}
       />
       <CollectionPageSchema
-        name="Signs you need repointing — related guides and service pages"
+        name="Signs you need repointing: related guides and service pages"
         description="Supporting pages for mortar failure, masonry repair and remedial construction in Sydney."
         url="https://romansbuildingservices.com/learn/repointing-signs"
         items={relatedPages}

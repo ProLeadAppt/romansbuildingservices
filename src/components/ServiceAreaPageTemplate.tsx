@@ -48,7 +48,7 @@ export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPag
       <SEOHead title={metaTitle} description={metaDescription} canonical={canonicalUrl} />
       <BreadcrumbSchema items={breadcrumbs} />
       <ServiceSchema
-        service={`${service.title} — ${area.name}`}
+        service={`${service.title}, ${area.name}`}
         description={metaDescription}
         url={canonicalUrl}
       />
@@ -95,13 +95,13 @@ export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPag
               href="tel:0414922276"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-amber text-navy font-body font-medium hover:bg-amber-light transition-colors">
               <Phone className="w-4 h-4" />
-              Call Minas — 0414 922 276
+              Call Minas on 0414 922 276
             </a>
           </div>
         </div>
       </section>
 
-      {/* Area-specific service context — unique content for this combo */}
+      {/* Area-specific service context: unique content for this combo */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-3xl">
           <h2
@@ -119,7 +119,7 @@ export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPag
         </div>
       </section>
 
-      {/* Service scope — pulled from canonical service data */}
+      {/* Service scope: pulled from canonical service data */}
       <section className="py-16 bg-stone-50">
         <div className="container mx-auto px-4 max-w-4xl">
           <h2 className="font-heading text-2xl text-navy mb-3">What's included in {service.title.toLowerCase()}</h2>
@@ -194,7 +194,7 @@ export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPag
               to={service.route}
               className="block p-5 bg-stone-50 border border-stone-200 rounded-md hover:border-amber transition-colors">
               <div className="font-heading text-navy mb-1">All {service.title.toLowerCase()} services</div>
-              <div className="font-body text-sm text-text-muted">Full scope across Sydney — not just {area.name}.</div>
+              <div className="font-body text-sm text-text-muted">Full scope across Sydney, not just {area.name}.</div>
             </Link>
             <Link
               to={area.href}

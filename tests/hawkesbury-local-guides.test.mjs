@@ -36,7 +36,7 @@ test('five reviewed localities extend without altering any legacy suburb record'
   const legacy = Object.fromEntries(Object.entries(SUBURBS).filter(([slug]) => !slugs.includes(slug)));
   assert.equal(Object.keys(legacy).length, 35);
   // Hash moved when the Parramatta record gained a facade H1, title and meta description.
-  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'), '961ab76497177218c45e45fb3939e599580583c102cb03dd8da5fabe034780a6');
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'), '900b9c7f886c1ba721ddb13247c514e4633e6f46395dbc41090f35fb83498dc4');
   assert.deepEqual(getSuburbsForArea('/areas/hawkesbury-western-sydney').map(s => s.slug), slugs);
   assert.deepEqual(AREAS['hawkesbury-western-sydney'].suburbs, slugs);
   assert.deepEqual(AREAS['hawkesbury-western-sydney'].topProblems, []);

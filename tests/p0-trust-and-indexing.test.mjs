@@ -80,4 +80,21 @@ test('Netlify defines the baseline browser security headers supported without br
   assert.match(config, /X-Content-Type-Options\s*=\s*"nosniff"/);
   assert.match(config, /Referrer-Policy\s*=/);
   assert.match(config, /Permissions-Policy\s*=/);
+  assert.match(config, /X-Frame-Options\s*=\s*"DENY"/);
+  assert.match(config, /Content-Security-Policy\s*=/);
+  assert.match(config, /frame-ancestors 'none'/);
+  assert.match(config, /https:\/\/www\.googletagmanager\.com/);
+  assert.match(config, /https:\/\/www\.clarity\.ms/);
+  assert.match(config, /https:\/\/analytics\.ahrefs\.com/);
+  assert.match(config, /https:\/\/fonts\.googleapis\.com/);
+  assert.match(config, /https:\/\/fonts\.gstatic\.com/);
+});
+
+test('legacy /projects redirects land on /gallery/ in one hop', () => {
+  const config = read('netlify.toml');
+  const redirects = read('public/_redirects');
+  assert.match(config, /from = "\/projects"\n  to = "\/gallery\/"/);
+  assert.match(config, /from = "\/projects\/"\n  to = "\/gallery\/"/);
+  assert.match(redirects, /^\/projects\s+\/gallery\/\s+301\s*$/m);
+  assert.match(redirects, /^\/projects\/\s+\/gallery\/\s+301\s*$/m);
 });

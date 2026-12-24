@@ -110,7 +110,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: 'stone-veneer-fireplace-inner-west',
-    metaTitle: 'Stone Fireplace Reference',
+    metaTitle: 'Stone Veneer Fireplace Repair Reference',
     metaDescription: 'Explore stone fireplace questions about support, installation requirements and checks before lighting a fire.',
     primaryService: 'Stone Veneer Installation',
     primaryServiceHref: '/services/masonry/stone-masonry-repairs',
@@ -225,7 +225,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: 'brick-repointing-victorian-terrace-paddington',
-    metaTitle: 'Brick Repointing Reference',
+    metaTitle: 'Brick Repointing Repair Reference Guide',
     metaDescription: 'Plan brick repointing: questions about joint assessment, careful mortar removal, damp investigation and curing time.',
     primaryService: 'Brick Repointing',
     primaryServiceHref: '/services/masonry/repointing',

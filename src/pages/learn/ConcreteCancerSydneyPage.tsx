@@ -31,6 +31,7 @@ const articleSchema = {
  description: "What causes concrete cancer, which signs need attention and what Sydney owners should ask before repairs. A clear guide from Romans Building Services.",
  url: 'https://romansbuildingservices.com/learn/concrete-cancer-sydney/',
  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://romansbuildingservices.com/learn/concrete-cancer-sydney/' },
+ datePublished: '2026-06-19',
  dateModified: '2026-10-12',
  inLanguage: 'en-AU',
  author: { '@type': 'Organization', '@id': 'https://romansbuildingservices.com#business', name: 'Romans Building Services', url: 'https://romansbuildingservices.com' },

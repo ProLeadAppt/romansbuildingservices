@@ -28,7 +28,7 @@ const GreaterSydneyPage = () => (
       url="https://romansbuildingservices.com/areas/greater-sydney"
     />
     <ServiceSchema
-      service="Masonry and Building Services — Sydney metro"
+      service="Masonry and Building Services, Sydney metro"
       description="Masonry, concrete repairs, structural crack stitching and retaining wall construction across Strathfield, Burwood, Concord, Homebush, Parramatta and nearby Sydney suburbs."
       url="https://romansbuildingservices.com/areas/greater-sydney"
     />

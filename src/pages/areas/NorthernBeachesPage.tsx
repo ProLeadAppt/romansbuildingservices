@@ -28,7 +28,7 @@ const NorthernBeachesPage = () => (
       url="https://romansbuildingservices.com/areas/northern-beaches"
     />
     <ServiceSchema
-      service="Masonry and Coastal Restoration — Northern Beaches"
+      service="Masonry and Coastal Restoration, Northern Beaches"
       description="Salt damage repair, concrete cancer treatment, retaining wall construction and facade maintenance from Manly to Palm Beach."
       url="https://romansbuildingservices.com/areas/northern-beaches"
     />

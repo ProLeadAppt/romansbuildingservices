@@ -117,7 +117,7 @@ export const ProblemAreaPageTemplate = ({ problem, area, areaNote }: ProblemArea
               href="tel:0414922276"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-amber text-navy font-body font-medium hover:bg-amber-light transition-colors">
               <Phone className="w-4 h-4" />
-              Call Minas — 0414 922 276
+              Call Minas on 0414 922 276
             </a>
           </div>
         </div>
@@ -135,7 +135,7 @@ export const ProblemAreaPageTemplate = ({ problem, area, areaNote }: ProblemArea
         </div>
       </section>
 
-      {/* Area-specific context — the unique content for this combo */}
+      {/* Area-specific context: the unique content for this combo */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4 max-w-3xl">
           <h2
@@ -153,7 +153,7 @@ export const ProblemAreaPageTemplate = ({ problem, area, areaNote }: ProblemArea
         </div>
       </section>
 
-      {/* Quick answer — pulled from problem data so each page has the canonical explanation */}
+      {/* Quick answer: pulled from problem data so each page has the canonical explanation */}
       <section className="py-16 bg-stone-50">
         <div className="container mx-auto px-4 max-w-3xl">
           <h2 className="font-heading text-2xl text-navy mb-4">What is {problem.name.toLowerCase()}?</h2>

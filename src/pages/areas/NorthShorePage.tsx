@@ -28,7 +28,7 @@ const NorthShorePage = () => (
       url="https://romansbuildingservices.com/areas/north-shore"
     />
     <ServiceSchema
-      service="Masonry and Heritage Restoration — North Shore"
+      service="Masonry and Heritage Restoration, North Shore"
       description="Residential masonry repairs, heritage home restoration, sandstone repointing and structural work across Mosman, Neutral Bay, Cremorne, Chatswood and Lane Cove."
       url="https://romansbuildingservices.com/areas/north-shore"
     />

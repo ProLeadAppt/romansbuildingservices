@@ -41,7 +41,7 @@ const RemedialBuildingPage = () => {
         { step: 'Review the report and scope', detail: 'We start with the engineer or consultant report and make sure the repair scope is understood before anything is opened up.' },
         { step: 'Inspect the live building conditions', detail: 'We check access, safety, moisture, movement and the surrounding building elements so the repair plan fits the actual site.' },
         { step: 'Stage the works', detail: 'Remedial jobs often need sequencing. We plan priorities, access restrictions and staging with the relevant advisers; continued use depends on the assessed risks.' },
-        { step: 'Repair the defect properly', detail: 'We remove the failed material, fix the cause and reinstate using the correct system — not a cosmetic patch.' },
+        { step: 'Repair the defect properly', detail: 'We remove the failed material, fix the cause and reinstate using the correct system, not a cosmetic patch.' },
         { step: 'Document and hand over', detail: 'We close out the scope with photos and clear communication so strata managers and owners know what was done.' },
       ]}
       faqs={[

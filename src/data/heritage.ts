@@ -1,6 +1,6 @@
 // Building-era / heritage style pages.
 // These target high-intent informational queries from owners of period
-// homes — "federation home restoration sydney", "victorian terrace repointing",
+// homes: "federation home restoration sydney", "victorian terrace repointing",
 // etc. Each page is hand-written long-form expertise, not templated.
 
 export interface HeritageEraData {
@@ -22,7 +22,7 @@ export const HERITAGE_ERAS: Record<string, HeritageEraData> = {
   "federation-home-restoration": {
     "slug": "federation-home-restoration",
     "name": "Federation Home Restoration",
-    "era": "1890 – 1915",
+    "era": "1890 to 1915",
     "metaTitle": "Federation Home Restoration Sydney | Romans",
     "metaDescription": "Federation home restoration in Sydney. Assessing decorative brickwork, tuckpointing, render and sandstone before planning compatible period-home repairs.",
     "heroTagline": "Care for Federation brickwork, render and detailing starts with the materials and condition of the individual home.",
@@ -110,7 +110,7 @@ export const HERITAGE_ERAS: Record<string, HeritageEraData> = {
   "victorian-terrace-restoration": {
     "slug": "victorian-terrace-restoration",
     "name": "Victorian Terrace Restoration",
-    "era": "1840 – 1900",
+    "era": "1840 to 1900",
     "metaTitle": "Victorian Terrace Restoration Sydney | Romans",
     "metaDescription": "Victorian terrace restoration in Sydney. Lime mortar repointing, tuckpointing, render repair and structural work in Paddington, Newtown and Surry Hills.",
     "heroTagline": "Restore Victorian terrace fabric with a repair plan that accounts for shared walls, moisture and surviving details.",
@@ -198,7 +198,7 @@ export const HERITAGE_ERAS: Record<string, HeritageEraData> = {
   "colonial-sandstone-buildings": {
     "slug": "colonial-sandstone-buildings",
     "name": "Colonial Sandstone Building Restoration",
-    "era": "1788 – 1880",
+    "era": "1788 to 1880",
     "metaTitle": "Colonial Sandstone Restoration Sydney | Romans",
     "metaDescription": "Planning repairs to Sydney colonial sandstone buildings: stone condition, compatible mortar, moisture, cleaning trials and heritage requirements.",
     "heroTagline": "Preserve colonial sandstone through careful investigation, limited intervention and compatible repairs.",
@@ -286,7 +286,7 @@ export const HERITAGE_ERAS: Record<string, HeritageEraData> = {
   "art-deco-building-restoration": {
     "slug": "art-deco-building-restoration",
     "name": "Art Deco Building Restoration",
-    "era": "1925 – 1945",
+    "era": "1925 to 1945",
     "metaTitle": "Art Deco Building Restoration Sydney | Romans",
     "metaDescription": "Art Deco building restoration in Sydney. Learn about render and masonry repairs for inter-war apartments, cinemas and commercial buildings.",
     "heroTagline": "Careful assessment helps preserve Art Deco geometry, finishes and structural fabric.",
@@ -374,9 +374,9 @@ export const HERITAGE_ERAS: Record<string, HeritageEraData> = {
   "inter-war-cottage-restoration": {
     "slug": "inter-war-cottage-restoration",
     "name": "Inter-war Cottage Restoration",
-    "era": "1918 – 1945",
+    "era": "1918 to 1945",
     "metaTitle": "Inter-war Cottage Restoration Sydney | Romans",
-    "metaDescription": "Inter-war and California bungalow restoration across Sydney. Brick repointing, render repair, sandstone work and structural repairs on 1920s–1940s homes.",
+    "metaDescription": "Inter-war and California bungalow restoration across Sydney. Brick repointing, render repair, sandstone work and structural repairs on 1920s to 1940s homes.",
     "heroTagline": "Repair inter-war cottages and California bungalows with attention to their individual brickwork, porches and finishes.",
     "intro": [
       "Inter-war housing includes California bungalows, Spanish Mission houses and Tudor-influenced designs. Sydney examples combine face brick, textured render, prominent roofs and decorative porch details in different ways. These styles provide clues to what to investigate, not a complete record of how the house was built.",

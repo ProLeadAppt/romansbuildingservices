@@ -12,7 +12,7 @@ const ProblemAreaPage = () => {
   const area = AREAS[areaSlug];
   if (!problem || !area) return <NotFound />;
 
-  // Only render combos we've written area notes for — anything else is
+  // Only render combos we've written area notes for: anything else is
   // either unintentional or not yet content-ready and should 404 rather
   // than serve a thin templated page.
   const areaNote = area.problemNotes[problemSlug];

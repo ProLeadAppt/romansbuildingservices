@@ -19,7 +19,7 @@ const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 const heroPreloadPriority = { fetchpriority: 'high' };
 
 // Set VITE_GSC_VERIFICATION in .env / Netlify env to wire Google Search Console.
-// Leave empty in dev — the meta tag is omitted entirely so it never emits
+// Leave empty in dev: the meta tag is omitted entirely so it never emits
 // `content=""` (which GSC rejects as "tag present but value missing").
 const GSC_VERIFICATION = (import.meta.env.VITE_GSC_VERIFICATION as string | undefined)?.trim();
 
