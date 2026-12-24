@@ -11,7 +11,7 @@ const ServiceAreaPage = () => {
   const combo = getServiceAreaCombo(serviceSlug, areaSlug);
   const service = getServiceData(serviceSlug);
   const area = getArea(areaSlug);
-  // Only render combos with hand-written context — anything else 404s so
+  // Only render combos with hand-written context: anything else 404s so
   // we don't ship thin templated pages just because the URL pattern matches.
   if (!combo || !service || !area) return <NotFound />;
 

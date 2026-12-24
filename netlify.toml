@@ -22,21 +22,36 @@
   to = "/case-studies/heritage-sandstone-seawall-mosman/"
   status = 301
 
-# Redirect old /projects path to /gallery
+# Redirect old /projects path to /gallery/ in one hop.
 [[redirects]]
   from = "/projects"
-  to = "/gallery"
+  to = "/gallery/"
+  status = 301
+
+[[redirects]]
+  from = "/projects/"
+  to = "/gallery/"
   status = 301
 
 # Redirect removed service pages
 [[redirects]]
   from = "/services/waterproofing"
-  to = "/services"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services/waterproofing/"
+  to = "/services/"
   status = 301
 
 [[redirects]]
   from = "/services/restoration"
-  to = "/services/building-restoration"
+  to = "/services/building-restoration/"
+  status = 301
+
+[[redirects]]
+  from = "/services/restoration/"
+  to = "/services/building-restoration/"
   status = 301
 
 # Preserve the query-dependent search route as a noindex SPA entry.
@@ -79,6 +94,8 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms https://scripts.clarity.ms https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://romansbuildingservices.com https://www.romansbuildingservices.com https://www.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.clarity.ms https://analytics.ahrefs.com; media-src 'self' https://romansbuildingservices.com https://www.romansbuildingservices.com; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none'"
 
 # Cache gallery image folders only; /gallery/ is HTML and must revalidate.
 [[headers]]

@@ -28,7 +28,7 @@ const SydneyCBDPage = () => (
       url="https://romansbuildingservices.com/areas/sydney-cbd"
     />
     <ServiceSchema
-      service="Masonry and Heritage Restoration — Sydney CBD"
+      service="Masonry and Heritage Restoration, Sydney CBD"
       description="Sandstone restoration, heritage facade repairs, concrete cancer treatment and structural crack repairs across the Sydney CBD."
       url="https://romansbuildingservices.com/areas/sydney-cbd"
     />

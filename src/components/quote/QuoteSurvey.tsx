@@ -36,13 +36,13 @@ const ALLOWED_PHOTO_TYPES = new Set([
 ]);
 
 const SERVICE_OPTIONS: Array<{ value: QuoteService; icon: typeof Hammer }> = [
+  { value: 'not-sure', icon: HelpCircle },
   { value: 'heritage-restoration', icon: Landmark },
   { value: 'stonework', icon: Hammer },
   { value: 'brickwork-repointing', icon: Construction },
   { value: 'structural-repair', icon: Wrench },
   { value: 'concrete-repair', icon: Construction },
   { value: 'foundation', icon: Shovel },
-  { value: 'not-sure', icon: HelpCircle },
 ];
 
 const URGENCY_OPTIONS: QuoteUrgency[] = ['asap', 'this-month', 'next-months', 'researching'];
@@ -346,23 +346,39 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
             <StepHeading ref={stepHeadingRef} tabIndex={-1} className="font-heading text-2xl md:text-3xl text-navy mb-2">
               What needs doing?
             </StepHeading>
-            <p className="font-body text-text-muted mb-6">
-              Pick the closest match. If nothing fits, hit Not Sure and we will work it out.
+            <p className="font-body text-text-muted mb-4">
+              Pick the closest match. If nothing fits, choose Not Sure and we will work it out.
+            </p>
+            <p className="font-body text-sm text-navy mb-6">
+              Prefer to talk now?{' '}
+              <a
+                href="tel:0414922276"
+                onClick={() => trackQuoteEvent('quote_step_1_call_click', { variant })}
+                className="inline-flex items-center gap-2 font-semibold underline underline-offset-4"
+              >
+                <Phone className="w-4 h-4" aria-hidden="true" />
+                Call Minas on 0414 922 276
+              </a>
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {SERVICE_OPTIONS.map((opt) => {
                 const Icon = opt.icon;
+                const isNotSure = opt.value === 'not-sure';
                 return (
                   <button
                     key={opt.value}
                     type="button"
                     onClick={() => selectService(opt.value)}
-                    className="flex items-center gap-3 p-4 bg-white border-2 border-stone-200 rounded-lg hover:border-amber hover:bg-amber/5 transition-colors text-left"
+                    className={`flex items-center gap-3 p-4 bg-white border-2 rounded-lg hover:border-amber hover:bg-amber/5 transition-colors text-left ${
+                      isNotSure ? 'sm:col-span-2 border-amber/60' : 'border-stone-200'
+                    }`}
                   >
                     <div className="flex-shrink-0 w-10 h-10 rounded-md bg-navy/5 flex items-center justify-center">
                       <Icon className="w-5 h-5 text-navy" />
                     </div>
-                    <span className="font-body text-navy">{SERVICE_LABELS[opt.value]}</span>
+                    <span className="font-body text-navy">
+                      {isNotSure ? 'Not Sure: we will work it out' : SERVICE_LABELS[opt.value]}
+                    </span>
                   </button>
                 );
               })}

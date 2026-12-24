@@ -46,12 +46,12 @@ const HeritageHubPage = () => {
   return (
     <>
       <SEOHead
-        title="Heritage Building Restoration Sydney: Era Guide | Romans"
-        description="Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages."
+        title="Heritage Restoration and Renovations Sydney | Romans"
+        description="Heritage restoration Sydney era guides for heritage builders and heritage renovations, from Victorian brickwork to Federation homes."
         canonical="/heritage"
         schemaJson={buildArticleSchema({
-          headline: 'Heritage Building Restoration Sydney: Era Guide | Romans',
-          description: 'Sydney heritage building restoration by era, from Victorian brickwork to Federation homes. Find repair services and general repair reference pages.',
+          headline: 'Heritage Restoration and Renovations Sydney | Romans',
+          description: 'Heritage restoration Sydney era guides for heritage builders and heritage renovations, from Victorian brickwork to Federation homes.',
           url: '/heritage',
           dateKey: 'heritage',
         })}
@@ -88,7 +88,7 @@ const HeritageHubPage = () => {
         <div className="container mx-auto px-4 max-w-4xl text-center">
           <h1
             className="font-heading text-4xl md:text-5xl text-white mb-5">
-            Heritage building restoration in Sydney, by era
+            Heritage restoration and renovations in Sydney, by era
           </h1>
           <p
             className="font-body text-white/80 text-lg leading-relaxed max-w-2xl mx-auto">
@@ -157,10 +157,15 @@ const HeritageHubPage = () => {
             service and see how an existing heritage project was approached before discussing your property.
           </p>
           <ul className="font-body space-y-4 list-disc pl-6">
-            <li><Link className="text-navy underline" to="/services/heritage-restoration/">Heritage restoration services</Link> — compare the types of repair work.</li>
-            <li><Link className="text-navy underline" to="/services/heritage-restoration/heritage-brick-repairs/">Heritage brick repairs</Link> — explore repairs to older brickwork.</li>
-            <li><Link className="text-navy underline" to="/services/masonry/repointing/">Masonry repointing</Link> — understand work on deteriorating mortar joints.</li>
-            <li><Link className="text-navy underline" to="/case-studies/heritage-church-brick-restoration-sydney-cbd/">Heritage brick repair reference</Link> — read general repair guidance; project details are withheld pending verification.</li>
+            <li><Link className="text-navy underline" to="/services/heritage-restoration/">Heritage restoration services</Link>: compare the types of repair work.</li>
+            <li><Link className="text-navy underline" to="/services/heritage-restoration/heritage-brick-repairs/">Heritage brick repairs</Link>: explore repairs to older brickwork.</li>
+            <li><Link className="text-navy underline" to="/services/masonry/repointing/">Masonry repointing</Link>: understand work on deteriorating mortar joints.</li>
+            <li><Link className="text-navy underline" to="/case-studies/heritage-church-brick-restoration-sydney-cbd/">Heritage brick repair reference</Link>: read general repair guidance. Project details are withheld pending verification.</li>
+            <li><Link className="text-navy underline" to="/case-studies/brick-repointing-victorian-terrace-paddington/">Brick repointing reference</Link>: questions to ask before mortar joints are repaired.</li>
+            <li><Link className="text-navy underline" to="/services/heritage-restoration/eastern-suburbs/">Heritage restoration in the Eastern Suburbs</Link>: terrace and stonework enquiry notes.</li>
+            <li><Link className="text-navy underline" to="/services/heritage-restoration/inner-west/">Heritage restoration in the Inner West</Link>: terrace, cottage and shopfront enquiry notes.</li>
+            <li><Link className="text-navy underline" to="/services/heritage-restoration/sydney-cbd/">Heritage restoration in the Sydney CBD</Link>: facade and access enquiry notes.</li>
+            <li><Link className="text-navy underline" to="/services/heritage-restoration/north-shore/">Heritage restoration on the North Shore</Link>: masonry and sandstone enquiry notes.</li>
           </ul>
         </div>
       </section>

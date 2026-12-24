@@ -11,12 +11,12 @@ const ProblemsHubPage = () => (
   <>
     <SEO
       title="Sydney Building Problems & Repair Guides | Romans"
-      description="Plain-English Sydney guides to concrete cancer, cracked walls, rising damp and retaining wall failure — signs, causes and proper fixes."
+      description="Plain-English Sydney guides to concrete cancer, cracked walls, rising damp and retaining wall failure. Signs, causes and proper fixes."
       canonical="/problems"
     />
     <CollectionPageSchema
       name="Common Building Problems"
-      description="Guides to the most common masonry, concrete and structural problems we see across Sydney — what they are, why they happen, and how to fix them properly."
+      description="Guides to the most common masonry, concrete and structural problems we see across Sydney: what they are, why they happen, and how to fix them properly."
       url={`${SITE_URL}/problems`}
       items={PROBLEMS_LIST.map((p) => ({
         name: p.name,
@@ -74,7 +74,7 @@ const ProblemsHubPage = () => (
           Not sure what you're looking at?
         </h2>
         <p className="font-body text-white/70 mb-8">
-          Send a photo or call Minas directly. 30 years of Sydney masonry — he will tell you
+          Send a photo or call Minas directly. 30 years of Sydney masonry. He will tell you
           straight what it is and what it needs.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

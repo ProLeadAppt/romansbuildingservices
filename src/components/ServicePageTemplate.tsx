@@ -121,6 +121,13 @@ export const ServicePageTemplate = ({
       return [
         { label: 'Masonry vs remedial building', href: '/learn/masonry-vs-remedial-building', sublabel: 'Which repair path fits the job?' },
         { label: 'Signs you need repointing', href: '/learn/repointing-signs', sublabel: 'Mortar failure and water entry clues' },
+        { label: 'Brick repointing reference', href: '/case-studies/brick-repointing-victorian-terrace-paddington', sublabel: 'Questions before mortar joints are repaired' },
+        { label: 'Stone chimney reference', href: '/case-studies/sandstone-chimney-rebuild-eastern-suburbs', sublabel: 'Masonry condition and roof access questions' },
+        { label: 'Sandstone seawall reference', href: '/case-studies/sandstone-seawall-restoration-mosman', sublabel: 'Structural assessment and foreshore questions' },
+        { label: 'Heritage seawall reference', href: '/case-studies/heritage-sandstone-seawall-mosman', sublabel: 'Compatible mortar and replacement stone questions' },
+        { label: 'Masonry in the Sydney CBD', href: '/services/masonry/sydney-cbd', sublabel: 'Shopfront and commercial masonry notes' },
+        { label: 'Masonry in the Eastern Suburbs', href: '/services/masonry/eastern-suburbs', sublabel: 'Terrace, sandstone and retaining-wall notes' },
+        { label: 'Masonry in the Inner West', href: '/services/masonry/inner-west', sublabel: 'Brickwork, repointing and stone notes' },
         { label: 'Concrete cancer in Sydney', href: '/learn/concrete-cancer-sydney', sublabel: 'When masonry is part of a larger defect' },
         { label: 'Learn hub', href: '/learn', sublabel: 'Practical guides to building repairs' },
       ];
@@ -129,8 +136,19 @@ export const ServicePageTemplate = ({
     if (lower.includes('heritage')) {
       return [
         { label: 'Heritage restoration hub', href: '/heritage', sublabel: 'Era guides, material cues and repair logic' },
+        { label: 'Federation home restoration', href: '/heritage/federation-home-restoration', sublabel: 'Brickwork, tuckpointing and render questions' },
+        { label: 'Victorian terrace restoration', href: '/heritage/victorian-terrace-restoration', sublabel: 'Terrace brick, mortar and damp questions' },
+        { label: 'Colonial sandstone buildings', href: '/heritage/colonial-sandstone-buildings', sublabel: 'Stone condition and repair questions' },
+        { label: 'Art Deco building restoration', href: '/heritage/art-deco-building-restoration', sublabel: 'Render, concrete and facade questions' },
+        { label: 'Inter-war cottage restoration', href: '/heritage/inter-war-cottage-restoration', sublabel: 'Bungalow brick, render and porch questions' },
+        { label: 'Heritage restoration, Eastern Suburbs', href: '/services/heritage-restoration/eastern-suburbs', sublabel: 'Terrace and stonework enquiry notes' },
+        { label: 'Heritage restoration, Inner West', href: '/services/heritage-restoration/inner-west', sublabel: 'Terrace, cottage and shopfront notes' },
+        { label: 'Heritage restoration, Sydney CBD', href: '/services/heritage-restoration/sydney-cbd', sublabel: 'Facade and access enquiry notes' },
+        { label: 'Heritage restoration, North Shore', href: '/services/heritage-restoration/north-shore', sublabel: 'Masonry and sandstone enquiry notes' },
+        { label: 'Heritage brick repair reference', href: '/case-studies/heritage-church-brick-restoration-sydney-cbd', sublabel: 'Mortar compatibility and approval questions' },
+        { label: 'Brick repointing reference', href: '/case-studies/brick-repointing-victorian-terrace-paddington', sublabel: 'Questions before mortar joints are repaired' },
+        { label: 'Stone fireplace reference', href: '/case-studies/stone-veneer-fireplace-inner-west', sublabel: 'Support and installation questions' },
         { label: 'Signs you need repointing', href: '/learn/repointing-signs', sublabel: 'Common mortar failure in older walls' },
-        { label: 'Masonry vs remedial building', href: '/learn/masonry-vs-remedial-building', sublabel: 'Where restoration stops and remediation starts' },
         { label: 'Learn hub', href: '/learn', sublabel: 'Practical guides to building repairs' },
       ];
     }
@@ -147,6 +165,9 @@ export const ServicePageTemplate = ({
     if (lower.includes('concrete')) {
       return [
         { label: 'Concrete cancer in Sydney', href: '/learn/concrete-cancer-sydney', sublabel: 'Why spalling starts and how to stop it' },
+        { label: 'Concrete cancer repair reference', href: '/case-studies/concrete-cancer-repair-strata-north-shore', sublabel: 'Assessment and strata questions' },
+        { label: 'Concrete repairs, Eastern Suburbs', href: '/services/concrete-repairs/eastern-suburbs', sublabel: 'Balcony and facade enquiry notes' },
+        { label: 'Concrete repairs, Northern Beaches', href: '/services/concrete-repairs/northern-beaches', sublabel: 'Strata and coastal enquiry notes' },
         { label: 'Masonry vs remedial building', href: '/learn/masonry-vs-remedial-building', sublabel: 'Concrete repair vs broader remediation' },
         { label: 'Signs you need repointing', href: '/learn/repointing-signs', sublabel: 'Look for movement, water and mortar issues' },
         { label: 'Learn hub', href: '/learn', sublabel: 'Practical guides to building repairs' },
@@ -156,6 +177,8 @@ export const ServicePageTemplate = ({
     if (lower.includes('foundation')) {
       return [
         { label: 'Masonry vs remedial building', href: '/learn/masonry-vs-remedial-building', sublabel: 'When foundation issues affect the whole wall' },
+        { label: 'Foundation underpinning reference', href: '/case-studies/foundation-underpinning-heritage-terrace-inner-west', sublabel: 'Investigation and sequencing questions' },
+        { label: 'Foundation repairs, Sydney metro', href: '/services/foundation-repairs/greater-sydney', sublabel: 'Investigation and access planning notes' },
         { label: 'Concrete cancer in Sydney', href: '/learn/concrete-cancer-sydney', sublabel: 'Useful if cracking links back to structural movement' },
         { label: 'Signs you need repointing', href: '/learn/repointing-signs', sublabel: 'Spot the wall symptoms early' },
         { label: 'Learn hub', href: '/learn', sublabel: 'Practical guides to building repairs' },

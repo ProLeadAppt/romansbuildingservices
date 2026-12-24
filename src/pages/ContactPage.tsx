@@ -147,7 +147,7 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* FAQ block — readable on-page AND emitted as FAQPage schema */}
+        {/* FAQ block: readable on-page AND emitted as FAQPage schema */}
         <section className="bg-bg-light py-16 px-4">
           <div className="container mx-auto max-w-4xl">
             <h2 className="font-heading text-3xl md:text-4xl text-navy mb-2 text-center">

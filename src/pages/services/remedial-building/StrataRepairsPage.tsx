@@ -8,8 +8,8 @@ const StrataRepairsPage = () => {
   return (
     <ServicePageTemplate
       title="Strata Repairs"
-      metaTitle="Strata Repairs Sydney | Romans"
-      metaDescription="Strata repairs in Sydney for masonry and concrete on common property. Discuss scope, access, resident notices and records with Romans."
+      metaTitle="Strata Masonry and Concrete Repairs Sydney | Romans"
+      metaDescription="Strata masonry and concrete repairs on Sydney common property. Discuss scope, access, notices and records with Romans."
       heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
       parentService={{ title: 'Remedial Building', href: '/services/remedial-building' }}
       siblingServices={siblings}

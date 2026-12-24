@@ -12,7 +12,7 @@ const CollectionPageSchema = () => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Repair References — Romans Building Services',
+    name: 'Repair References, Romans Building Services',
     description:
       'General repair questions and related services for masonry, heritage and structural work. These reference pages are not completed-project records.',
     url: `${SITE_URL}/case-studies`,
