@@ -9,8 +9,8 @@ const PierBeamPage = () => {
     <ServicePageTemplate
       title="Pier & Beam Foundation Work"
       h1="Pier and Beam Foundation Repair in Sydney"
-      metaTitle="Pier and Beam Floor Repair Sydney | Romans"
-      metaDescription="Sloping or springy floors? Call Romans on 0414 922 276 to discuss pier, bearer and joist assessment in Sydney."
+      metaTitle="Pier and Beam Foundation Repair Sydney | Romans"
+      metaDescription="Pier and beam foundation repair in Sydney. Call Romans on 0414 922 276 to discuss pier, bearer and joist assessment for sloping or springy floors."
       heroImage="/gallery/thumbs/romansstone_1569273163_2139540821744323162_2394650725.webp"
       parentService={{ title: 'Foundation Repairs', href: '/services/foundation-repairs' }}
       siblingServices={siblings}

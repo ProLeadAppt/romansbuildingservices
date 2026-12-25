@@ -35,8 +35,8 @@ const { AREAS } = load('src/data/areas.ts');
 test('five reviewed localities extend without altering any legacy suburb record', () => {
   const legacy = Object.fromEntries(Object.entries(SUBURBS).filter(([slug]) => !slugs.includes(slug)));
   assert.equal(Object.keys(legacy).length, 35);
-  // Hash moved when the Parramatta record gained a facade H1, title and meta description.
-  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'), '900b9c7f886c1ba721ddb13247c514e4633e6f46395dbc41090f35fb83498dc4');
+  // Hash moved when the Parramatta snippet and intro were tightened for local facade intent.
+  assert.equal(crypto.createHash('sha256').update(JSON.stringify(legacy)).digest('hex'), '5ebb15b691b04f420dec61ea555fed12166d62b03bc0c3cbad5a9886d1fcf1be');
   assert.deepEqual(getSuburbsForArea('/areas/hawkesbury-western-sydney').map(s => s.slug), slugs);
   assert.deepEqual(AREAS['hawkesbury-western-sydney'].suburbs, slugs);
   assert.deepEqual(AREAS['hawkesbury-western-sydney'].topProblems, []);

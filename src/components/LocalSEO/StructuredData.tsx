@@ -361,6 +361,34 @@ export const buildArticleSchema = ({
   };
 };
 
+export const WebPageSchema = ({
+  name,
+  description,
+  url,
+  dateKey,
+}: {
+  name: string;
+  description?: string;
+  url: string;
+  dateKey: string;
+}) => {
+  const dates = pageDates(dateKey);
+  const pageUrl = toCanonicalPageUrl(url);
+  const schema: SchemaObject = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name,
+    ...(description ? { description } : {}),
+    url: pageUrl,
+    datePublished: dates.datePublished,
+    dateModified: dates.dateModified,
+    inLanguage: "en-AU",
+    isPartOf: { "@id": WEBSITE_ID },
+    publisher: { "@id": ORG_ID },
+  };
+  return <SchemaScript schema={schema} />;
+};
+
 // ---------- Place (for area pages: tells Google this page is about a place) ----------
 export const PlaceSchema = ({
   name,
