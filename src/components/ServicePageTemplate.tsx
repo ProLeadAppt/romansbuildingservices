@@ -2,7 +2,7 @@ import { isArchiveImageWithheld } from '@/data/projectGallery';
 import { Link, useLocation } from 'react-router-dom';
 import { Phone, ArrowRight, ChevronRight, AlertCircle, MapPin, CheckCircle2 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
-import { ServiceSchema, FAQSchema } from '@/components/LocalSEO/StructuredData';
+import { ServiceSchema, FAQSchema, WebPageSchema } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import { SEOHead } from '@/components/SEOHead';
 import { RelatedLinksBlock } from '@/components/RelatedLinksBlock';
@@ -178,6 +178,7 @@ export const ServicePageTemplate = ({
       return [
         { label: 'Masonry vs remedial building', href: '/learn/masonry-vs-remedial-building', sublabel: 'When foundation issues affect the whole wall' },
         { label: 'Foundation underpinning reference', href: '/case-studies/foundation-underpinning-heritage-terrace-inner-west', sublabel: 'Investigation and sequencing questions' },
+        { label: 'Pier and beam foundation repair', href: '/services/foundation-repairs/pier-beam', sublabel: 'Raised timber floors, piers, bearers and joists' },
         { label: 'Foundation repairs, Sydney metro', href: '/services/foundation-repairs/greater-sydney', sublabel: 'Investigation and access planning notes' },
         { label: 'Concrete cancer in Sydney', href: '/learn/concrete-cancer-sydney', sublabel: 'Useful if cracking links back to structural movement' },
         { label: 'Signs you need repointing', href: '/learn/repointing-signs', sublabel: 'Spot the wall symptoms early' },
@@ -200,7 +201,7 @@ export const ServicePageTemplate = ({
       { label: 'Signs you need repointing', href: '/learn/repointing-signs', sublabel: 'Common mortar failure signs' },
       { label: 'Concrete cancer in Sydney', href: '/learn/concrete-cancer-sydney', sublabel: 'Strata and apartment diagnosis guide' },
     ];
-  })();
+  })().filter((item) => item.href.replace(/\/$/, '') !== location.pathname.replace(/\/$/, ''));
 
   return (
     <>
@@ -209,6 +210,12 @@ export const ServicePageTemplate = ({
         description={metaDescription}
         canonical={location.pathname}
         ogImage={isArchiveImageWithheld(heroImage) ? undefined : heroImage}
+      />
+      <WebPageSchema
+        name={metaTitle}
+        description={metaDescription}
+        url={location.pathname}
+        dateKey={location.pathname.replace(/^\/|\/$/g, '')}
       />
       <ServiceSchema
         service={title}

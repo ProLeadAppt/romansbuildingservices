@@ -5,6 +5,7 @@ import {
   PlaceSchema,
   ServiceSchema,
   FAQSchema,
+  WebPageSchema,
 } from '@/components/LocalSEO/StructuredData';
 import { BreadcrumbSchema } from '@/components/LocalSEO/BreadcrumbSchema';
 import { RelatedLinksBlock } from '@/components/RelatedLinksBlock';
@@ -22,6 +23,14 @@ const SUBURB_SERVICE_LINKS = [
   { label: 'Remedial Building', href: '/services/remedial-building', sublabel: 'Strata & defects' },
   { label: 'Strata Repairs', href: '/services/remedial-building/strata-repairs', sublabel: 'Masonry and concrete on common property' },
 ];
+
+const FOUNDATION_SUBURB_SLUGS = new Set(['chatswood', 'parramatta', 'marrickville', 'strathfield']);
+
+const PIER_BEAM_LINK = {
+  label: 'Pier and beam foundation repair',
+  href: '/services/foundation-repairs/pier-beam',
+  sublabel: 'Raised timber floors, piers, bearers and joists',
+};
 
 export interface NearbySuburb {
   name: string;
@@ -89,6 +98,12 @@ export const SuburbPageTemplate = ({
         stateOnly={Boolean(placeLabel)}
         description={metaDescription}
         url={fullUrl}
+      />
+      <WebPageSchema
+        name={metaTitle}
+        description={metaDescription}
+        url={canonical}
+        dateKey={`suburbs/${slug}`}
       />
       <ServiceSchema
         service={`Masonry and Building Services in ${name}`}
@@ -240,7 +255,7 @@ export const SuburbPageTemplate = ({
       <RelatedLinksBlock
         heading={`Masonry & building services we offer in ${name}`}
         intro="Full scope of work Romans Building Services handles across Sydney. Click through for detail on each service."
-        items={SUBURB_SERVICE_LINKS}
+        items={FOUNDATION_SUBURB_SLUGS.has(slug) ? [...SUBURB_SERVICE_LINKS, PIER_BEAM_LINK] : SUBURB_SERVICE_LINKS}
         icon={Hammer}
         columns={3}
         background="light"

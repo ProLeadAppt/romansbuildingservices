@@ -795,16 +795,16 @@ const SUBURBS: Record<string, SuburbData> = {
     slug: 'parramatta',
     parentAreaName: 'Sydney Metro',
     parentAreaHref: '/areas/greater-sydney',
-    h1: 'Parramatta Facade Maintenance and Facade Repair, with Masonry and Restoration',
-    metaTitle: 'Parramatta Facade Maintenance & Repair Contractors | Romans',
+    h1: 'Parramatta Facade Maintenance and Facade Repair',
+    metaTitle: 'Parramatta Facade Maintenance and Repair | Romans',
     metaDescription:
-      'Need Parramatta facade maintenance or facade repair? Discuss the building, materials and access with Romans. Call 0414 922 276.',
+      'Parramatta and Westmead facade maintenance and facade repair. Discuss the building, materials and access with Romans. Call 0414 922 276.',
     quickAnswer:
       'Romans Building Services does commercial facade maintenance and facade repair in Parramatta. Other work on this page includes heritage colonial sandstone restoration, concrete cancer treatment, structural crack stitching, heritage lime mortar repointing and retaining wall construction.',
     heroTagline:
       'Commercial masonry, heritage restoration and structural repairs across Parramatta and Westmead.',
     intro: [
-      'A Parramatta enquiry should distinguish a historic stone building from a later commercial facade or suburban brick home. Each needs a scope based on its construction and present condition.',
+      'A Parramatta or Westmead enquiry should distinguish a historic stone building from a later commercial facade or suburban brick home. Each needs a scope based on its construction and present condition.',
       'For commercial repairs, provide available reports and identify public access beneath the affected area. For historic fabric, include listing information and any conservation plan before discussing replacement or cleaning.',
     ],
     housingContext:

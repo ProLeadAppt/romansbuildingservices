@@ -54,9 +54,9 @@ test('core service and problem pages publish comparison tables without prices or
 
 test('Parramatta facade snippet and strata labels stay on the current records', () => {
   const suburbs = readFileSync(new URL('../src/data/suburbs.ts', import.meta.url), 'utf8');
-  assert.match(suburbs, /Parramatta Facade Maintenance & Repair Contractors \| Romans/);
-  assert.match(suburbs, /Need Parramatta facade maintenance or facade repair\? Discuss the building, materials and access with Romans/);
-  assert.match(suburbs, /h1: 'Parramatta Facade Maintenance and Facade Repair, with Masonry and Restoration'/);
+  assert.match(suburbs, /Parramatta Facade Maintenance and Repair \| Romans/);
+  assert.match(suburbs, /Parramatta and Westmead facade maintenance and facade repair. Discuss the building, materials and access with Romans/);
+  assert.match(suburbs, /h1: 'Parramatta Facade Maintenance and Facade Repair'/);
   const template = readFileSync(new URL('../src/components/SuburbPageTemplate.tsx', import.meta.url), 'utf8');
   assert.match(template, /h1 \?\? `Masonry & Restoration in \$\{name\}`/);
   assert.match(template, /Strata Repairs/);
