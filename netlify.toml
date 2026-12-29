@@ -70,6 +70,16 @@
   status = 200
   force = false
 
+# Missing hashed assets must 404 as uncached plain text. Existing files win
+# because this rewrite is not forced. The function response is used so the
+# /assets/* immutable Cache-Control rule cannot stick to a 404, and so the
+# request cannot fall through to the HTML 404 document.
+[[redirects]]
+  from = "/assets/*"
+  to = "/.netlify/functions/missing-asset"
+  status = 404
+  force = false
+
 # All indexable application routes are prerendered. Unknown paths must return
 # a real HTTP 404 rather than a soft-404 copy of the home-page shell.
 # This splat is not forced, so real files (including the IndexNow key) win.
