@@ -1587,7 +1587,8 @@ const SUBURBS: Record<string, SuburbData> = {
     "nearbySlugs": [
       "richmond",
       "kurmond",
-      "kurrajong"
+      "kurrajong",
+      "windsor"
     ]
   },
   "richmond": {
@@ -1694,7 +1695,8 @@ const SUBURBS: Record<string, SuburbData> = {
     "nearbySlugs": [
       "kurrajong",
       "north-richmond",
-      "richmond"
+      "richmond",
+      "windsor"
     ]
   },
   "kurrajong": {
@@ -1748,7 +1750,8 @@ const SUBURBS: Record<string, SuburbData> = {
     "nearbySlugs": [
       "kurmond",
       "north-richmond",
-      "richmond"
+      "richmond",
+      "windsor"
     ]
   },
   "windsor": {
