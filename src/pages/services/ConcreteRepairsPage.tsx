@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { Shield, Wrench, Layers, Gauge, HardHat, Settings } from 'lucide-react';
 import { getSubServiceRoutes } from '@/data/serviceHierarchy';
@@ -43,6 +44,11 @@ const ConcreteRepairsPage = () => {
       { label: 'Services', href: '/services' },
       { label: 'Concrete Repairs', href: '' },
     ]}
+    contextNote={
+      <>
+        When corrosion of reinforcement is the likely cause, the assessed repair path is <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">concrete cancer repair</Link>.
+      </>
+    }
   />
   );
 };

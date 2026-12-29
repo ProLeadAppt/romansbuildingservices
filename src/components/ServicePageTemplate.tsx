@@ -1,4 +1,5 @@
 import { isArchiveImageWithheld } from '@/data/projectGallery';
+import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Phone, ArrowRight, ChevronRight, AlertCircle, MapPin, CheckCircle2 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
@@ -75,6 +76,7 @@ interface ServicePageProps {
   siblingServices?: ServiceLink[];
   whatWeUse?: MaterialItem[];
   processSteps?: ProcessStep[];
+  contextNote?: ReactNode;
 }
 
 export const ServicePageTemplate = ({
@@ -93,6 +95,7 @@ export const ServicePageTemplate = ({
   siblingServices = [],
   whatWeUse = [],
   processSteps = [],
+  contextNote,
 }: ServicePageProps) => {
   const location = useLocation();
 
@@ -318,6 +321,11 @@ export const ServicePageTemplate = ({
               {paragraph}
             </p>
           ))}
+          {contextNote ? (
+            <p className="font-body text-lg text-text-secondary mb-6 leading-relaxed">
+              {contextNote}
+            </p>
+          ) : null}
         </div>
       </section>
 

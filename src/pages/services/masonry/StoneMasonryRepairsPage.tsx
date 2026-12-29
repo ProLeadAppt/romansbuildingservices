@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Gem, Hammer, Search, CircleDot } from 'lucide-react';
@@ -119,6 +120,11 @@ const StoneMasonryRepairsPage = () => {
           answer: "Access, stone sourcing, dressing, repair complexity, temporary support and the extent of damaged material affect cost. Samples, engineering or heritage requirements can add stages. We assess the site before defining the repair scope and quote."
         }
       ]}
+      contextNote={
+        <>
+          Broader brick, block and stone work sits with <Link to="/services/masonry" className="font-semibold text-navy underline">masonry repairs</Link>. Listed stone may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
+        </>
+      }
     />
   );
 };

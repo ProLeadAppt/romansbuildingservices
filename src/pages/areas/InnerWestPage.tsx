@@ -53,7 +53,7 @@ const InnerWestPage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            We work on terraces, cottages, shopfronts and other masonry buildings in <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain</Link> and across Sydney’s Inner West. Include your suburb, photographs and a short description of the work when discussing scope and availability with Romans.
+            We work on terraces, cottages, shopfronts and other masonry buildings in <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain</Link> and across Sydney’s Inner West. For local stone and terrace work, see the <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain stonemason</Link> page. Include your suburb, photographs and a short description of the work when discussing scope and availability with Romans.
           </p>
           <p className="font-body text-text-secondary mb-6">
             On older brickwork, the existing material and joint condition guide repointing and restoration. Later paint, render and repairs can affect the options. Retain sound fabric where appropriate and agree any trial work, material match and finish before extending the repair.

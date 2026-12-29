@@ -107,7 +107,7 @@ const MasonryVsRemedialPage = () => {
       <section className="py-16 md:py-20 bg-white px-4">
         <div className="max-w-3xl mx-auto space-y-5 font-body text-text-muted text-base md:text-lg leading-relaxed">
           <p>
-            Repointing, replacing damaged bricks and repairing stone are masonry tasks. They can be stand-alone work or part of a remedial project. A small damaged area can still involve a load-bearing element or a concealed leak, so its size is not a reliable way to choose the repair.
+            Repointing, replacing damaged bricks and repairing stone are masonry tasks. They can be stand-alone work or part of a remedial project. See <Link to="/services/masonry" className="font-semibold text-navy underline">masonry repairs</Link> for the service scope. A small damaged area can still involve a load-bearing element or a concealed leak, so its size is not a reliable way to choose the repair.
           </p>
           <p>
             For example, staining below a window might involve a flashing repair before mortar joints are renewed. A cracked pier may need an engineer to assess its support before a mason rebuilds it. Heritage work can also require advice on compatible materials and approval conditions, even where the repair area is small.

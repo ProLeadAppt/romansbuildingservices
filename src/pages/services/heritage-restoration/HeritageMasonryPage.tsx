@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Landmark, ScrollText, Hammer, ShieldCheck } from 'lucide-react';
@@ -115,6 +116,11 @@ const HeritageMasonryPage = () => {
           answer: "The quote should identify access, careful preparation, materials, repair extent and any separate specialist fees. Compare the proposed method and retained fabric as well as cost. Generic area rates cannot capture every conservation requirement."
         }
       ]}
+      contextNote={
+        <>
+          Where the repair needs hand tooling or carved profiles, see our <Link to="/services/heritage-restoration/traditional-stonework" className="font-semibold text-navy underline">heritage stonemason</Link> methods. Inner West terrace stonework is also discussed on the <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain stonemason</Link> page.
+        </>
+      }
     />
   );
 };

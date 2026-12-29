@@ -186,6 +186,49 @@ export const SuburbPageTemplate = ({
               {paragraph}
             </p>
           ))}
+          {slug === 'balmain' ? (
+            <p className="font-body text-text-secondary mb-6 leading-relaxed">
+              Balmain cottage and terrace enquiries can include sandstone, brick and joint repairs. Compatible listed work is covered under{' '}
+              <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">
+                heritage masonry repair
+              </Link>
+              , and hand tooling sits with our{' '}
+              <Link to="/services/heritage-restoration/traditional-stonework" className="font-semibold text-navy underline">
+                heritage stonemason
+              </Link>{' '}
+              methods. Everyday brick and stone jobs are covered by{' '}
+              <Link to="/services/masonry" className="font-semibold text-navy underline">
+                masonry repairs
+              </Link>
+              .
+            </p>
+          ) : null}
+          {['bondi', 'manly', 'dee-why', 'double-bay', 'coogee', 'pyrmont', 'parramatta', 'st-leonards', 'neutral-bay'].includes(slug) ? (
+            <p className="font-body text-text-secondary mb-6 leading-relaxed">
+              Where balcony or facade concrete shows rust staining or spalling, the repair service is{' '}
+              <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">
+                concrete cancer repair
+              </Link>
+              .
+            </p>
+          ) : null}
+          {['the-rocks', 'paddington', 'woollahra', 'darlinghurst', 'newtown', 'mosman'].includes(slug) ? (
+            <p className="font-body text-text-secondary mb-6 leading-relaxed">
+              Older brick and stone walls may need{' '}
+              <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">
+                heritage masonry repair
+              </Link>
+              . Hand tooling and carved profiles sit with our{' '}
+              <Link to="/services/heritage-restoration/traditional-stonework" className="font-semibold text-navy underline">
+                heritage stonemason
+              </Link>{' '}
+              work. General brick and stone jobs are covered by{' '}
+              <Link to="/services/masonry" className="font-semibold text-navy underline">
+                masonry repairs
+              </Link>
+              .
+            </p>
+          ) : null}
         </div>
       </section>
 

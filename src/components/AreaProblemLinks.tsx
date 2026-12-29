@@ -21,6 +21,26 @@ export const AreaProblemLinks = ({ areaSlug }: { areaSlug: string }) => {
         <h2 className="font-heading text-2xl text-navy mb-2">Repair problem guides for {area.name}</h2>
         <p className="font-body text-text-muted mb-6">
           Start with the signs you can see. These guides provide background; they do not diagnose the condition of an individual building.
+          {area.problemNotes['concrete-cancer'] ? (
+            <>
+              {' '}
+              Where reinforcement corrosion is suspected, the repair service is{' '}
+              <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">
+                concrete cancer repair
+              </Link>
+              .
+            </>
+          ) : null}
+          {area.slug === 'inner-west' || area.slug === 'sydney-cbd' || area.slug === 'eastern-suburbs' ? (
+            <>
+              {' '}
+              Older listed walls may need{' '}
+              <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">
+                heritage masonry repair
+              </Link>
+              .
+            </>
+          ) : null}
         </p>
         <div className="grid sm:grid-cols-2 gap-3">
           {items.map(({ slug, problem }) => (
