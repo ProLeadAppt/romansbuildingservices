@@ -1,5 +1,4 @@
 import { SEO } from '@/components/SEO';
-import { Link } from 'react-router-dom';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import { PlaceSchema, ServiceSchema } from '@/components/LocalSEO/StructuredData';
 import { AreaSuburbsLinks } from '@/components/AreaSuburbsLinks';
@@ -56,10 +55,10 @@ const NorthernBeachesPage = () => (
             For a Northern Beaches enquiry, describe the property and the affected wall, balcony, stonework or retaining structure. Coastal exposure may be relevant, but damage should not automatically be attributed to salt. The actual condition and consequences of failure guide the next step.
           </p>
           <p className="font-body text-text-secondary mb-6">
-            For loose concrete or masonry above an entrance or occupied area, keep clear and arrange professional assessment. Existing strata reports and previous repair details are useful for apartment-building enquiries in Manly, Dee Why, Mona Vale and surrounding areas. Where reinforcement corrosion is suspected, the repair service is <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">concrete cancer repair</Link>.
+            For loose concrete or masonry above an entrance or occupied area, keep clear and arrange professional assessment. Existing strata reports and previous repair details are useful for apartment-building enquiries in Manly, Dee Why, Mona Vale and surrounding areas.
           </p>
           <p className="font-body text-text-secondary mb-10">
-            Retaining walls need assessment of the retained ground, drainage, nearby structures and access. Share the location and any existing reports with Romans to discuss the scope and availability. Engineering and any approval requirements should be resolved before repair or rebuilding. Coastal brick and stone jobs are covered by <Link to="/services/masonry" className="font-semibold text-navy underline">masonry repairs</Link>.
+            Retaining walls need assessment of the retained ground, drainage, nearby structures and access. Share the location and any existing reports with Romans to discuss the scope and availability. Engineering and any approval requirements should be resolved before repair or rebuilding.
           </p>
         </div>
 

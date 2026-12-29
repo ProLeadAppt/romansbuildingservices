@@ -1,5 +1,4 @@
 import { SEO } from '@/components/SEO';
-import { Link } from 'react-router-dom';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import { PlaceSchema, ServiceSchema } from '@/components/LocalSEO/StructuredData';
 import { AreaSuburbsLinks } from '@/components/AreaSuburbsLinks';
@@ -59,7 +58,7 @@ const EasternSuburbsPage = () => (
             Moisture and exposure may affect masonry, but a Bondi or Rose Bay address does not establish why a wall has deteriorated. The assessment should identify the cause, condition and any structural concerns before choosing mortar, a coating or replacement stone.
           </p>
           <p className="font-body text-text-secondary mb-10">
-            Discuss whether the work involves pointing, stone repair or a retaining structure, along with access and any heritage requirements. Romans can then discuss the scope and current availability. No standard lifespan or repeat-repair guarantee is assumed. Heritage walls may need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>. Suspected reinforcement corrosion is covered by <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">concrete cancer repair</Link>.
+            Discuss whether the work involves pointing, stone repair or a retaining structure, along with access and any heritage requirements. Romans can then discuss the scope and current availability. No standard lifespan or repeat-repair guarantee is assumed.
           </p>
         </div>
 

@@ -28,15 +28,20 @@ test('supporting concrete cancer pages link to the repair service', () => {
     'src/components/ProblemPageTemplate.tsx',
     'src/components/ProblemAreaPageTemplate.tsx',
     'src/pages/learn/ConcreteCancerSydneyPage.tsx',
-    'src/pages/areas/NorthernBeachesPage.tsx',
+    'src/components/AreaProblemLinks.tsx',
     'src/pages/services/ConcreteRepairsPage.tsx',
     'src/components/CaseStudyTemplate.tsx',
   ];
   for (const file of sources) {
     const source = read(file);
-    assert.match(source, /\/services\/concrete-repairs\/concrete-cancer\/?/);
     assert.match(source, /concrete cancer repair/);
+    if (file.endsWith('CaseStudyTemplate.tsx')) {
+      assert.match(source, /primaryServiceHref/);
+    } else {
+      assert.match(source, /\/services\/concrete-repairs\/concrete-cancer\/?/);
+    }
   }
+  assert.match(read('src/data/areas.ts'), /"northern-beaches"[\s\S]*"concrete-cancer"/);
 });
 
 test('heritage and masonry owners receive the agreed contextual anchors', () => {

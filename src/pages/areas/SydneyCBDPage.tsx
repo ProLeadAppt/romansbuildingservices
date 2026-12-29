@@ -1,5 +1,4 @@
 import { SEO } from '@/components/SEO';
-import { Link } from 'react-router-dom';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import { PlaceSchema, ServiceSchema } from '@/components/LocalSEO/StructuredData';
 import { AreaSuburbsLinks } from '@/components/AreaSuburbsLinks';
@@ -53,13 +52,13 @@ const SydneyCBDPage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            For a Sydney CBD <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link> or facade repair enquiry, include the building type, the affected element and any existing engineering or heritage reports. A street-facing facade, warehouse conversion and commercial tenancy can involve different access and protection needs.
+            For a Sydney CBD heritage masonry or facade repair enquiry, include the building type, the affected element and any existing engineering or heritage reports. A street-facing facade, warehouse conversion and commercial tenancy can involve different access and protection needs.
           </p>
           <p className="font-body text-text-secondary mb-6">
             Stone profiles, mortar joints and earlier repairs help establish what can be retained and what needs attention. Check the property’s heritage status and relevant permissions before cleaning, repointing or replacing original fabric. A careful assessment should guide the material and finish.
           </p>
           <p className="font-body text-text-secondary mb-10">
-            For cracks, spalling concrete or loose facade material, keep clear of affected areas and seek appropriate safety advice. Suspected reinforcement corrosion is covered by <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">concrete cancer repair</Link>. Discuss scope, loading access, neighbouring occupants and availability with Romans before arranging an assessment.
+            For cracks, spalling concrete or loose facade material, keep clear of affected areas and seek appropriate safety advice. Discuss scope, loading access, neighbouring occupants and availability with Romans before arranging an assessment.
           </p>
         </div>
 
