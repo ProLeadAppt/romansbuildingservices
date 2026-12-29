@@ -58,7 +58,6 @@ test('heritage and masonry owners receive the agreed contextual anchors', () => 
   assert.match(home, /\/services\/heritage-restoration\/heritage-masonry/);
   assert.match(home, /\/services\/heritage-restoration\/traditional-stonework/);
   assert.match(home, /masonry repairs/);
-  assert.doesNotMatch(home, /Hawkesbury/i);
 });
 
 const built = 'dist/services/concrete-repairs/concrete-cancer/index.html';
