@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
 const expectedAgents = ['Googlebot','Googlebot-Image','Googlebot-News','Google-InspectionTool','GoogleOther','Bingbot','msnbot','BingPreview','DuckDuckBot','Applebot','YandexBot','GPTBot','ChatGPT-User','OAI-SearchBot','ClaudeBot','Claude-Web','anthropic-ai','PerplexityBot','Perplexity-User','Google-Extended','Applebot-Extended','Bytespider','CCBot','cohere-ai','FacebookBot','Meta-ExternalAgent','Amazonbot','DiffbotBot','Diffbot','MistralAI-User','MistralAI','YouBot','Timpibot','xAI-Bot','GrokBot','*'];
-const expectedSitemaps = ['sitemap.xml','sitemap-main.xml','sitemap-services.xml','sitemap-areas.xml','sitemap-problems.xml','sitemap-problem-areas.xml','sitemap-service-areas.xml','sitemap-heritage.xml','sitemap-case-studies.xml','sitemap-images.xml','sitemap-llms.xml'];
+const expectedSitemaps = ['sitemap.xml','sitemap-main.xml','sitemap-services.xml','sitemap-areas.xml','sitemap-problems.xml','sitemap-problem-areas.xml','sitemap-service-areas.xml','sitemap-heritage.xml','sitemap-case-studies.xml','sitemap-images.xml'];
 
 // Evaluate the file's literal-prefix rules with REP group selection and
 // longest-match precedence. No HTTP requests, including excluded paths.
@@ -42,19 +42,23 @@ for (const file of ['public/robots.txt','dist/robots.txt']) {
  });
 }
 
-test('sitemap index keeps ten child URLs without fabricated index modification dates',()=>{
+test('sitemap index keeps nine child URLs without fabricated index modification dates',()=>{
  const text=fs.readFileSync('public/sitemap.xml','utf8');
- const files=['main','services','areas','problems','problem-areas','service-areas','heritage','case-studies','images','llms'];
+ const files=['main','services','areas','problems','problem-areas','service-areas','heritage','case-studies','images'];
  assert.match(text,/<sitemapindex xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9">/);
  assert.deepEqual([...text.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]),files.map(s=>`https://romansbuildingservices.com/sitemap-${s}.xml`));
  assert.doesNotMatch(text,/<lastmod>/);
+ assert.doesNotMatch(text,/llms/);
+ assert.equal(fs.existsSync('public/sitemap-llms.xml'), false);
+ assert.equal(fs.existsSync('public/llms.txt'), true);
+ assert.equal(fs.existsSync('public/llms-full.txt'), true);
 
  assert.match(fs.readFileSync('src/pages/learn/RepairQuotesPage.tsx','utf8'),/datePublished: '2026-10-11'/);
  if (fs.existsSync('dist/sitemap.xml')) assert.equal(fs.readFileSync('dist/sitemap.xml','utf8'),text);
 });
 
 test('every child sitemap URL publishes a W3C lastmod date',()=>{
- const files=['main','services','areas','problems','problem-areas','service-areas','heritage','case-studies','images','llms'];
+ const files=['main','services','areas','problems','problem-areas','service-areas','heritage','case-studies','images'];
  for (const name of files) {
   const xml=fs.readFileSync(`public/sitemap-${name}.xml`,'utf8');
   const blocks=[...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m=>m[1]);

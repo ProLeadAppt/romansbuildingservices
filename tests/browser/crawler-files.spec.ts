@@ -16,7 +16,8 @@ test('public crawler files are served with their intended policies', async ({ re
   expect(index.status()).toBe(200);
   expect(index.headers()['content-type']).toMatch(/(?:application|text)\/xml/);
   const xml = await index.text();
-  expect(xml.match(/<sitemap>/g)).toHaveLength(10);
+  expect(xml.match(/<sitemap>/g)).toHaveLength(9);
+  expect(xml).not.toContain('llms');
   expect(xml).not.toContain('<lastmod>');
   expect(xml).toContain('https://romansbuildingservices.com/sitemap-main.xml');
 });
