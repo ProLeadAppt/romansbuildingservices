@@ -8,7 +8,8 @@ const ConcreteCancerPage = () => {
   return (
     <ServicePageTemplate
       title="Concrete Cancer Treatment"
-      metaTitle="Sydney Concrete Cancer Treatment | Romans"
+      h1="Concrete Cancer Repair in Sydney"
+      metaTitle="Sydney Concrete Cancer Repair | Romans"
       metaDescription="Sydney concrete cancer repair enquiries. Corrosion investigation, reinforcement assessment and designed concrete repairs with maintenance planning."
       heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
       parentService={{ title: 'Concrete Repairs', href: '/services/concrete-repairs' }}
@@ -16,7 +17,7 @@ const ConcreteCancerPage = () => {
       breadcrumbs={[
         { label: 'Services', href: '/services' },
         { label: 'Concrete Repairs', href: '/services/concrete-repairs' },
-        { label: 'Concrete Cancer Treatment', href: '' },
+        { label: 'Concrete Cancer Repair in Sydney', href: '' },
       ]}
       intro={[
         "Concrete cancer is a common name for deterioration associated with corrosion of steel reinforcement. Carbonation can reduce concrete’s protective alkalinity, while chlorides can disrupt the protection around the steel. With moisture and oxygen present, corrosion can contribute to cracking, rust staining and spalling.",

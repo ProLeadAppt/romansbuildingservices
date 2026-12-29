@@ -49,6 +49,15 @@ export const CaseStudyTemplate = ({ cs }: { cs: CaseStudy }) => {
       </aside>
       <section className="py-16 bg-white">
         <div className="max-w-4xl mx-auto px-6">
+          {cs.slug === 'concrete-cancer-repair-strata-north-shore' ? (
+            <p className="mb-8 leading-relaxed">
+              This reference sits beside the{' '}
+              <Link to={cs.primaryServiceHref} className="font-semibold text-navy underline">
+                concrete cancer repair
+              </Link>{' '}
+              service page.
+            </p>
+          ) : null}
           <h2 className="font-heading text-3xl font-bold text-navy mb-8">Questions about {cs.primaryService.toLowerCase()}</h2>
           <div className="space-y-8">{cs.faqs.map(faq => (
             <div key={faq.question} className="border-b border-border pb-6">

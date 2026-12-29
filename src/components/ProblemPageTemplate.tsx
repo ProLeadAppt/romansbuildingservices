@@ -275,6 +275,15 @@ export const ProblemPageTemplate = (props: ProblemPageProps) => {
                 {p}
               </p>
             ))}
+            {slug === 'concrete-cancer' ? (
+              <p className="font-body text-text-secondary mb-4 leading-relaxed">
+                This page explains the signs and causes. Assessed repair work is covered on the{' '}
+                <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">
+                  concrete cancer repair
+                </Link>{' '}
+                service page.
+              </p>
+            ) : null}
           </div>
         </div>
       </section>

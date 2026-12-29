@@ -150,6 +150,15 @@ export const ProblemAreaPageTemplate = ({ problem, area, areaNote }: ProblemArea
             className="font-body text-text-secondary leading-relaxed">
             {area.housingProfile}
           </p>
+          {problem.slug === 'concrete-cancer' ? (
+            <p className="font-body text-text-secondary leading-relaxed mt-6">
+              Local notes stay on this page. The repair service itself is{' '}
+              <Link to="/services/concrete-repairs/concrete-cancer" className="font-semibold text-navy underline">
+                concrete cancer repair
+              </Link>
+              .
+            </p>
+          ) : null}
         </div>
       </section>
 

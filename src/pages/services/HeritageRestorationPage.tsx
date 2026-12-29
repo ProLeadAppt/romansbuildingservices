@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { Landmark, Hammer, Shield, Layers, FileCheck, Ruler } from 'lucide-react';
 import { getSubServiceRoutes } from '@/data/serviceHierarchy';
@@ -43,6 +44,11 @@ const HeritageRestorationPage = () => {
       { label: 'Services', href: '/services' },
       { label: 'Heritage Restoration', href: '' },
     ]}
+    contextNote={
+      <>
+        For listed brick and stone walls, see <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>. Hand tooling and carved profiles sit with our <Link to="/services/heritage-restoration/traditional-stonework" className="font-semibold text-navy underline">heritage stonemason</Link> work. Terrace and cottage stonework in Balmain is covered on the <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain stonemason</Link> page.
+      </>
+    }
   />
   );
 };

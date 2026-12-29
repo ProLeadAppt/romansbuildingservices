@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { Hammer, Layers, Shield, Home, Wrench, Building } from 'lucide-react';
 import { getSubServiceRoutes } from '@/data/serviceHierarchy';
@@ -8,6 +9,7 @@ const MasonryPage = () => {
   return (
     <ServicePageTemplate
       title="Stone & Masonry"
+      h1="Masonry Services and Repairs in Sydney"
       metaTitle="Sydney Masonry Services | Romans"
       metaDescription="Brick, stone, block and repointing work across Sydney for homes, strata and commercial sites by Minas Romanakis. Repairs, rebuilding and new masonry."
       heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
@@ -62,8 +64,13 @@ const MasonryPage = () => {
       childServices={childServices}
       breadcrumbs={[
         { label: 'Services', href: '/services' },
-        { label: 'Stone & Masonry', href: '' },
+        { label: 'Masonry Services and Repairs in Sydney', href: '' },
       ]}
+      contextNote={
+        <>
+          For stone repair detail, see <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">stone masonry repairs</Link>. Older listed walls may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
+        </>
+      }
     />
   );
 };

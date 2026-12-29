@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Hammer, Scaling, HandMetal, Compass } from 'lucide-react';
@@ -8,6 +9,7 @@ const TraditionalStoneworkPage = () => {
   return (
     <ServicePageTemplate
       title="Traditional Stonework Methods"
+      h1="Heritage Stonemasonry and Traditional Stonework"
       metaTitle="Sydney Traditional Stonemasonry | Romans"
       metaDescription="Sydney traditional stonework enquiries. Hand tooling, carved profiles and compatible mortar choices for assessed heritage repairs."
       heroImage="/gallery/thumbs/romansstone_1569273163_2139540821744323162_2394650725.webp"
@@ -16,7 +18,7 @@ const TraditionalStoneworkPage = () => {
       breadcrumbs={[
         { label: 'Services', href: '/services' },
         { label: 'Heritage Restoration', href: '/services/heritage-restoration' },
-        { label: 'Traditional Stonework Methods', href: '' },
+        { label: 'Heritage Stonemasonry and Traditional Stonework', href: '' },
       ]}
       intro={[
         "Tool marks, joint profiles and carved details can be part of a stone building’s significance. Recording them helps a repair respect the surviving work. Traditional hand techniques may reproduce a texture or profile that a standard machine finish does not match.",
@@ -115,6 +117,11 @@ const TraditionalStoneworkPage = () => {
           answer: "Requirements depend on the listing, significance, proposed work and approval conditions. Check with the relevant authority and conservation adviser. A state or local listing alone does not specify every material or exclude all modern techniques."
         }
       ]}
+      contextNote={
+        <>
+          Compatible wall repairs are covered under <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>. For Balmain cottages and terraces, start with the <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain stonemason</Link> notes.
+        </>
+      }
     />
   );
 };
