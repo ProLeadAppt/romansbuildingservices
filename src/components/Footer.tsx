@@ -1,5 +1,5 @@
 import { selectArchiveImages } from '@/data/projectGallery';
-import { Phone, Mail, MapPin, Instagram, ArrowRight } from 'lucide-react';
+import { Phone, Mail, MapPin, Instagram, Facebook, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { QuoteCTAButton } from '@/components/quote';
 
@@ -178,6 +178,16 @@ export const Footer = () => {
                   className="flex items-center gap-3 font-body text-sm text-white/60 hover:text-white transition">
                   <Instagram className="w-4 h-4 flex-shrink-0" />
                   @romansstone
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=100064420306150"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 font-body text-sm text-white/60 hover:text-white transition">
+                  <Facebook className="w-4 h-4 flex-shrink-0" />
+                  Facebook
                 </a>
               </li>
             </ul>

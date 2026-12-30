@@ -45,8 +45,9 @@ function renderSchema(Component, props) {
 test('business sameAs keeps official profiles and knowsAbout holds Wikipedia topics', () => {
   const official = [
     'https://www.instagram.com/romansstone',
-    'https://www.facebook.com/RomansBuildingServicesStrathfield',
+    'https://www.facebook.com/profile.php?id=100064420306150',
     'https://maps.app.goo.gl/UpfsPkQJJpw5avzw6',
+    'https://www.hotfrog.com.au/company/AaLFaLggcraLWgWFu_N4wQ/romans-building-services/the-slopes/foundations-masonry',
   ];
   assert.deepEqual(schemas.BUSINESS_INFO.sameAs, official);
   for (const url of schemas.BUSINESS_INFO.sameAs) {
