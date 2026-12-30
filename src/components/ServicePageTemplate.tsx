@@ -531,8 +531,8 @@ export const ServicePageTemplate = ({
       {/* Suburbs where we do this work */}
       {relatedSuburbs.length> 0 && (
         <RelatedLinksBlock
-          heading={`Where we do ${title.toLowerCase()}`}
-          intro="Recent work across these Sydney suburbs. Click through for local context on the housing stock and common issues we see."
+          heading="Suburb guides"
+          intro="Suburb guides for these Sydney areas. Click through for local context on the housing stock and common issues we see."
           items={relatedSuburbs}
           icon={MapPin}
           columns={3}
@@ -599,7 +599,7 @@ export const ServicePageTemplate = ({
       <section className="py-12 px-4 bg-bg-off-white">
         <div className="max-w-4xl mx-auto text-center">
           <p className="font-body text-sm text-text-muted mb-4">
-            We provide {title.toLowerCase()} services across Sydney metro suburbs
+            We provide {title === 'Chimney Repairs' ? 'chimney repair' : title.toLowerCase()} services across Sydney metro suburbs
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {[
