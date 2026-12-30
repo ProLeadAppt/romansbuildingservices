@@ -13,7 +13,7 @@ for (const path of ['/contact/', '/about/', '/areas/', '/areas/hawkesbury-wester
     await page.goto(path);
     await expect(page.locator('main h1')).toHaveCount(1);
     await expect(page.locator('footer')).toContainText('The Slopes, NSW');
-    if (path === '/contact/') await expect(page.locator('main')).toContainText('Hawkesbury & Western Sydney');
+    if (path === '/contact/') await expect(page.locator('main')).toContainText('Monday to Saturday, 9am to 5pm');
     const text = await page.locator('body').innerText();
     expect(text).not.toMatch(/streetAddress|Strathfield.{0,12}2135|based in Strathfield|home base|\d+ minutes from|same-day/i);
     const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');

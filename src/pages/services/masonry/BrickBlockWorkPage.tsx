@@ -8,20 +8,21 @@ const BrickBlockWorkPage = () => {
   return (
     <ServicePageTemplate
       title="Brick & Block Work"
-      metaTitle="Sydney Brick & Block Work | Romans"
-      metaDescription="Sydney brick and block work by Minas Romanakis. New builds, extensions, boundary walls and repairs across Sydney metro suburbs."
+      h1="Bricklayer Sydney: Brick & Block Work"
+      metaTitle="Bricklayer Sydney, Brick & Block Work | Romans"
+      metaDescription="Sydney bricklayer for brick and block work. New walls, extensions, boundary walls and repairs across the CBD, Inner West and wider Sydney."
       heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
       parentService={{ title: 'Stonemasonry & Masonry', href: '/services/masonry' }}
       siblingServices={[...siblings, { title: 'Structural Repairs', href: '/services/structural-repairs' }]}
       breadcrumbs={[
         { label: 'Services', href: '/services' },
         { label: 'Stonemasonry & Masonry', href: '/services/masonry' },
-        { label: 'Brick & Block Work', href: '' },
+        { label: 'Bricklayer Sydney: Brick & Block Work', href: '' },
       ]}
       intro={[
-        "Romans builds and repairs brick and block walls across Sydney, including extensions, boundary walls, garden walls, retaining walls and feature walls. The first decision is whether the existing wall can be repaired locally or whether part needs rebuilding.",
+        "Romans is a Sydney bricklayer for brick and block work across the CBD, Inner West and wider Sydney, including extensions, boundary walls, garden walls, retaining walls and feature walls. The first decision is whether the existing wall can be repaired locally or whether part needs rebuilding.",
         "We look at brick condition, mortar, movement and water entry before choosing materials. Matching means considering brick size, texture, bond pattern, mortar colour and joint profile. Reclaimed bricks may help on older buildings, but an exact visual match is not always available.",
-        "Romans has worked across Sydney since 1995, with Minas Romanakis involved in assessment and work. Send photographs, the property location and a description of what has changed to help us understand the job. Structural concerns may need an engineer before the building scope is settled."
+        "Romans has worked across Sydney since 1995, with Minas Romanakis involved in assessment and work. Bricklayers on the job look at the existing wall, access and neighbouring property before laying or repairing masonry. Send photographs, the property location and a description of what has changed to help us understand the job. Structural concerns may need an engineer before the building scope is settled."
       ]}
       features={[
         {
@@ -114,6 +115,14 @@ const BrickBlockWorkPage = () => {
         {
           question: "What paperwork should I ask for?",
           answer: "Ask for the written scope, contract terms, applicable warranty information and any required inspection records. Statutory rights depend on the type of work and applicable law; this page does not replace the contract or current NSW guidance."
+        },
+        {
+          question: "Is a bricklayer a stonemason?",
+          answer: "A bricklayer mainly builds and repairs brick and block walls. A stonemason works with natural stone such as sandstone, including dressing, matching and repair. Some jobs need both trades on the same wall. Romans covers bricklaying and stonemasonry, and the assessment decides which skills the building needs."
+        },
+        {
+          question: "How do I find a good bricklayer in Sydney?",
+          answer: "Ask for a written scope, photographs of similar brick and block work, and a clear account of materials, access and who will be on site. Check that the proposed mortar and bricks suit the existing wall. A site visit is usually needed before anyone can say whether a repair or a rebuild is the right path."
         }
       ]}
     />

@@ -297,7 +297,7 @@ export const ServicePageTemplate = ({
           <dl className="grid grid-cols-2 gap-3 text-sm">
             <div className="rounded-md bg-bg-light p-4">
               <dt className="font-body text-text-muted">Service focus</dt>
-              <dd className="font-body font-semibold text-navy"><Link to={CURRENT_SERVICE_AREA_HREF} className="underline">Hawkesbury &amp; Western Sydney</Link></dd>
+              <dd className="font-body font-semibold text-navy"><Link to={CURRENT_SERVICE_AREA_HREF} className="underline">Sydney CBD, Inner West and across Sydney</Link></dd>
             </div>
             <div className="rounded-md bg-bg-light p-4">
               <dt className="font-body text-text-muted">Established</dt>

@@ -148,11 +148,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Victorian terrace brick restoration and tuckpointing across Paddington\'s heritage streetscapes.',
     intro: [
-      'A Paddington terrace facade can combine decorative pointing, ironwork and sandstone details within a small frontage. Identify which element is deteriorating so the enquiry does not turn into an unnecessary whole-facade replacement.',
+      'Paddington is known for Victorian terrace rows off Oxford Street and Jersey Road, often with tuckpointed brick, sandstone sills and shared party walls. A terrace facade can combine decorative pointing, ironwork and sandstone details within a small frontage. Identify which element is deteriorating so the enquiry does not turn into an unnecessary whole-facade replacement.',
       'For steps and window surrounds, include photographs showing wear, previous patches and nearby drainage. Access to upper facades and protection of neighbouring entrances should be considered alongside the material repair.',
     ],
     housingContext:
-      'Terrace brickwork and sandstone may need different repair materials. Surviving details should guide the finish, while condition and exposure guide the scope; building age alone is not a repointing schedule.',
+      'Paddington terraces sit in a heritage conservation area, so street-facing brick, pointing and sandstone details often need a check with council before work starts. Terrace brickwork and sandstone may need different repair materials. Surviving details should guide the finish, while condition and exposure guide the scope; building age alone is not a repointing schedule.',
     services: [
       'Victorian terrace repointing with lime mortar',
       'Tuckpointing restoration',
@@ -191,11 +191,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Heritage masonry, sandstone restoration and retaining walls across Woollahra\'s period streets.',
     intro: [
-      'For a Woollahra property with garden and boundary walls, show how the affected masonry relates to paths, garden levels and adjoining land. A freestanding garden wall and a wall holding back soil need different assessments.',
+      'Woollahra mixes Victorian terraces near Queen Street with larger houses and sandstone garden walls on the slopes toward the harbour. For a Woollahra property with garden and boundary walls, show how the affected masonry relates to paths, garden levels and adjoining land. A freestanding garden wall and a wall holding back soil need different assessments.',
       'On a period home, record decorative stonework separately from ordinary wall repairs. Columns, copings and window details may require careful matching without replacing sound neighbouring material.',
     ],
     housingContext:
-      'Terraces and freestanding homes can contain several generations of brick and stone repair. A visible crack does not establish hillside movement or failed drainage without examining the wall and site.',
+      'Woollahra’s sloping streets mean retaining walls and garden masonry are common beside period houses. Terraces and freestanding homes can contain several generations of brick and stone repair. A visible crack does not establish hillside movement or failed drainage without examining the wall and site.',
     services: [
       'Victorian and Federation terrace restoration',
       'Sandstone retaining wall repair and rebuild',
@@ -234,11 +234,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Coastal masonry, salt damage repair and retaining walls across Bondi and Bondi Beach.',
     intro: [
-      'For a Bondi apartment or home, identify whether the affected surface is brick, render or reinforced concrete. Similar-looking cracks and flaking can require very different investigations.',
+      'Bondi combines beachfront apartment blocks with brick bungalows and semis on the streets behind Campbell Parade. For a Bondi apartment or home, identify whether the affected surface is brick, render or reinforced concrete. Similar-looking cracks and flaking can require very different investigations.',
       'An enquiry about a balcony should include the location and any existing engineering or strata reports. Do not go beneath loose concrete to obtain photographs; report falling material or exposed reinforcement promptly to building management.',
     ],
     housingContext:
-      'Coastal exposure is relevant to material selection, but it does not prove that every defect is caused by salt. Leaks, detailing, previous repairs and the condition of concealed reinforcement may need investigation.',
+      'Bondi buildings face different exposure on the beachfront and a few streets inland. Coastal exposure is relevant to material selection, but it does not prove that every defect is caused by salt. Leaks, detailing, previous repairs and the condition of concealed reinforcement may need investigation.',
     services: [
       'Concrete cancer treatment and repair',
       'Balcony spalling concrete restoration',
@@ -369,7 +369,7 @@ const SUBURBS: Record<string, SuburbData> = {
       'Decorative render needs photographs of surviving profiles and earlier patches, while brick repairs need views of the joints and adjacent openings. Treat a damaged balcony as a structural enquiry rather than a decorative repair.',
     ],
     housingContext:
-      'A building can combine original masonry, later render and concrete balconies. The assessment needs to distinguish these materials and any previous alterations before a repair system is selected.',
+      'Neutral Bay has harbour-side flats, Federation houses and later apartment buildings on the slopes above the bay. A building can combine original masonry, later render and concrete balconies. The assessment needs to distinguish these materials and any previous alterations before a repair system is selected.',
     services: [
       'Period home brick restoration',
       'Sandstone step and feature repair',
@@ -496,11 +496,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Coastal masonry, salt damage treatment and concrete cancer repair across Manly and Fairlight.',
     intro: [
-      'For a Manly balcony or external facade, describe the exposure and any recurring leaks as well as the visible damage. Building age alone does not establish the condition of concrete or reinforcement.',
+      'Manly has harbour-side apartments, ocean-facing blocks toward Fairy Bower, and older cottages behind the Corso. For a Manly balcony or external facade, describe the exposure and any recurring leaks as well as the visible damage. Building age alone does not establish the condition of concrete or reinforcement.',
       'Strata enquiries are easier to scope with the available condition report, affected elevations and access restrictions. Use existing photographs or safe ground-level views rather than approaching loose overhead material.',
     ],
     housingContext:
-      'Marine exposure may be relevant to brick, render and reinforced concrete in different ways. A repair specification needs to address the actual defect and water pathways rather than relying on a coastal-labelled product.',
+      'Manly’s harbour and ocean sides weather differently, and sandstone garden walls appear on some older lots. Marine exposure may be relevant to brick, render and reinforced concrete in different ways. A repair specification needs to address the actual defect and water pathways rather than relying on a coastal-labelled product.',
     services: [
       'Concrete cancer treatment and repair',
       'Salt-resistant rendering',
@@ -670,11 +670,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Heritage terrace masonry, sandstone work and brick restoration across Balmain and Rozelle.',
     intro: [
-      'For a Balmain cottage or terrace, show sandstone details in relation to adjoining brickwork. Damp at a wall base, a weathered sill and a cracked retaining wall are separate issues even if they occur on the same property.',
+      'Balmain sits on a sandstone peninsula, with workers cottages, later terraces and waterfront walls around Mort Bay and Darling Street. For a Balmain cottage or terrace, show sandstone details in relation to adjoining brickwork. Damp at a wall base, a weathered sill and a cracked retaining wall are separate issues even if they occur on the same property.',
       'Where access is through the house or a narrow side passage, mention that early. Repair planning should account for occupants, shared boundaries and protection of original finishes.',
     ],
     housingContext:
-      'Stone, brick and later cement patches may respond differently to moisture. Visible salts need investigation of the moisture source before cleaning, coatings or replacement materials are selected.',
+      'Balmain housing often combines local sandstone bases with brick above, plus later cement patches. Stone, brick and later cement patches may respond differently to moisture. Visible salts need investigation of the moisture source before cleaning, coatings or replacement materials are selected. Sandstone repairs are covered under sandstone restoration, not as a suburb-only treatment.',
     services: [
       'Heritage terrace brick restoration',
       'Sandstone retaining and feature walls',
@@ -804,11 +804,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Commercial masonry, heritage restoration and structural repairs across Parramatta and Westmead.',
     intro: [
-      'A Parramatta or Westmead enquiry should distinguish a historic stone building from a later commercial facade or suburban brick home. Each needs a scope based on its construction and present condition.',
+      'Parramatta mixes colonial sandstone remnants near the river and civic streets with later brick houses in the suburbs and commercial facades toward Westmead. A Parramatta or Westmead enquiry should distinguish a historic stone building from a later commercial facade or suburban brick home. Each needs a scope based on its construction and present condition.',
       'For commercial repairs, provide available reports and identify public access beneath the affected area. For historic fabric, include listing information and any conservation plan before discussing replacement or cleaning.',
     ],
     housingContext:
-      'Cracks and surface deterioration can have several causes. The age of the building or its location does not determine whether a repair needs mortar work, structural design or investigation of moisture.',
+      'Parramatta’s older stone buildings and its later apartment stock fail in different ways. Cracks and surface deterioration can have several causes. The age of the building or its location does not determine whether a repair needs mortar work, structural design or investigation of moisture.',
     services: [
       'Heritage colonial sandstone restoration',
       'Commercial facade repair',
@@ -935,11 +935,11 @@ const SUBURBS: Record<string, SuburbData> = {
     heroTagline:
       'Victorian terrace brick, warehouse masonry and heritage repointing across Ultimo and Chippendale.',
     intro: [
-      'For an Ultimo terrace or converted warehouse, describe street access and whether the ground floor remains in commercial use. Frontage work may need to account for residents, customers and deliveries at the same time.',
+      'Ultimo sits between the CBD and Pyrmont, with Victorian terraces, warehouse conversions and university buildings sharing tight streets. For an Ultimo terrace or converted warehouse, describe street access and whether the ground floor remains in commercial use. Frontage work may need to account for residents, customers and deliveries at the same time.',
       'If the budget is limited, identify the immediate concern and ask for a scope that separates necessary repairs from optional appearance work. A partial facade repair should still address relevant moisture and structural issues.',
     ],
     housingContext:
-      'Mixed-use buildings can contain several phases of brickwork and repair. Review the existing material and heritage status before specifying removal of pointing, render or paint.',
+      'Ultimo’s warehouse conversions and terrace rows often sit in conservation areas near Broadway and Harris Street. Mixed-use buildings can contain several phases of brickwork and repair. Review the existing material and heritage status before specifying removal of pointing, render or paint.',
     services: [
       'Victorian terrace repointing',
       'Tuckpointing restoration',
@@ -1158,7 +1158,7 @@ const SUBURBS: Record<string, SuburbData> = {
       'Supply any condition report and distinguish investigation from an agreed repair scope. Tenant hours, dust-sensitive uses and emergency exits should be part of planning rather than an afterthought.',
     ],
     housingContext:
-      'Concrete, render and brickwork need separate assessment. A surface defect does not show the full extent of concealed deterioration, so quotations should identify assumptions and how additional findings would be handled.',
+      'St Leonards is a commercial and apartment centre on the North Shore, with office towers, strata blocks and some older brick buildings toward Crows Nest. Concrete, render and brickwork need separate assessment. A surface defect does not show the full extent of concealed deterioration, so quotations should identify assumptions and how additional findings would be handled.',
     services: [
       'Commercial facade restoration',
       'Concrete cancer repair',
@@ -1203,7 +1203,7 @@ const SUBURBS: Record<string, SuburbData> = {
       'Balconies, parapets and exposed slab edges need attention to falling-material risk as well as appearance. Where damage follows a storm, professional assessment should come before routine patching or coating.',
     ],
     housingContext:
-      'Exposure varies with orientation, shelter and building details. A beachfront address alone does not identify the cause or severity of concrete, render or retaining-wall damage.',
+      'Collaroy and neighbouring Narrabeen include beachfront apartments, brick houses on the plateau and retaining walls on sloping lots. Exposure varies with orientation, shelter and building details. A beachfront address alone does not identify the cause or severity of concrete, render or retaining-wall damage.',
     services: [
       'Concrete cancer assessment and repair',
       'Balcony and parapet restoration',
@@ -1422,7 +1422,7 @@ const SUBURBS: Record<string, SuburbData> = {
       'If foundation movement is suspected, share existing reports and recent drainage or renovation history. Monitoring can contribute to investigation, but photographs or a short observation period do not prove that movement has ended.',
     ],
     housingContext:
-      'Brickwork and stone features may have different supports and repair histories. Neither the suburb nor a stair-step crack identifies the soil type or establishes a need for crack stitching or underpinning.',
+      'Burwood has Federation and Inter-war brick houses around the station and shopping streets, plus later apartment buildings. Brickwork and stone features may have different supports and repair histories. Neither the suburb nor a stair-step crack identifies the soil type or establishes a need for crack stitching or underpinning.',
     services: [
       'Federation home repointing',
       'Heritage chimney repair',
@@ -1550,7 +1550,7 @@ const SUBURBS: Record<string, SuburbData> = {
       "Start a North Richmond repair enquiry with one photograph showing the whole wall and a closer view of the affected joints or bricks, taken from a safe position. Include nearby windows, downpipes and changes in ground level in the wider view so the detail has context.",
       "If the area has been patched, rendered, painted or repointed before, say when and include any records you already have. A repair that has opened again needs its history considered before another surface patch is specified. Tell us whether the change appeared gradually or after a particular event, without assuming that event caused it."
     ],
-    "housingContext": "For a house, extension or freestanding wall, identify which part is affected and whether the same pattern appears elsewhere. Different stages of construction can use different materials. Photographs support an initial discussion, but they cannot establish wall stability, footing condition or the cause of movement.",
+    "housingContext": "North Richmond includes river-flat houses, later brick homes and rural walls toward the Hawkesbury. For a house, extension or freestanding wall, identify which part is affected and whether the same pattern appears elsewhere. Different stages of construction can use different materials. Photographs support an initial discussion, but they cannot establish wall stability, footing condition or the cause of movement.",
     "services": [
       "Brick and mortar repair enquiries",
       "Stonework condition and repair assessment",
@@ -1601,10 +1601,10 @@ const SUBURBS: Record<string, SuburbData> = {
     "metaDescription": "Richmond masonry and heritage enquiries: record mortar joints, check the property listing and gather earlier repair details before agreeing a scope.",
     "heroTagline": "Plan masonry repairs with attention to existing joints, original materials and property-specific heritage checks.",
     "intro": [
-      "For older brick or stonework in Richmond, photograph the joint shape as well as the damaged area. A close view of sound neighbouring joints can be as useful as a view of missing mortar. Note any contrasting patches, paint layers or replaced bricks without scraping or cleaning them for the enquiry.",
+      "Richmond is a Hawkesbury town centre with colonial brick and sandstone buildings along Windsor Street, plus later brick houses on the surrounding streets. For older brick or stonework in Richmond, photograph the joint shape as well as the damaged area. A close view of sound neighbouring joints can be as useful as a view of missing mortar. Note any contrasting patches, paint layers or replaced bricks without scraping or cleaning them for the enquiry.",
       "Before discussing a visible facade change, gather the property’s listing information and any conservation advice or past approvals. Hawkesbury Council points owners to local heritage listings and the NSW heritage database. An old-looking building is not automatically listed, and the suburb does not determine the approval pathway."
     ],
-    "housingContext": "Repair planning should distinguish worn joints from damaged brick faces and sound original fabric. Choosing mortar by colour alone can overlook strength, permeability and joint finish. Where heritage significance is involved, assessment and an agreed sample can help define a restrained repair rather than wholesale repointing.",
+    "housingContext": "Richmond’s older town buildings and its later suburban brickwork need different repair notes. Repair planning should distinguish worn joints from damaged brick faces and sound original fabric. Choosing mortar by colour alone can overlook strength, permeability and joint finish. Where heritage significance is involved, assessment and an agreed sample can help define a restrained repair rather than wholesale repointing.",
     "services": [
       "Brick and stone repointing enquiries",
       "Heritage masonry repair scoping",
@@ -1658,7 +1658,7 @@ const SUBURBS: Record<string, SuburbData> = {
       "Take photographs only from stable ground at a safe distance. Show the full length, visible changes in level and any accessible drainage outlets without climbing the wall or digging behind it. Include existing drawings or survey information if available, especially where the wall is close to a boundary.",
       "Access details help make the discussion practical: note gate width if already known, steps, turning space, where materials could be unloaded and whether a neighbouring property would need to be entered. Do not arrange excavation or remove supporting soil before the wall and proposed work have been assessed."
     ],
-    "housingContext": "A retaining wall and a dividing fence are not interchangeable structures. For a Kurmond enquiry, record whether the wall supports a fence and whether the ground levels differ across it. Boundary position, drainage and loads need property-specific investigation; photographs cannot settle ownership, cost-sharing or approval requirements.",
+    "housingContext": "Kurmond is a Hawkesbury village of larger lots, rural sheds and retaining walls on sloping ground. A retaining wall and a dividing fence are not interchangeable structures. For a Kurmond enquiry, record whether the wall supports a fence and whether the ground levels differ across it. Boundary position, drainage and loads need property-specific investigation; photographs cannot settle ownership, cost-sharing or approval requirements.",
     "services": [
       "Masonry and retaining wall repair assessment",
       "Brick and stone joint repair enquiries",
@@ -1713,7 +1713,7 @@ const SUBURBS: Record<string, SuburbData> = {
       "Identify sound stone or brick you would like retained, and include close photographs of its texture and joint finish. If loose pieces have already fallen, leave unsafe areas alone; do not dismantle more material to find a match. Repair planning should establish what can remain before considering replacement.",
       "If trees or vegetation are close to the work, include them in the wider view and flag any proposed excavation or access route near roots. Hawkesbury Council names Kurrajong specifically in its protected-tree guidance, so do not assume a general residential exemption applies."
     ],
-    "housingContext": "Stone walls, brickwork and later repairs need their own condition assessment. A nearby tree is useful context but does not prove the cause of cracking. Coordinate any proposed work affecting roots or vegetation with the appropriate advice and checks before choosing equipment access or excavation methods.",
+    "housingContext": "Kurrajong sits on the Hawkesbury ridges, with stone walls, brick cottages and bush blocks where access and trees affect the work. Stone walls, brickwork and later repairs need their own condition assessment. A nearby tree is useful context but does not prove the cause of cracking. Coordinate any proposed work affecting roots or vegetation with the appropriate advice and checks before choosing equipment access or excavation methods.",
     "services": [
       "Stone wall repair and material retention enquiries",
       "Brick and mortar repair assessment",
@@ -1768,7 +1768,7 @@ const SUBURBS: Record<string, SuburbData> = {
       "Photograph original details and later alterations separately where you can safely identify them. Mortar profiles, stone edges, brick patterns and repaired openings can help explain what you want preserved. Avoid trial cleaning, stripping coatings or removing joints before the material and any heritage requirements have been assessed.",
       "For an occupied property, explain how entrances and adjoining spaces are used. Access restrictions, public-facing walls and areas that must stay clear should be discussed before a work programme is agreed. Include known moisture events or changes over time, without treating them as a diagnosis."
     ],
-    "housingContext": "A Windsor address does not establish heritage status, construction type or flood exposure. Assessment should separate sound original material from deteriorated areas and later repairs. Existing reports and listing records can inform a careful scope, but current observations and any necessary specialist advice still matter.",
+    "housingContext": "Windsor’s town centre includes colonial brick and sandstone buildings near the river, with later suburban housing beyond. A Windsor address does not establish heritage status, construction type or flood exposure. Assessment should separate sound original material from deteriorated areas and later repairs. Existing reports and listing records can inform a careful scope, but current observations and any necessary specialist advice still matter.",
     "services": [
       "Heritage masonry repair enquiries",
       "Original brick and stone retention assessment",

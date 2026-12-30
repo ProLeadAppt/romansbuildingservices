@@ -10,7 +10,7 @@ for (const [name, source] of Object.entries(pages)) {
     assert.match(source, /Hawkesbury/);
     assert.match(source, /Western Sydney/);
     assert.match(source, /wider Sydney/);
-    assert.equal((source.match(/question:/g) || []).length, 7);
+    assert.equal((source.match(/question:/g) || []).length, name === 'Masonry' ? 8 : 7);
     assert.match(source, /getSubServiceRoutes\(/);
     assert.match(source, /childServices=\{childServices\}/);
     assert.doesNotMatch(source, /exact masonry searcher|page you want to land on|600mm|all pre-1930|essentially permanent|Permanent fix|stops the movement for good|safe to live in throughout|no surprise add-ons|adds decades|another 30 years/);

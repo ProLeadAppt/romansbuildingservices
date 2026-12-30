@@ -61,6 +61,7 @@ const ServicesAreasPage = () => (
           <p className="craft-label">Find your area</p>
           <h2 id="area-guides-heading" className="text-navy mb-5">Local guidance, with the property in mind</h2>
           <p className="text-text-secondary text-lg leading-relaxed">A suburb does not establish why a wall has cracked or which repair it needs. These guides help you prepare an enquiry and understand relevant materials, access and approval questions. If your suburb is not listed, you can still discuss your project with Minas.</p>
+          <p className="mt-4 text-text-secondary leading-relaxed">Start with <Link to="/areas/sydney-cbd" className="font-semibold text-navy underline">Sydney CBD</Link>, <Link to="/suburbs/richmond" className="font-semibold text-navy underline">Richmond</Link>, <Link to="/suburbs/ultimo" className="font-semibold text-navy underline">Ultimo</Link>, <Link to="/suburbs/paddington" className="font-semibold text-navy underline">Paddington</Link> or <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link>.</p>
         </div>
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">
           {areaGuides.map((area) => (

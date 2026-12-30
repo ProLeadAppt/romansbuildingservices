@@ -12,7 +12,7 @@ const BuildingRestorationPage = () => {
     metaDescription="Facade repairs, render replacement, structural upgrades and full restorations across Sydney by Minas Romanakis. Fix the cause, restore the finish."
     heroImage="/gallery/thumbs/romansstone_1579724750_2227215093383768825_2394650725.webp"
     intro={[
-      "Building restoration repairs deteriorated facades, render, brickwork, balconies and parapets. Romans works with homeowners, strata managers and commercial property owners across the Hawkesbury, Western Sydney and wider Sydney to define what needs repair and what can be retained.",
+      "Building restoration repairs deteriorated facades, render, brickwork, balconies and parapets. Romans works with homeowners, strata managers and commercial property owners across Sydney, including the CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney to define what needs repair and what can be retained.",
       "Cracked finishes can hide water entry, corrosion or movement. We inspect the visible damage and surrounding building elements before proposing local repairs, render replacement or a wider restoration scope. Structural concerns need appropriate engineering input.",
       "The work should suit the building, not just refresh its appearance. Material selection, access, protection and staging are considered together, with heritage advice where relevant and the agreed finish set out before repairs begin."
     ]}

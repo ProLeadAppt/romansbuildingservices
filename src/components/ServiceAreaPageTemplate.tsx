@@ -206,9 +206,9 @@ export const ServiceAreaPageTemplate = ({ combo, service, area }: ServiceAreaPag
               <div className="font-heading text-navy mb-1">Prepare a repair enquiry</div>
               <div className="font-body text-sm text-text-muted">Photographs, access, reports and questions for a clear scope.</div>
             </Link>
-            <Link to="/areas/hawkesbury-western-sydney" className="block p-5 bg-stone-50 border border-stone-200 rounded-md hover:border-amber transition-colors">
-              <div className="font-heading text-navy mb-1">Hawkesbury &amp; Western Sydney</div>
-              <div className="font-body text-sm text-text-muted">Our current service focus and local enquiry guidance.</div>
+            <Link to="/areas/" className="block p-5 bg-stone-50 border border-stone-200 rounded-md hover:border-amber transition-colors">
+              <div className="font-heading text-navy mb-1">Sydney CBD, Inner West and across Sydney</div>
+              <div className="font-body text-sm text-text-muted">Service areas, including the Hawkesbury, with local enquiry guidance.</div>
             </Link>
           </div>
         </div>

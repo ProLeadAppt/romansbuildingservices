@@ -52,13 +52,13 @@ const SydneyCBDPage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            For a Sydney CBD heritage masonry or facade repair enquiry, include the building type, the affected element and any existing engineering or heritage reports. A street-facing facade, warehouse conversion and commercial tenancy can involve different access and protection needs.
+            The Sydney CBD still holds colonial sandstone warehouses, Victorian commercial fronts and later concrete towers on the same streets. Around <a href="/suburbs/the-rocks/" className="font-semibold text-navy underline">The Rocks</a> and <a href="/suburbs/circular-quay/" className="font-semibold text-navy underline">Circular Quay</a>, repairs often involve dressed sandstone, while <a href="/suburbs/ultimo/" className="font-semibold text-navy underline">Ultimo</a> and <a href="/suburbs/pyrmont/" className="font-semibold text-navy underline">Pyrmont</a> mix terrace brick with converted wool stores. A street-facing facade, warehouse conversion and commercial tenancy can involve different access and protection needs.
           </p>
           <p className="font-body text-text-secondary mb-6">
-            Stone profiles, mortar joints and earlier repairs help establish what can be retained and what needs attention. Check the property’s heritage status and relevant permissions before cleaning, repointing or replacing original fabric. A careful assessment should guide the material and finish.
+            Stone profiles, mortar joints and earlier repairs help establish what can be retained and what needs attention. Check the property’s heritage status and relevant permissions before cleaning, repointing or replacing original fabric. For sandstone restoration, see <a href="/services/masonry/stone-masonry-repairs/" className="font-semibold text-navy underline">sandstone restoration</a>. Bricklaying sits with <a href="/services/masonry/brick-block-work/" className="font-semibold text-navy underline">brick and block work</a>.
           </p>
           <p className="font-body text-text-secondary mb-10">
-            For cracks, spalling concrete or loose facade material, keep clear of affected areas and seek appropriate safety advice. Discuss scope, loading access, neighbouring occupants and availability with Romans before arranging an assessment.
+            For cracks, spalling concrete or loose facade material, keep clear of affected areas and seek appropriate safety advice. Heritage restoration in the city is covered on the <a href="/services/heritage-restoration/sydney-cbd/" className="font-semibold text-navy underline">Sydney CBD heritage restoration</a> guide. Discuss scope, loading access, neighbouring occupants and availability with Romans before arranging an assessment.
           </p>
         </div>
 

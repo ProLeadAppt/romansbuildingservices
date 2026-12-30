@@ -151,7 +151,7 @@ export default function ServicesPage() {
               Romans Building Services, run by Minas Romanakis, does masonry, heritage restoration, structural repairs, concrete repairs and foundation repairs. Call <a href="tel:0414922276" className="font-semibold text-navy underline">0414 922 276</a> to talk about a job, or read the <Link to="/learn" className="font-semibold text-navy underline">repair guides</Link> first.
             </p>
             <p>
-              The seven services below cover different parts of building repair and restoration.
+              Romans is a Sydney masonry contractor, bricklayer and stonemason. The seven services below cover different parts of building repair and restoration. See <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link> for bricklaying, and <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">sandstone restoration</Link> for stone repairs.
               They can overlap: a facade repair may need masonry work, attention to water entry
               and structural advice. The assessment establishes which work is needed and who
               should be involved, rather than assuming every property needs the same package.

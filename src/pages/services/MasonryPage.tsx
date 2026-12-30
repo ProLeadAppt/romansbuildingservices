@@ -10,8 +10,8 @@ const MasonryPage = () => {
     <ServicePageTemplate
       title="Stone & Masonry"
       h1="Masonry Services and Repairs in Sydney"
-      metaTitle="Sydney Masonry Services | Romans"
-      metaDescription="Brick, stone, block and repointing work across Sydney for homes, strata and commercial sites by Minas Romanakis. Repairs, rebuilding and new masonry."
+      metaTitle="Masonry Contractor Sydney | Romans"
+      metaDescription="Sydney masonry contractor for brick, stone, block and repointing. Homes, strata and commercial repairs across the CBD, Inner West and wider Sydney."
       heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
       parentService={{ title: 'Services', href: '/services' }}
       siblingServices={[
@@ -21,7 +21,7 @@ const MasonryPage = () => {
         { title: 'Remedial Building', href: '/services/remedial-building' },
       ]}
       intro={[
-      "Romans repairs and builds brick, block and stone masonry for homes, strata and commercial properties. Based in the Hawkesbury and working across Western Sydney and wider Sydney, we handle retaining walls, chimneys, sandstone, tuckpointing, repointing and brick rebuilds.",
+      "Romans is a Sydney masonry contractor for brick, block and stone work on homes, strata and commercial properties. Based in The Slopes and working across the Sydney CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney, we handle retaining walls, chimneys, sandstone, tuckpointing, repointing and brick rebuilds.",
       "Loose mortar, cracked bricks and damaged stone can have different causes. We inspect the masonry, water entry, movement and previous repairs before recommending repointing, local repairs or rebuilding. Structural concerns may need assessment and a repair design from an engineer.",
       "For older and heritage buildings, the repair needs to suit the existing brick, stone and mortar. We consider material compatibility as well as colour and joint profile, with heritage advice and approvals checked where required."
     ]}
@@ -53,7 +53,8 @@ const MasonryPage = () => {
       { question: "Do you handle council approvals for masonry work?", answer: "Approval requirements depend on the site, wall design, boundaries, heritage status and local planning controls, not height alone. Check the requirements with the relevant council or certifier before work starts. We can provide the proposed building scope and work with your engineer or heritage adviser on supporting information." },
       { question: "What is the difference between lime mortar and cement mortar?", answer: "Lime-rich mortars can suit softer historic brick and stone because their strength and moisture behaviour can be more compatible. Cement-rich mortar may be too hard for some older masonry. The right mix depends on the existing materials and exposure, not simply the age of the building." },
       { question: "How much does masonry work cost?", answer: "Cost depends on the area and depth of repairs, brick or stone selection, mortar matching, access, scaffolding, drainage and any engineering or approval requirements. We quote after inspecting the site so the scope, assumptions and exclusions are clear." },
-      { question: "Do you work on heritage-listed properties?", answer: "Yes. We carry out heritage masonry repairs using materials and methods suited to the building. The owner should confirm the applicable approvals with council or Heritage NSW and seek heritage advice where needed. We work to the agreed repair methodology and approval conditions." }
+      { question: "Do you work on heritage-listed properties?", answer: "Yes. We carry out heritage masonry repairs using materials and methods suited to the building. The owner should confirm the applicable approvals with council or Heritage NSW and seek heritage advice where needed. We work to the agreed repair methodology and approval conditions." },
+      { question: "What does a masonry contractor do?", answer: "A masonry contractor assesses and repairs brick, block and stone walls, including mortar joints, cracked units, retaining walls and openings. The work can include new masonry as well as restoration. Romans inspects the building first, then agrees materials, access and any engineering or heritage advice before quoting the scope." }
     ]}
       galleryImages={[
         '/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp',
@@ -68,7 +69,7 @@ const MasonryPage = () => {
       ]}
       contextNote={
         <>
-          For stone repair detail, see <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">stone masonry repairs</Link>. Older listed walls may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
+          For bricklaying, see <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link>. For sandstone restoration, see <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">sandstone restoration</Link>. Older listed walls may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
         </>
       }
     />

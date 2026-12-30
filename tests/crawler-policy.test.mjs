@@ -50,6 +50,8 @@ test('sitemap index keeps nine child URLs without fabricated index modification 
  assert.doesNotMatch(text,/<lastmod>/);
  assert.doesNotMatch(text,/llms/);
  assert.equal(fs.existsSync('public/sitemap-llms.xml'), false);
+ assert.match(fs.readFileSync('netlify.toml','utf8'), /from = "\/sitemap-llms.xml"[\s\S]*to = "\/sitemap.xml"[\s\S]*status = 301/);
+ assert.match(fs.readFileSync('public/_redirects','utf8'), /\/sitemap-llms.xml\s+\/sitemap.xml\s+301/);
  assert.equal(fs.existsSync('public/llms.txt'), true);
  assert.equal(fs.existsSync('public/llms-full.txt'), true);
 

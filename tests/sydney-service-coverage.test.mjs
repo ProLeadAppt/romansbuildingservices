@@ -19,11 +19,18 @@ test('home leads with the Sydney CBD, keeps Sydney-wide scope and does not name 
   assert.ok(doc.querySelector('a[href="/areas/"]'));
   assert.ok(doc.querySelector('a[href="/areas/sydney-cbd/"]'));
   assert.ok(doc.querySelector('a[href="/suburbs/balmain/"]'));
+  assert.ok(doc.querySelector('a[href="/services/masonry/brick-block-work"]') || doc.querySelector('a[href="/services/masonry/brick-block-work/"]'));
+  assert.match(visible, /stonemason/i);
+  assert.match(visible, /bricklayer/i);
+  assert.equal(doc.title, 'Sydney CBD & Inner West Masonry | Romans Building Services');
   const business = [...doc.querySelectorAll('script[type="application/ld+json"]')].flatMap(script => JSON.parse(script.textContent)).find(s => [].concat(s['@type']).includes('LocalBusiness'));
   assert.ok(business);
   for (const area of ['Sydney CBD', 'Balmain', 'Inner West', 'Sydney']) {
     assert.ok(business.areaServed.some(entry => entry.name === area), area);
   }
+  assert.equal(business.openingHoursSpecification.opens, '09:00');
+  assert.equal(business.openingHoursSpecification.closes, '17:00');
+  assert.deepEqual(business.openingHoursSpecification.dayOfWeek, ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']);
   assert.equal(business.address, undefined);
   assert.equal(business.geo, undefined);
   dom.window.close();

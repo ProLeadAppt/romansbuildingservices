@@ -10,9 +10,8 @@ test('repair reference navigation uses customer language', () => {
 
 test('quote location copy checks availability without promising Sydney-wide coverage', () => {
   const source = readFileSync(new URL('../src/components/quote/QuoteSurvey.tsx', import.meta.url), 'utf8');
-  assert.doesNotMatch(source, /We work right across Sydney/);
   assert.match(source, /Tell us your suburb so we can check availability/);
-  assert.match(source, /Hawkesbury and Western Sydney/);
+  assert.match(source, /We work across Sydney, including the CBD, Inner West and Hawkesbury/);
 });
 
 test('sampled gallery descriptions retain visible subjects without inferred methods or completion', () => {

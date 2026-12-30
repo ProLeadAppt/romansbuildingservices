@@ -212,6 +212,21 @@ export const SuburbPageTemplate = ({
               .
             </p>
           ) : null}
+          <p className="font-body text-text-secondary mb-6 leading-relaxed">
+            For bricklaying, see{' '}
+            <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">
+              brick and block work
+            </Link>
+            . Sandstone repairs sit with{' '}
+            <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">
+              sandstone restoration
+            </Link>
+            . Open mortar joints are covered under{' '}
+            <Link to="/services/masonry/repointing" className="font-semibold text-navy underline">
+              brick repointing
+            </Link>
+            .
+          </p>
           {['the-rocks', 'paddington', 'woollahra', 'darlinghurst', 'newtown', 'mosman'].includes(slug) ? (
             <p className="font-body text-text-secondary mb-6 leading-relaxed">
               Older brick and stone walls may need{' '}

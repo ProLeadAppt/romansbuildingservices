@@ -13,7 +13,7 @@ const FoundationRepairsPage = () => {
     heroImage="/gallery/thumbs/romansstone_1576003161_2195996136622601152_2394650725.webp"
     intro={[
       "Cracked walls, sticking doors and sloping floors can indicate movement, but they do not prove that a foundation has failed. An assessment should consider the footings, ground conditions, drainage and the pattern of change before deciding whether foundation repairs are needed.",
-      "Romans carries out underpinning, restumping, foundation crack repairs and stabilisation across the Hawkesbury, Western Sydney and wider Sydney. We work on sandstone footings, brick piers and concrete foundations, with repair design informed by structural engineering advice.",
+      "Romans carries out underpinning, restumping, foundation crack repairs and stabilisation across Sydney, including the CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney. We work on sandstone footings, brick piers and concrete foundations, with repair design informed by structural engineering advice.",
       "Foundation work needs a project-specific plan for excavation, temporary support and the repair sequence. The scope should also address the source of movement and any monitoring or maintenance required. No repair method can promise to stop all future ground or building movement."
     ]}
     features={[
