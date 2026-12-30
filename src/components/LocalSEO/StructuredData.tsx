@@ -221,6 +221,8 @@ const DEFAULT_ARTICLE_IMAGE = {
 // Organization, not LocalBusiness: Google's local-business rich result
 // requires an address, and these pages do not publish one. Repeating a
 // LocalBusiness here (with no address) was the shared rich-results error.
+// openingHoursSpecification belongs on LocalBusiness and Place, not
+// Organization, so hours stay on the homepage LocalBusiness entity.
 // No street address, coordinates, reviews, map or prices are added.
 const serviceProvider: SchemaObject = {
   "@type": "Organization",
@@ -237,8 +239,7 @@ const serviceProvider: SchemaObject = {
   areaServed: BUSINESS_INFO.areaServed.map((area) => ({
     "@type": "Place",
     name: area
-  })),
-  openingHoursSpecification: BUSINESS_INFO.openingHoursSpecification
+  }))
 };
 
 export const ServiceSchema = ({
