@@ -35,7 +35,7 @@ const ProblemsHubPage = () => (
         <p
           className="font-body text-white/80 max-w-2xl mx-auto text-lg">
           Straight-talking diagnosis of the most common masonry, concrete and structural issues
-          we see across Sydney. Pick the problem that matches what you are seeing.
+          we see across Sydney. Pick the problem that matches what you are seeing. Start with <Link to="/problems/cracked-brick-walls" className="underline">cracked brick walls</Link>, <Link to="/problems/concrete-cancer" className="underline">concrete cancer</Link> or <Link to="/problems/sandstone-weathering" className="underline">sandstone weathering</Link> if those match what you can see.
         </p>
       </div>
     </section>

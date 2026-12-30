@@ -225,7 +225,13 @@ export const SuburbPageTemplate = ({
             <Link to="/services/masonry/repointing" className="font-semibold text-navy underline">
               brick repointing
             </Link>
-            .
+            . Related guides cover{' '}
+            <Link to="/problems/cracked-brick-walls" className="font-semibold text-navy underline">cracked brick walls</Link>,{' '}
+            <Link to="/problems/tuckpointing-restoration" className="font-semibold text-navy underline">tuckpointing restoration</Link>,{' '}
+            <Link to="/problems/sandstone-weathering" className="font-semibold text-navy underline">sandstone weathering</Link>,{' '}
+            <Link to="/problems/damaged-lintels" className="font-semibold text-navy underline">damaged lintels</Link>,{' '}
+            <Link to="/problems/efflorescence-salt-damage" className="font-semibold text-navy underline">efflorescence and salt damage</Link> and{' '}
+            <Link to="/problems/concrete-cancer" className="font-semibold text-navy underline">concrete cancer</Link>.
           </p>
           {['the-rocks', 'paddington', 'woollahra', 'darlinghurst', 'newtown', 'mosman'].includes(slug) ? (
             <p className="font-body text-text-secondary mb-6 leading-relaxed">

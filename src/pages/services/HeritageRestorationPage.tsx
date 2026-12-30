@@ -46,7 +46,7 @@ const HeritageRestorationPage = () => {
     ]}
     contextNote={
       <>
-        For listed brick and stone walls, see <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>. Hand tooling and carved profiles sit with our <Link to="/services/heritage-restoration/traditional-stonework" className="font-semibold text-navy underline">heritage stonemason</Link> work. Terrace and cottage stonework in Balmain is covered on the <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain stonemason</Link> page.
+        For listed brick and stone walls, see <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link> and <Link to="/services/heritage-restoration/heritage-stone" className="font-semibold text-navy underline">heritage stone restoration</Link>. Hand tooling and carved profiles sit with our <Link to="/services/heritage-restoration/traditional-stonework" className="font-semibold text-navy underline">heritage stonemason</Link> work. Terrace and cottage stonework in Balmain is covered on the <Link to="/suburbs/balmain" className="font-semibold text-navy underline">Balmain stonemason</Link> page. Art Deco facades are covered in the <Link to="/heritage/art-deco-building-restoration" className="font-semibold text-navy underline">Art Deco building restoration</Link> guide.
       </>
     }
   />

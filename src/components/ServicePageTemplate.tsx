@@ -326,6 +326,17 @@ export const ServicePageTemplate = ({
               {contextNote}
             </p>
           ) : null}
+          <p className="font-body text-lg text-text-secondary mb-6 leading-relaxed">
+            We also work in the Hawkesbury and Western Sydney. See the{' '}
+            <Link to="/areas/hawkesbury-western-sydney" className="font-semibold text-navy underline">
+              Hawkesbury and Western Sydney
+            </Link>{' '}
+            area guide, including{' '}
+            <Link to="/suburbs/north-richmond" className="font-semibold text-navy underline">North Richmond</Link>,{' '}
+            <Link to="/suburbs/windsor" className="font-semibold text-navy underline">Windsor</Link>,{' '}
+            <Link to="/suburbs/kurmond" className="font-semibold text-navy underline">Kurmond</Link> and{' '}
+            <Link to="/suburbs/kurrajong" className="font-semibold text-navy underline">Kurrajong</Link>.
+          </p>
         </div>
       </section>
 
