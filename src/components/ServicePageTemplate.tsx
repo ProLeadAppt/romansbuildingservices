@@ -54,7 +54,7 @@ const serviceToQuoteType = (title: string): QuoteService => {
   if (lower.includes('concrete') || lower.includes('spalling')) return 'concrete-repair';
   if (lower.includes('foundation') || lower.includes('underpinning') || lower.includes('settlement')) return 'foundation';
   if (lower.includes('structural') || lower.includes('beam') || lower.includes('wall') || lower.includes('steel')) return 'structural-repair';
-  if (lower.includes('brick') || lower.includes('repoint') || lower.includes('tuckpoint')) return 'brickwork-repointing';
+  if (lower.includes('brick') || lower.includes('repoint') || lower.includes('tuckpoint') || lower.includes('chimney')) return 'brickwork-repointing';
   if (lower.includes('stone') || lower.includes('masonry')) return 'stonework';
   return 'not-sure';
 };

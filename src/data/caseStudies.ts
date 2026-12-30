@@ -86,9 +86,9 @@ export const caseStudies: CaseStudy[] = [
     primaryService: 'Heritage Stonework',
     primaryServiceHref: '/services/heritage-restoration/traditional-stonework',
     relatedServices: [
+      { label: 'Chimney Repairs', href: '/services/masonry/chimney-repairs' },
       { label: 'Heritage Restoration', href: '/services/heritage-restoration' },
       { label: 'Stone Masonry Repairs', href: '/services/masonry/stone-masonry-repairs' },
-      { label: 'Repointing', href: '/services/masonry/repointing' },
     ],
     faqs: [
       {

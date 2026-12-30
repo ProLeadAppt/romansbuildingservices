@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Layers, Paintbrush, History, ClipboardCheck } from 'lucide-react';
@@ -115,6 +116,11 @@ const HeritageBrickRepairsPage = () => {
           answer: "Access, brick availability, support, careful removal, mortar preparation and the amount of adjoining pointing all matter. Ask for a scope-specific quote with matching assumptions and exclusions rather than relying on a standard price per brick."
         }
       ]}
+      contextNote={
+        <>
+          Older brick chimneys are covered under <Link to="/services/masonry/chimney-repairs" className="font-semibold text-navy underline">chimney repairs</Link>. Cracked house walls are discussed on the <Link to="/problems/cracked-brick-walls" className="font-semibold text-navy underline">cracked brick walls</Link> guide.
+        </>
+      }
     />
   );
 };

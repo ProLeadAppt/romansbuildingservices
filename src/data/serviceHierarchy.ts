@@ -26,7 +26,8 @@ export const serviceHierarchy: ServiceCategory[] = [
       { title: 'Repointing & Brick Pointing', slug: 'repointing', metaTitle: 'Brick Repointing Sydney | Romans Building Services', metaDescription: 'Brick and stone repointing across Sydney. Assess failed mortar and match the joint profile, colour and materials to suit your wall.' },
       { title: 'Stone Masonry Repairs', slug: 'stone-masonry-repairs', metaTitle: 'Stone Masonry Repairs Sydney | Romans Building Services', metaDescription: 'Sydney sandstone, limestone and natural stone repairs with material assessment and compatible repair methods. 30 years experience.' },
       { title: 'Structural Brickwork', slug: 'structural-brickwork', metaTitle: 'Structural Brickwork Sydney | Romans Building Services', metaDescription: 'Structural brickwork repairs in Sydney, including walls, piers, arches and lintels. Building work to an agreed scope with engineer input where required.' },
-      { title: 'Retaining Wall Construction', slug: 'retaining-walls', metaTitle: 'Sydney Retaining Wall Construction | Romans', metaDescription: 'Retaining wall construction and repairs across Sydney in sandstone, brick, block and concrete. Site-specific scope, drainage and engineering requirements.' },
+      { title: 'Retaining Wall Construction', slug: 'retaining-walls', metaTitle: 'Retaining Walls Sydney | Romans', metaDescription: 'Retaining wall construction and repairs across the Sydney CBD, Inner West and wider Sydney in brick, block and sandstone.' },
+      { title: 'Chimney Repairs', slug: 'chimney-repairs', metaTitle: 'Chimney Repairs Sydney | Romans', metaDescription: 'Chimney repairs across the Sydney CBD, Inner West and wider Sydney. Assess brick, sandstone, flashing and the roof junction before work starts.' },
     ],
   },
   {

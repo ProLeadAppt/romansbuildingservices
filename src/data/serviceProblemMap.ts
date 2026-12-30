@@ -38,6 +38,14 @@ export const SERVICE_TO_PROBLEMS: Record<string, string[]> = {
     'failing-retaining-walls',
     'chimney-cracks',
   ],
+  'Retaining Wall Construction': [
+    'failing-retaining-walls',
+    'cracked-brick-walls',
+  ],
+  'Chimney Repairs': [
+    'chimney-cracks',
+    'cracked-brick-walls',
+  ],
   'Building Restoration': [
     'spalling-render',
     'crumbling-mortar',
@@ -92,6 +100,20 @@ export const SERVICE_TO_SUBURBS: Record<string, string[]> = {
     'double-bay',
     'balmain',
     'strathfield',
+  ],
+  'Retaining Wall Construction': [
+    'woollahra',
+    'mosman',
+    'double-bay',
+    'balmain',
+    'strathfield',
+  ],
+  'Chimney Repairs': [
+    'mosman',
+    'woollahra',
+    'strathfield',
+    'neutral-bay',
+    'balmain',
   ],
   'Building Restoration': [
     'paddington',

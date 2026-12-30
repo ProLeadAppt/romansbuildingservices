@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Gem, Search, Hammer, Sparkles } from 'lucide-react';
@@ -115,6 +116,11 @@ const HeritageStoneRestorationPage = () => {
           answer: "Check the property’s controls and proposed work with the council or relevant heritage authority. Agree who supplies the repair methodology, drawings and samples. Consultant review can support the process but does not itself grant formal permission."
         }
       ]}
+      contextNote={
+        <>
+          Sandstone retaining walls sit with <Link to="/services/masonry/retaining-walls" className="font-semibold text-navy underline">retaining wall construction</Link>. Stone chimneys sit with <Link to="/services/masonry/chimney-repairs" className="font-semibold text-navy underline">chimney repairs</Link>.
+        </>
+      }
     />
   );
 };

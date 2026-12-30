@@ -26,6 +26,7 @@ for (const [slug, name, urgency, links] of [
     ['Load-Bearing Wall Repairs', '/services/structural-repairs/load-bearing-walls'],
     ['Foundation Repairs', '/services/foundation-repairs'],
     ['Pier and Beam Foundation Repair', '/services/foundation-repairs/pier-beam'],
+    ['Retaining Wall Construction', '/services/masonry/retaining-walls'],
   ]],
 ]) {
   test(`${slug} preserves identity, routing and template field types`, () => {

@@ -7,9 +7,9 @@ const inventory = auditSourceRoutes();
 const read = (name) => fs.readFileSync(name, 'utf8');
 
 test('all declared indexable static and data-backed routes reconcile with sitemaps', () => {
-  assert.equal(inventory.totalRoutes, 172);
-  assert.equal(inventory.indexableRoutes, 171);
-  assert.equal(inventory.sitemapRoutes, 171);
+  assert.equal(inventory.totalRoutes, 173);
+  assert.equal(inventory.indexableRoutes, 172);
+  assert.equal(inventory.sitemapRoutes, 172);
   assert.deepEqual(inventory.missingFromSitemaps, []);
   assert.deepEqual(inventory.unknownSitemapRoutes, []);
   assert.deepEqual(inventory.duplicateRoutes, []);

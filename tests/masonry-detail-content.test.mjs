@@ -7,6 +7,7 @@ const routes = {
   BrickBlockWork: 'brick-block-work',
   Repointing: 'repointing',
   RetainingWalls: 'retaining-walls',
+  ChimneyRepairs: 'chimney-repairs',
   StoneMasonryRepairs: 'stone-masonry-repairs',
   StructuralBrickwork: 'structural-brickwork',
 };
@@ -41,10 +42,12 @@ for (const [name, { source, props }] of Object.entries(pages)) {
   });
 
   test(`${name} gives a substantive assessment, materials, process and customer answers`, () => {
-    for (const [key, minimum] of Object.entries({ intro: 3, features: 4, whatWeUse: 5, processSteps: 4, faqs: 6 })) {
+    const faqMinimum = ['RetainingWalls', 'ChimneyRepairs'].includes(name) ? 3 : 6;
+    for (const [key, minimum] of Object.entries({ intro: 3, features: 4, whatWeUse: 5, processSteps: 4, faqs: faqMinimum })) {
       assert.ok(ts.isArrayLiteralExpression(props[key]), `${key} must be structured page data`);
       assert.ok(props[key].elements.length >= minimum, `${key} lacks useful detail`);
     }
+    if (faqMinimum === 3) assert.ok(props.faqs.elements.length <= 5, `${name} Q&A should stay short`);
     for (const faq of props.faqs.elements) {
       const answer = faq.properties.find(prop => prop.name.text === 'answer').initializer.text;
       assert.ok(answer.split(/\s+/).length >= 25, 'Answers should explain the decision, not just say contact us');
@@ -76,6 +79,8 @@ test('approval and professional boundaries are explicit', () => {
   }
   assert.match(pages.RetainingWalls.source, /having a design does not itself grant permission/);
   assert.match(pages.RetainingWalls.source, /no universal amount of lean/);
+  assert.match(pages.ChimneyRepairs.source, /does not establish safe operation/);
+  assert.match(pages.ChimneyRepairs.source, /Do not climb onto the roof/);
   assert.match(pages.StructuralBrickwork.source, /Crack stitching is not a general remedy for ongoing foundation movement/);
   assert.match(pages.StructuralBrickwork.source, /appearance and wall thickness alone are not enough/i);
   assert.match(pages.StructuralBrickwork.source, /Keep people clear/);

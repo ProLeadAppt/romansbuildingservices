@@ -65,6 +65,7 @@ const RepointingPage = lazy(() => import('./pages/services/masonry/RepointingPag
 const StoneMasonryRepairsPage = lazy(() => import('./pages/services/masonry/StoneMasonryRepairsPage'))
 const StructuralBrickworkPage = lazy(() => import('./pages/services/masonry/StructuralBrickworkPage'))
 const RetainingWallsPage = lazy(() => import('./pages/services/masonry/RetainingWallsPage'))
+const ChimneyRepairsPage = lazy(() => import('./pages/services/masonry/ChimneyRepairsPage'))
 
 // Heritage restoration sub-services
 const HeritageMasonryPage = lazy(() => import('./pages/services/heritage-restoration/HeritageMasonryPage'))
@@ -185,6 +186,7 @@ createRoot(document.getElementById('root')!).render(
           <Route path="/services/masonry/stone-masonry-repairs" element={<L><StoneMasonryRepairsPage /></L>} />
           <Route path="/services/masonry/structural-brickwork" element={<L><StructuralBrickworkPage /></L>} />
           <Route path="/services/masonry/retaining-walls" element={<L><RetainingWallsPage /></L>} />
+          <Route path="/services/masonry/chimney-repairs" element={<L><ChimneyRepairsPage /></L>} />
 
           {/* Tier 1: Heritage Restoration */}
           <Route path="/services/heritage-restoration" element={<L><HeritageRestorationPage /></L>} />
