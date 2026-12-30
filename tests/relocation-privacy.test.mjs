@@ -9,7 +9,8 @@ const targetAreas = ['North Richmond', 'Richmond', 'Kurmond', 'Kurrajong', 'Penr
 test('business identity stays service-area-only, preserving established contact identity', () => {
   assert.doesNotMatch(source, /-33\.8796|151\.0942|postcode: "2135"|GeoCoordinates|PostalAddress/);
   assert.match(source, /romanspropertyservices@gmail\.com/);
-  assert.match(source, /RomansBuildingServicesStrathfield/);
+  assert.match(source, /facebook\.com\/profile\.php\?id=100064420306150/);
+  assert.doesNotMatch(source, /RomansBuildingServicesStrathfield/);
   for (const name of targetAreas) assert.ok(source.includes(`"${name}"`));
 });
 

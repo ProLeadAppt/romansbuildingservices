@@ -59,11 +59,12 @@ export const BUSINESS_INFO = {
   },
   sameAs: [
     "https://www.instagram.com/romansstone",
-    "https://www.facebook.com/RomansBuildingServicesStrathfield",
-    "https://maps.app.goo.gl/UpfsPkQJJpw5avzw6"
+    "https://www.facebook.com/profile.php?id=100064420306150",
+    "https://maps.app.goo.gl/UpfsPkQJJpw5avzw6",
+    "https://www.hotfrog.com.au/company/AaLFaLggcraLWgWFu_N4wQ/romans-building-services/the-slopes/foundations-masonry"
   ],
   socialMedia: {
-    facebook: "https://www.facebook.com/RomansBuildingServicesStrathfield",
+    facebook: "https://www.facebook.com/profile.php?id=100064420306150",
     instagram: "https://www.instagram.com/romansstone"
   },
   images: {

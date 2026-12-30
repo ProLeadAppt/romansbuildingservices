@@ -181,6 +181,10 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
       {
         "title": "Pier and Beam Foundation Repair",
         "href": "/services/foundation-repairs/pier-beam"
+      },
+      {
+        "title": "Retaining Wall Construction",
+        "href": "/services/masonry/retaining-walls"
       }
     ]
   },
@@ -685,16 +689,16 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
     ],
     "relatedServices": [
       {
+        "title": "Chimney Repairs",
+        "href": "/services/masonry/chimney-repairs"
+      },
+      {
         "title": "Brick & Block Work",
         "href": "/services/masonry/brick-block-work"
       },
       {
         "title": "Heritage Brick Repairs",
         "href": "/services/heritage-restoration/heritage-brick-repairs"
-      },
-      {
-        "title": "Defect Rectification",
-        "href": "/services/building-restoration/defect-rectification"
       }
     ]
   },
@@ -1033,8 +1037,8 @@ export const PROBLEMS: Record<string, ProblemPageProps> = {
         "href": "/services/heritage-restoration/heritage-stone"
       },
       {
-        "title": "Traditional Stonework",
-        "href": "/services/heritage-restoration/traditional-stonework"
+        "title": "Retaining Wall Construction",
+        "href": "/services/masonry/retaining-walls"
       }
     ]
   },

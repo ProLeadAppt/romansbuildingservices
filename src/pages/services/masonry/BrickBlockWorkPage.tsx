@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Layers, Ruler, Home, Shield, Wrench } from 'lucide-react';
@@ -125,6 +126,11 @@ const BrickBlockWorkPage = () => {
           answer: "Ask for a written scope, photographs of similar brick and block work, and a clear account of materials, access and who will be on site. Check that the proposed mortar and bricks suit the existing wall. A site visit is usually needed before anyone can say whether a repair or a rebuild is the right path."
         }
       ]}
+      contextNote={
+        <>
+          Walls that hold back soil are covered under <Link to="/services/masonry/retaining-walls" className="font-semibold text-navy underline">retaining wall construction</Link>. Brick chimneys sit with <Link to="/services/masonry/chimney-repairs" className="font-semibold text-navy underline">chimney repairs</Link>.
+        </>
+      }
     />
   );
 };

@@ -127,7 +127,7 @@ const StoneMasonryRepairsPage = () => {
       ]}
       contextNote={
         <>
-          Broader brick, block and stone work sits with <Link to="/services/masonry" className="font-semibold text-navy underline">masonry repairs</Link>. Listed stone may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
+          Broader brick, block and stone work sits with <Link to="/services/masonry" className="font-semibold text-navy underline">masonry repairs</Link>. Sandstone retaining walls sit with <Link to="/services/masonry/retaining-walls" className="font-semibold text-navy underline">retaining wall construction</Link>. Stone chimneys sit with <Link to="/services/masonry/chimney-repairs" className="font-semibold text-navy underline">chimney repairs</Link>. Listed stone may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
         </>
       }
     />

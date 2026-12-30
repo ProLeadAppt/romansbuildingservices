@@ -127,16 +127,16 @@ const identities = {
     "urgency": "high",
     "relatedServices": [
       {
+        "title": "Chimney Repairs",
+        "href": "/services/masonry/chimney-repairs"
+      },
+      {
         "title": "Brick & Block Work",
         "href": "/services/masonry/brick-block-work"
       },
       {
         "title": "Heritage Brick Repairs",
         "href": "/services/heritage-restoration/heritage-brick-repairs"
-      },
-      {
-        "title": "Defect Rectification",
-        "href": "/services/building-restoration/defect-rectification"
       }
     ]
   },
@@ -219,8 +219,8 @@ const identities = {
         "href": "/services/heritage-restoration/heritage-stone"
       },
       {
-        "title": "Traditional Stonework",
-        "href": "/services/heritage-restoration/traditional-stonework"
+        "title": "Retaining Wall Construction",
+        "href": "/services/masonry/retaining-walls"
       }
     ]
   },

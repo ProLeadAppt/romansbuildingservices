@@ -160,6 +160,8 @@ const HeritageHubPage = () => {
             <li><Link className="text-navy underline" to="/services/heritage-restoration/">Heritage restoration services</Link>: compare the types of repair work.</li>
             <li><Link className="text-navy underline" to="/services/heritage-restoration/heritage-brick-repairs/">Heritage brick repairs</Link>: explore repairs to older brickwork.</li>
             <li><Link className="text-navy underline" to="/services/masonry/repointing/">Masonry repointing</Link>: understand work on deteriorating mortar joints.</li>
+            <li><Link className="text-navy underline" to="/services/masonry/chimney-repairs/">Chimney repairs</Link>: brick and sandstone stack repairs on older homes.</li>
+            <li><Link className="text-navy underline" to="/services/masonry/retaining-walls/">Retaining walls</Link>: garden and boundary walls that hold back soil.</li>
             <li><Link className="text-navy underline" to="/case-studies/heritage-church-brick-restoration-sydney-cbd/">Heritage brick repair reference</Link>: read general repair guidance. Project details are withheld pending verification.</li>
             <li><Link className="text-navy underline" to="/case-studies/brick-repointing-victorian-terrace-paddington/">Brick repointing reference</Link>: questions to ask before mortar joints are repaired.</li>
             <li><Link className="text-navy underline" to="/services/heritage-restoration/eastern-suburbs/">Heritage restoration in the Eastern Suburbs</Link>: terrace and stonework enquiry notes.</li>

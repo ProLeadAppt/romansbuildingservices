@@ -110,7 +110,7 @@ const { HelmetProvider } = require('react-helmet-async');
 const { StaticRouter } = require('react-router-dom');
 const { JSDOM } = require('jsdom');
 const { QuoteModalProvider } = loadSource(path.join(root, 'src/components/quote/QuoteSurveyContext.tsx'));
-test('all 36 detailed services render one heading, valid canonical and visible schema FAQ answers', () => {
+test('all 37 detailed services render one heading, valid canonical and visible schema FAQ answers', () => {
   const { serviceHierarchy } = loadSource(path.join(root, 'src/data/serviceHierarchy.ts'));
   let count = 0;
   for (const service of serviceHierarchy) {
@@ -130,7 +130,9 @@ test('all 36 detailed services render one heading, valid canonical and visible s
       const schemas = [...doc.querySelectorAll('script[type="application/ld+json"]')].flatMap(s => JSON.parse(s.textContent));
       const faq = schemas.find(s => s['@type'] === 'FAQPage');
       assert.ok(faq, route);
-      assert.ok(faq.mainEntity.length >= 6, route);
+      const minFaqs = ['/services/masonry/retaining-walls/', '/services/masonry/chimney-repairs/'].includes(route) ? 3 : 6;
+      assert.ok(faq.mainEntity.length >= minFaqs, route);
+      if (minFaqs === 3) assert.ok(faq.mainEntity.length <= 5, route);
       doc.querySelectorAll('script,style').forEach(e => e.remove());
       const visible = doc.body.textContent.replace(/\s+/g, ' ');
       for (const item of faq.mainEntity) {
@@ -144,5 +146,5 @@ test('all 36 detailed services render one heading, valid canonical and visible s
       count++;
     }
   }
-  assert.equal(count, 36);
+  assert.equal(count, 37);
 });

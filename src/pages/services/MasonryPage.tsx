@@ -69,7 +69,7 @@ const MasonryPage = () => {
       ]}
       contextNote={
         <>
-          For bricklaying, see <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link>. For sandstone restoration, see <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">sandstone restoration</Link>. Older listed walls may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
+          For bricklaying, see <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link>. For sandstone restoration, see <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">sandstone restoration</Link>. Retaining walls and chimneys have their own pages: <Link to="/services/masonry/retaining-walls" className="font-semibold text-navy underline">retaining wall construction</Link> and <Link to="/services/masonry/chimney-repairs" className="font-semibold text-navy underline">chimney repairs</Link>. Older listed walls may also need <Link to="/services/heritage-restoration/heritage-masonry" className="font-semibold text-navy underline">heritage masonry repair</Link>.
         </>
       }
     />

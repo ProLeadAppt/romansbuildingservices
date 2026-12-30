@@ -112,7 +112,7 @@ const RepointingPage = () => {
         },
         {
           question: "What affects the cost of repointing?",
-          answer: "Cost depends on how much mortar must come out, the condition of the bricks or stone, access and scaffolding, the joint profile, and whether lime or another compatible mix is needed. Tuckpointing and heritage detailing take different labour from straightforward joint replacement. We assess the wall before defining the scope. This page does not publish prices."
+          answer: "Cost depends on how much mortar must come out, the condition of the bricks or stone, access and scaffolding, the joint profile, and whether lime or another compatible mix is needed. Tuckpointing and heritage detailing take different labour from straightforward joint replacement. We assess the wall before defining the scope."
         }
       ]}
     />

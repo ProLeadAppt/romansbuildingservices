@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { ServicePageTemplate } from '@/components/ServicePageTemplate';
 import { getSiblingServices } from '@/data/serviceHierarchy';
 import { Mountain, Droplets, Layers, Ruler } from 'lucide-react';
@@ -8,20 +9,21 @@ const RetainingWallsPage = () => {
   return (
     <ServicePageTemplate
       title="Retaining Wall Construction"
-      metaTitle="Sydney Retaining Wall Construction | Romans"
-      metaDescription="Retaining wall construction and repairs across Sydney in sandstone, brick, block and concrete. Site-specific scope, drainage and engineering requirements."
-      heroImage="/gallery/thumbs/romansstone_1575057672_2188064802893944247_2394650725.webp"
+      h1="Retaining Wall Construction and Repairs in Sydney"
+      metaTitle="Retaining Walls Sydney | Romans"
+      metaDescription="Retaining wall construction and repairs across the Sydney CBD, Inner West and wider Sydney in brick, block and sandstone."
+      heroImage="/gallery/thumbs/romansstone_1700556302_3240823616450756136_2394650725.webp"
       parentService={{ title: 'Stonemasonry & Masonry', href: '/services/masonry' }}
       siblingServices={[...siblings, { title: 'Foundation Repairs', href: '/services/foundation-repairs' }]}
       breadcrumbs={[
         { label: 'Services', href: '/services' },
         { label: 'Stonemasonry & Masonry', href: '/services/masonry' },
-        { label: 'Retaining Wall Construction', href: '' },
+        { label: 'Retaining Wall Construction and Repairs in Sydney', href: '' },
       ]}
       intro={[
-        "Romans builds, repairs and rebuilds retaining walls in sandstone, brick, block and reinforced concrete across Sydney. A retaining wall supports soil as well as its own weight, so the ground, water and loads above it matter as much as its appearance.",
-        "Leaning, bulging, cracking or displaced masonry needs assessment before a repair is chosen. Keep people away from an unstable wall and seek prompt professional advice. Do not excavate behind it or add loads while the cause and stability are uncertain.",
-        "Drainage is part of the wall design, not a universal detail applied to every site. The design needs to consider groundwater, surface runoff, suitable outlets, foundations and nearby buildings or boundaries. Structural and, where required, geotechnical advice should guide the construction scope."
+        "Romans builds, repairs and rebuilds retaining walls in brick, block, sandstone and reinforced concrete across the Sydney CBD, Inner West and wider Sydney, including the Hawkesbury. A retaining wall supports soil as well as its own weight, so the ground, water and loads above it matter as much as its appearance.",
+        "Common causes of trouble include blocked or missing drainage, deteriorated footings, extra load from a driveway or building, nearby excavation, and masonry that has weathered or moved. Leaning, bulging, cracking or displaced units need assessment before a repair is chosen. Keep people away from an unstable wall. Do not excavate behind it or add loads while the cause and stability are uncertain.",
+        "The work can include local masonry repair, rebuilding a failed section, or constructing a new wall to an agreed design. Drainage is part of that design, not a universal detail applied to every site. Groundwater, surface runoff, outlets, foundations and nearby buildings or boundaries all need to be considered. Structural and, where required, geotechnical advice should guide the construction scope."
       ]}
       features={[
         {
@@ -31,8 +33,8 @@ const RetainingWallsPage = () => {
         },
         {
           icon: Layers,
-          title: "Block and reinforced concrete",
-          description: "Core-filled block and reinforced concrete are options where the design calls for them. Render, paint or stone cladding can form part of the agreed finish."
+          title: "Brick and block walls",
+          description: "Face brick, common brick and reinforced block are options where the design calls for them. Matching an existing garden or boundary wall means looking at unit size, bond and mortar as well as the structure."
         },
         {
           icon: Droplets,
@@ -51,12 +53,12 @@ const RetainingWallsPage = () => {
           detail: "Stone dimensions, bedding and finish are selected for compatibility with the existing work, the design and available material. On heritage sites, matching and conservation requirements may influence the choice."
         },
         {
-          title: "Reinforced blockwork",
-          detail: "Block size, reinforcement, core filling and connections follow the engineer’s design where required. Wall height alone does not determine the specification."
+          title: "Brick",
+          detail: "New or reclaimed bricks are chosen to suit the existing wall, exposure and design. A colour match alone does not establish that the brick and mortar will work with the retained ground."
         },
         {
-          title: "Reinforced concrete",
-          detail: "Concrete construction may suit particular loads or site constraints. The design determines foundations, reinforcement and construction details."
+          title: "Reinforced blockwork",
+          detail: "Block size, reinforcement, core filling and connections follow the engineer's design where required. Wall height alone does not determine the specification."
         },
         {
           title: "Drainage pipe, gravel and filters",
@@ -96,25 +98,26 @@ const RetainingWallsPage = () => {
         },
         {
           question: "What is the best material for a retaining wall?",
-          answer: "There is no single best material for every site. Sandstone, brick, reinforced block and concrete have different construction and finish options. Ground conditions, retained loads, access, drainage, appearance and budget guide the choice with the project designer."
+          answer: "There is no single best material for every site. Sandstone, brick, reinforced block and concrete have different construction and finish options. Ground conditions, retained loads, access, drainage and appearance guide the choice with the project designer."
         },
         {
           question: "Can a leaning retaining wall be repaired?",
           answer: "Sometimes, but the cause and stability must be assessed first. There is no universal amount of lean that makes a wall safe or repairable. An engineer may need to assess the wall and ground before local repair, strengthening or rebuilding is chosen."
         },
         {
-          question: "How long does retaining wall work take?",
-          answer: "Design, approvals, excavation, access, material supply, inspections and curing all affect timing. The construction programme is discussed once the scope is understood. Council or other third-party turnaround cannot be guaranteed."
-        },
-        {
-          question: "What does a retaining wall cost?",
-          answer: "Costs depend on excavation and disposal, foundations, wall materials, drainage, access and finishes. Engineering, survey and approval costs should be identified separately where applicable. A site-specific quote is more useful than a generic wall-face rate."
+          question: "When should I call about a retaining wall?",
+          answer: "Call when a wall is leaning, bulging, cracking, losing units, or showing water through the face after rain. Also call if ground is sinking behind the wall or nearby paving has moved. Keep clear of the wall and do not dig behind it while the condition is uncertain."
         },
         {
           question: "How long should a retaining wall last?",
           answer: "Service life depends on the design, materials, ground conditions, loading, drainage and maintenance. No fixed lifespan applies to every wall. Keep drainage outlets maintained and arrange an assessment if movement, cracking or water problems appear."
         }
       ]}
+      contextNote={
+        <>
+          Brick and block garden walls that do not retain soil sit with <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link>. Sandstone faces and copings sit with <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">sandstone restoration</Link>. Warning signs are covered on the <Link to="/problems/failing-retaining-walls" className="font-semibold text-navy underline">failing retaining walls</Link> guide.
+        </>
+      }
     />
   );
 };

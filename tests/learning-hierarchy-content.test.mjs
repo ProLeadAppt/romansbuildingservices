@@ -78,11 +78,11 @@ for (const [name, route] of [['RepointingSignsPage', '/learn/repointing-signs/']
   });
 }
 
-test('all 43 hierarchy summaries retain identities and align with assessed repair scopes', () => {
+test('all 44 hierarchy summaries retain identities and align with assessed repair scopes', () => {
   const { serviceHierarchy, getAllServiceRoutes } = loadSource(path.join(root, 'src/data/serviceHierarchy.ts'));
   assert.equal(serviceHierarchy.length, 7);
-  assert.equal(getAllServiceRoutes().length, 43);
-  assert.equal(new Set(getAllServiceRoutes()).size, 43);
+  assert.equal(getAllServiceRoutes().length, 44);
+  assert.equal(new Set(getAllServiceRoutes()).size, 44);
   const summaries = serviceHierarchy.flatMap(c => [c, ...c.subServices]);
   for (const summary of summaries) {
     assert.ok(summary.title && summary.slug && summary.metaTitle && summary.metaDescription);

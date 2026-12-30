@@ -1,5 +1,5 @@
 import { SEO } from '@/components/SEO';
-import { Phone, Mail, Clock, MapPin, Instagram } from 'lucide-react';
+import { Phone, Mail, Clock, MapPin, Instagram, Facebook } from 'lucide-react';
 import { ContactPageSchema, FAQSchema } from '@/components/LocalSEO/StructuredData';
 import { QuoteSurvey } from '@/components/quote';
 
@@ -140,6 +140,22 @@ export default function ContactPage() {
                     rel="noopener noreferrer"
                     className="text-navy hover:text-navy-light transition-colors font-semibold">
                     @romansstone
+                  </a>
+                </div>
+
+                <div className="bg-bg-light rounded-lg p-6">
+                  <div className="flex items-center gap-3 mb-3">
+                    <Facebook className="w-5 h-5 text-navy" />
+                    <span className="text-text-muted font-semibold text-sm uppercase tracking-wide">
+                      Facebook
+                    </span>
+                  </div>
+                  <a
+                    href="https://www.facebook.com/profile.php?id=100064420306150"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-navy hover:text-navy-light transition-colors font-semibold">
+                    Romans Building Services
                   </a>
                 </div>
               </div>
