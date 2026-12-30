@@ -103,6 +103,15 @@ test('structured page and collection URLs share the canonical policy', () => {
   assert.equal(service.provider.taxID, '85 004 290 080');
   assert.equal(service.provider.address, undefined);
   assert.equal(service.provider.geo, undefined);
+  assert.equal(service.provider.openingHoursSpecification, undefined);
+  assert.ok(Array.isArray(service.provider.areaServed));
+  assert.ok(service.provider.areaServed.some(entry => entry.name === 'Sydney'));
+  assert.deepEqual(service.provider.sameAs, [
+    'https://www.instagram.com/romansstone',
+    'https://www.facebook.com/profile.php?id=100064420306150',
+    'https://maps.app.goo.gl/UpfsPkQJJpw5avzw6',
+    'https://www.hotfrog.com.au/company/AaLFaLggcraLWgWFu_N4wQ/romans-building-services/the-slopes/foundations-masonry',
+  ]);
   assert.equal(service.image, 'https://romansbuildingservices.com/gallery/full/romansstone_1572378831_2165593056404182319_2394650725.webp');
   assert.equal(service.brand.name, 'Romans Building Services');
   const business = renderSchema(schemas.LocalBusinessSchema).find(entry => [].concat(entry['@type']).includes('LocalBusiness'));
