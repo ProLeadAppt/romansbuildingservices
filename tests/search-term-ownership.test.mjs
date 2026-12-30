@@ -16,6 +16,17 @@ test('owner pages keep the agreed titles and H1s in source', () => {
 
   const masonry = read('src/pages/services/MasonryPage.tsx');
   assert.match(masonry, /h1="Masonry Services and Repairs in Sydney"/);
+  assert.match(masonry, /metaTitle="Masonry Contractor Sydney \| Romans"/);
+  assert.match(masonry, /masonry contractor/);
+
+  const brick = read('src/pages/services/masonry/BrickBlockWorkPage.tsx');
+  assert.match(brick, /metaTitle="Bricklayer Sydney, Brick & Block Work \| Romans"/);
+  assert.match(brick, /h1="Bricklayer Sydney: Brick & Block Work"/);
+  assert.ok('Bricklayer Sydney, Brick & Block Work | Romans'.length <= 60);
+
+  const sandstone = read('src/pages/services/masonry/StoneMasonryRepairsPage.tsx');
+  assert.match(sandstone, /metaTitle="Sandstone Restoration Sydney \| Romans"/);
+  assert.ok('Sandstone Restoration Sydney | Romans'.length <= 60);
 
   const problem = read('src/data/problems.ts');
   const concreteProblem = problem.slice(problem.indexOf('"concrete-cancer"'), problem.indexOf('"cracked-brick-walls"'));
@@ -58,6 +69,7 @@ test('heritage and masonry owners receive the agreed contextual anchors', () => 
   assert.match(home, /\/services\/heritage-restoration\/heritage-masonry/);
   assert.match(home, /\/services\/heritage-restoration\/traditional-stonework/);
   assert.match(home, /masonry repairs/);
+  assert.match(home, /\/services\/masonry\/brick-block-work/);
 });
 
 const built = 'dist/services/concrete-repairs/concrete-cancer/index.html';

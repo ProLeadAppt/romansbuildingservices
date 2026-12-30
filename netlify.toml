@@ -22,6 +22,12 @@
   to = "/case-studies/heritage-sandstone-seawall-mosman/"
   status = 301
 
+# Old llms sitemap URL. Nothing on the current site links to it; 301 so crawlers land on the live index.
+[[redirects]]
+  from = "/sitemap-llms.xml"
+  to = "/sitemap.xml"
+  status = 301
+
 # Redirect old /projects path to /gallery/ in one hop.
 [[redirects]]
   from = "/projects"

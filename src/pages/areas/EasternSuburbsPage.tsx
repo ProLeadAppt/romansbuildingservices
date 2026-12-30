@@ -52,7 +52,7 @@ const EasternSuburbsPage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            For a terrace in Paddington or Woollahra, stonework in Double Bay or a coastal apartment, start with the individual building and material. Photographs of the whole element, earlier repairs and any existing reports help make the enquiry useful.
+            For a terrace in <a href="/suburbs/paddington/" className="font-semibold text-navy underline">Paddington</a> or <a href="/suburbs/woollahra/" className="font-semibold text-navy underline">Woollahra</a>, stonework in Double Bay or a coastal apartment in <a href="/suburbs/bondi/" className="font-semibold text-navy underline">Bondi</a>, start with the individual building and material. Photographs of the whole element, earlier repairs and any existing reports help make the enquiry useful. Heritage restoration in this region is outlined on the <a href="/services/heritage-restoration/eastern-suburbs/" className="font-semibold text-navy underline">Eastern Suburbs heritage restoration</a> guide.
           </p>
           <p className="font-body text-text-secondary mb-6">
             Moisture and exposure may affect masonry, but a Bondi or Rose Bay address does not establish why a wall has deteriorated. The assessment should identify the cause, condition and any structural concerns before choosing mortar, a coating or replacement stone.

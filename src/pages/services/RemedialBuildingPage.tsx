@@ -19,7 +19,7 @@ const RemedialBuildingPage = () => {
         { title: 'Heritage Restoration', href: '/services/heritage-restoration' },
       ]}
       intro={[
-      "Remedial building repairs defects in existing buildings, including water damage, deteriorated concrete, cracked masonry and structural problems. Romans works with homeowners, strata managers and building consultants across the Hawkesbury, Western Sydney and wider Sydney to turn identified defects into a defined repair scope.",
+      "Remedial building repairs defects in existing buildings, including water damage, deteriorated concrete, cracked masonry and structural problems. Romans works with homeowners, strata managers and building consultants across Sydney, including the CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney to turn identified defects into a defined repair scope.",
       "Minas and the team review engineering or consultant reports alongside the site conditions, access and occupied areas. Structural design, specialist assessments and certification remain with the relevant professionals; Romans carries out the agreed building repairs.",
       "If you have a defect report or maintenance backlog, share it with your enquiry. We can review the proposed work, discuss what needs further investigation and quote against an agreed scope, with staging subject to safety needs and consultant advice."
     ]}

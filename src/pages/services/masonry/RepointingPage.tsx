@@ -109,6 +109,10 @@ const RepointingPage = () => {
         {
           question: "How long will the repointing last?",
           answer: "Service life depends on the mortar compatibility, preparation, curing, exposure and underlying wall condition. A fixed lifespan cannot be promised. Continuing movement or water entry needs attention alongside the joint repair."
+        },
+        {
+          question: "What affects the cost of repointing?",
+          answer: "Cost depends on how much mortar must come out, the condition of the bricks or stone, access and scaffolding, the joint profile, and whether lime or another compatible mix is needed. Tuckpointing and heritage detailing take different labour from straightforward joint replacement. We assess the wall before defining the scope. This page does not publish prices."
         }
       ]}
     />

@@ -27,7 +27,7 @@ const contactFaqs = [
   {
     question: 'Which local areas do you service?',
     answer:
-      'North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor, Blacktown and surrounding areas. Include your suburb and a description of the repair so we can discuss the scope and practical next steps.'
+      'We work across Sydney, including the Sydney CBD, the Inner West, Balmain and the Hawkesbury. Include your suburb and a description of the repair so we can discuss the scope and practical next steps.'
   },
   {
     question: 'How do I pay?',
@@ -113,7 +113,7 @@ export default function ContactPage() {
                     </span>
                   </div>
                   <p className="text-text-primary font-semibold">
-                    By appointment
+                    Monday to Saturday, 9am to 5pm
                   </p>
                 </div>
 

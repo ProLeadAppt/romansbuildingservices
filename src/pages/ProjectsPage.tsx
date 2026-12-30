@@ -42,7 +42,7 @@ const galleryFaqs = [
   {
     question: 'Where do you work?',
     answer:
-      'Our current service focus is Hawkesbury and Western Sydney: North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor, Blacktown and surrounding areas. The photographs do not establish project locations.',
+      'We work across Sydney, including the CBD, Inner West, Hawkesbury and Western Sydney. The photographs do not establish project locations.',
   },
 ];
 
@@ -139,7 +139,7 @@ const GalleryPage = () => {
           <p>
             Browse the stone finishes, joint patterns and construction details to find examples
             relevant to your plans. Locations, ownership, dates and completion status are not
-            established by these photographs. Our current service focus is Hawkesbury and Western Sydney.
+            established by these photographs. We work across Sydney, including the CBD, Inner West, Hawkesbury and Western Sydney.
           </p>
           <p>
             If you see an image on this page that looks like what you need, call us on{' '}

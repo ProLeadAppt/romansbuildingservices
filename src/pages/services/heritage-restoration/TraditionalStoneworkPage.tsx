@@ -23,7 +23,7 @@ const TraditionalStoneworkPage = () => {
       intro={[
         "Tool marks, joint profiles and carved details can be part of a stone building’s significance. Recording them helps a repair respect the surviving work. Traditional hand techniques may reproduce a texture or profile that a standard machine finish does not match.",
         "Method selection should consider conservation purpose, material compatibility and safety. Retaining sound original stone may be preferable to recreating it, and a modern method may be appropriate where assessed and approved. Heritage conservation does not mean automatically reproducing every historical construction practice.",
-        "Contact Romans to discuss stone dressing, pointing or carved-detail repairs. The scope should establish the required craft work, samples, specialist input and installation design. Tools, workshop arrangements and particular techniques need confirmation for the project rather than assumptions about a standard service."
+        "Contact Romans, a Sydney stonemason for heritage stonework, to discuss stone dressing, pointing or carved-detail repairs. The scope should establish the required craft work, samples, specialist input and installation design. Tools, workshop arrangements and particular techniques need confirmation for the project rather than assumptions about a standard service."
       ]}
       features={[
         {
@@ -115,6 +115,10 @@ const TraditionalStoneworkPage = () => {
         {
           question: "Do listed buildings always require traditional methods?",
           answer: "Requirements depend on the listing, significance, proposed work and approval conditions. Check with the relevant authority and conservation adviser. A state or local listing alone does not specify every material or exclude all modern techniques."
+        },
+        {
+          question: "Is a bricklayer a stonemason?",
+          answer: "A bricklayer works mainly with brick and block. A stonemason works with natural stone, including dressing, matching and repair of sandstone details. Heritage stonework often needs the stonemason skills described on this page, while nearby brick walls may still need a bricklayer. The building fabric decides which work is required."
         }
       ]}
       contextNote={

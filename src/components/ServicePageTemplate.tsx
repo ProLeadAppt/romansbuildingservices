@@ -297,7 +297,7 @@ export const ServicePageTemplate = ({
           <dl className="grid grid-cols-2 gap-3 text-sm">
             <div className="rounded-md bg-bg-light p-4">
               <dt className="font-body text-text-muted">Service focus</dt>
-              <dd className="font-body font-semibold text-navy"><Link to={CURRENT_SERVICE_AREA_HREF} className="underline">Hawkesbury &amp; Western Sydney</Link></dd>
+              <dd className="font-body font-semibold text-navy"><Link to={CURRENT_SERVICE_AREA_HREF} className="underline">Sydney CBD, Inner West and across Sydney</Link></dd>
             </div>
             <div className="rounded-md bg-bg-light p-4">
               <dt className="font-body text-text-muted">Established</dt>
@@ -326,6 +326,17 @@ export const ServicePageTemplate = ({
               {contextNote}
             </p>
           ) : null}
+          <p className="font-body text-lg text-text-secondary mb-6 leading-relaxed">
+            We also work in the Hawkesbury and Western Sydney. See the{' '}
+            <Link to="/areas/hawkesbury-western-sydney" className="font-semibold text-navy underline">
+              Hawkesbury and Western Sydney
+            </Link>{' '}
+            area guide, including{' '}
+            <Link to="/suburbs/north-richmond" className="font-semibold text-navy underline">North Richmond</Link>,{' '}
+            <Link to="/suburbs/windsor" className="font-semibold text-navy underline">Windsor</Link>,{' '}
+            <Link to="/suburbs/kurmond" className="font-semibold text-navy underline">Kurmond</Link> and{' '}
+            <Link to="/suburbs/kurrajong" className="font-semibold text-navy underline">Kurrajong</Link>.
+          </p>
         </div>
       </section>
 

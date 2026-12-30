@@ -151,7 +151,7 @@ export default function ServicesPage() {
               Romans Building Services, run by Minas Romanakis, does masonry, heritage restoration, structural repairs, concrete repairs and foundation repairs. Call <a href="tel:0414922276" className="font-semibold text-navy underline">0414 922 276</a> to talk about a job, or read the <Link to="/learn" className="font-semibold text-navy underline">repair guides</Link> first.
             </p>
             <p>
-              The seven services below cover different parts of building repair and restoration.
+              Romans is a Sydney masonry contractor, bricklayer and stonemason. The seven services below cover different parts of building repair and restoration. See <Link to="/services/masonry/brick-block-work" className="font-semibold text-navy underline">brick and block work</Link> for bricklaying, and <Link to="/services/masonry/stone-masonry-repairs" className="font-semibold text-navy underline">sandstone restoration</Link> for stone repairs.
               They can overlap: a facade repair may need masonry work, attention to water entry
               and structural advice. The assessment establishes which work is needed and who
               should be involved, rather than assuming every property needs the same package.
@@ -215,6 +215,18 @@ export default function ServicesPage() {
             { label: 'Areas we service', href: '/areas', sublabel: 'Sydney suburbs and regions' },
             { label: 'Repair references', href: '/case-studies', sublabel: 'General repair reference pages' },
             { label: 'Building problems', href: '/problems', sublabel: 'Warning signs and assessment guidance' },
+            { label: 'Cracked brick walls', href: '/problems/cracked-brick-walls', sublabel: 'Cracks, movement and what to photograph' },
+            { label: 'Tuckpointing restoration', href: '/problems/tuckpointing-restoration', sublabel: 'Decorative joints on older brickwork' },
+            { label: 'Damaged lintels', href: '/problems/damaged-lintels', sublabel: 'Rust, cracking and support over openings' },
+            { label: 'Sandstone weathering', href: '/problems/sandstone-weathering', sublabel: 'Surface loss on sandstone walls and details' },
+            { label: 'Efflorescence and salt', href: '/problems/efflorescence-salt-damage', sublabel: 'White deposits and moisture clues' },
+            { label: 'Concrete repairs', href: '/services/concrete-repairs', sublabel: 'Spalling, cancer and structural concrete' },
+            { label: 'Heritage stone restoration', href: '/services/heritage-restoration/heritage-stone', sublabel: 'Sandstone conservation and replacement' },
+            { label: 'Sydney CBD heritage restoration', href: '/services/heritage-restoration/sydney-cbd', sublabel: 'Heritage masonry in the city' },
+            { label: 'Inner West heritage restoration', href: '/services/heritage-restoration/inner-west', sublabel: 'Terrace and cottage heritage work' },
+            { label: 'Eastern Suburbs heritage restoration', href: '/services/heritage-restoration/eastern-suburbs', sublabel: 'Period homes and sandstone details' },
+            { label: 'Art Deco restoration', href: '/heritage/art-deco-building-restoration', sublabel: 'Inter-war facades and masonry details' },
+            { label: 'North Shore cracked brick walls', href: '/problems/cracked-brick-walls/north-shore', sublabel: 'Crack guidance for North Shore homes' },
             { label: 'Heritage hub', href: '/heritage', sublabel: 'Period materials and restoration guidance' },
             { label: 'Pier and beam foundations', href: '/services/foundation-repairs/pier-beam', sublabel: 'Raised timber floors, piers, bearers and joists' },
             { label: 'About Romans', href: '/about', sublabel: 'The owner, the history and the crew' },

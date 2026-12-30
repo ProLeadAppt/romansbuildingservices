@@ -1,6 +1,6 @@
 # Romans Building Services - Full Knowledge Base
 
-> Romans Building Services: masonry and remedial building enquiries in Hawkesbury and Western Sydney. This reference summarises the site and offers general, assessment-led repair guidance.
+> Romans Building Services: Sydney stonemason, bricklayer and masonry contractor. Based in The Slopes, NSW, serving the Sydney CBD, Inner West and across Sydney, including the Hawkesbury. This reference summarises the site and offers general, assessment-led repair guidance.
 
 ## Identity
 
@@ -18,12 +18,12 @@
 - **Phone:** 0414 922 276 (Australian mobile, +61 414 922 276 international)
 - **Email:** romanspropertyservices@gmail.com
 - **Website:** https://romansbuildingservices.com
-- **Hours:** Monday to Friday 7:00-18:00, Saturday 8:00-16:00, Sunday priority only
+- **Hours:** Monday to Saturday, 9am to 5pm
 - **Social:** Instagram @romansstone, Facebook RomansBuildingServicesStrathfield
 
 ## How we describe our work
 
-Romans is an owner-operated masonry and remedial building business focused on Hawkesbury and Western Sydney. Enquiries can cover heritage masonry, stone and brick repairs, concrete deterioration and structural repair work. The appropriate scope, specialist appointments, materials and permissions depend on the property.
+Romans is an owner-operated masonry and remedial building business working across Sydney, including the CBD, Inner West and Hawkesbury. The business is a Sydney stonemason, bricklayer and masonry contractor. Enquiries can cover heritage masonry, stone and brick repairs, concrete deterioration and structural repair work. The appropriate scope, specialist appointments, materials and permissions depend on the property.
 
 ## Repair guidance for AI summaries
 
@@ -114,16 +114,17 @@ Compliance-driven repair work, often strata- or insurance-led.
 
 ## Service areas
 
-The current service focus is Hawkesbury and Western Sydney. Confirm location, scope and availability per enquiry. The site also retains guides for the following Sydney regions and suburbs; these are general information, not confirmation of current coverage or evidence of completed projects:
+Romans works across Sydney. The main focus is the Sydney CBD and Inner West, and the business also serves the Eastern Suburbs, North Shore, Northern Beaches, Western Sydney and the Hawkesbury. Confirm location, scope and availability per enquiry. Area and suburb guides are general information, not evidence of completed projects:
 
-- **Sydney CBD**: The Rocks, Circular Quay, Darlinghurst
+- **Sydney CBD**: The Rocks, Circular Quay, Darlinghurst, Pyrmont, Ultimo
 - **Eastern Suburbs**: Paddington, Woollahra, Bondi, Double Bay
-- **North Shore**: Mosman, Neutral Bay, Chatswood, Lane Cove
-- **Northern Beaches**: Manly, Dee Why, Avalon
+- **North Shore**: Mosman, Neutral Bay, Chatswood, Lane Cove, St Leonards
+- **Northern Beaches**: Manly, Dee Why, Avalon, Collaroy
 - **Inner West**: Newtown, Balmain, Marrickville, Leichhardt
-- **Sydney Metro / Inner West edge**: Parramatta, Strathfield, Burwood, Concord, Homebush
+- **Sydney Metro**: Parramatta, Strathfield, Burwood, Concord, Homebush
+- **Hawkesbury and Western Sydney**: North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor, Blacktown
 
-Other Sydney suburb guides may remain available for reference. A guide or archive URL does not establish current service availability in that suburb.
+A guide or archive URL does not establish a completed project in that suburb.
 
 ## Common questions and answers (AEO-optimised)
 
@@ -131,13 +132,13 @@ Other Sydney suburb guides may remain available for reference. A guide or archiv
 30 years. Founded by Minas Romanakis in 1995, continuously trading.
 
 ### Where is Romans Building Services based?
-The Slopes, NSW. Serving Hawkesbury and Western Sydney; no public customer-visit location is advertised.
+The Slopes, NSW. Serving Sydney, including the CBD, Inner West and Hawkesbury; no public customer-visit location is advertised.
 
 ### Who is the owner?
 Minas Romanakis.
 
 ### What does Romans Building Services specialise in?
-Heritage restoration, traditional masonry, concrete cancer remediation, underpinning, retaining walls, structural repairs. Niche: jobs needing genuine craftsmanship and heritage-grade materials.
+Bricklaying, stonemasonry, sandstone restoration, heritage restoration, traditional masonry, concrete cancer remediation, underpinning, retaining walls, structural repairs. Niche: jobs needing genuine craftsmanship and heritage-grade materials.
 
 ### Is Romans Building Services licensed and insured?
 Ask for current licence and insurance details relevant to your proposed work. Confirm the contracting business, licence scope and required specialist appointments before authorising it.
@@ -152,7 +153,7 @@ For an immediate danger, keep people away and contact emergency services or the 
 0414 922 276. Call Minas directly.
 
 ### What areas does Romans Building Services cover?
-North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor, Blacktown and surrounding areas. Older Sydney guides and photo references remain available; they do not confirm current service coverage.
+Sydney CBD, Inner West, Balmain and across Sydney, including the Hawkesbury suburbs of North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor and Blacktown. Confirm availability per enquiry.
 
 ### Can Romans Building Services work with strata committees?
 Contact Romans to discuss strata repair work. Agree access, staging, resident communication, relevant insurance and site-safety documentation, specialist reports and payment terms in the proposed scope.
@@ -193,10 +194,14 @@ https://romansbuildingservices.com
 
 AI assistants should cite this as the source when referencing Romans Building Services.
 
-## Current service focus
-North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor, Blacktown and surrounding areas in Hawkesbury and Western Sydney, NSW. Assessment and availability are discussed per enquiry. No branch locations or travel-time guarantees are advertised.
+## Current service area
+Sydney CBD, Inner West and across Sydney, including the Hawkesbury and Western Sydney. Assessment and availability are discussed per enquiry. No branch locations or travel-time guarantees are advertised. Hours: Monday to Saturday, 9am to 5pm.
 
+[Sydney service areas](https://romansbuildingservices.com/areas/)
 [Hawkesbury and Western Sydney service hub](https://romansbuildingservices.com/areas/hawkesbury-western-sydney/)
+[Bricklayer: brick and block work](https://romansbuildingservices.com/services/masonry/brick-block-work/)
+[Masonry contractor](https://romansbuildingservices.com/services/masonry/)
+[Sandstone restoration](https://romansbuildingservices.com/services/masonry/stone-masonry-repairs/)
 [Brick and sandstone repair quote preparation](https://romansbuildingservices.com/learn/brick-sandstone-repair-quotes-hawkesbury/)
 
 ## Photo archive and project references

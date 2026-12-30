@@ -52,7 +52,7 @@ const NorthShorePage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            North Shore enquiries can range from a masonry detail at a Mosman house to a larger repair in a Chatswood or Lane Cove building. Identify what needs attention, whether it carries load or retains ground, and whether people pass beneath it.
+            North Shore enquiries can range from a masonry detail at a Mosman house to a larger repair in a Chatswood or Lane Cove building, or a commercial facade in <a href="/suburbs/st-leonards/" className="font-semibold text-navy underline">St Leonards</a> and <a href="/suburbs/neutral-bay/" className="font-semibold text-navy underline">Neutral Bay</a>. Identify what needs attention, whether it carries load or retains ground, and whether people pass beneath it.
           </p>
           <p className="font-body text-text-secondary mb-6">
             For older fabric, surviving joints, stone details and previous alterations help inform the repair. Drainage and exposure need consideration at the actual site. A regional description cannot establish the ground conditions, heritage status or correct treatment.

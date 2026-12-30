@@ -9,18 +9,19 @@ const StoneMasonryRepairsPage = () => {
   return (
     <ServicePageTemplate
       title="Stone Masonry Repairs"
-      metaTitle="Sydney Sandstone & Stone Masonry Repairs | Romans"
-      metaDescription="Sydney stone masonry repairs by Minas Romanakis. Sandstone, bluestone, limestone and granite repairs with hand-dressed replacement and lime repointing."
+      h1="Sandstone Restoration and Stone Masonry Repairs"
+      metaTitle="Sandstone Restoration Sydney | Romans"
+      metaDescription="Sandstone restoration in Sydney by Minas Romanakis. Assess weathered stone, match replacements and repair facades, sills, lintels and walls."
       heroImage="/gallery/thumbs/romansstone_1576440613_2199665757989086550_2394650725.webp"
       parentService={{ title: 'Stonemasonry & Masonry', href: '/services/masonry' }}
       siblingServices={[...siblings, { title: 'Heritage Restoration', href: '/services/heritage-restoration' }]}
       breadcrumbs={[
         { label: 'Services', href: '/services' },
         { label: 'Stonemasonry & Masonry', href: '/services/masonry' },
-        { label: 'Stone Masonry Repairs', href: '' },
+        { label: 'Sandstone Restoration and Stone Masonry Repairs', href: '' },
       ]}
       intro={[
-        "Romans repairs sandstone and other natural stone masonry across Sydney, including facades, sills, lintels, copings, retaining walls and seawalls. Weathering, cracking and loose stone need different responses, so the condition and cause of damage are assessed first.",
+        "Romans carries out sandstone restoration and other natural stone masonry repairs across Sydney, including facades, sills, lintels, copings, retaining walls and seawalls. Weathering, cracking and loose stone need different responses, so the condition and cause of damage are assessed first.",
         "Options include compatible stone repair mortar, an inset piece of matching stone known as a dutchman repair, or replacement of a damaged block. The choice depends on the sound material remaining, exposure, structural role and any conservation requirements, not damage depth alone.",
         "Retaining sound original stone is important on older buildings. Colour, grain, bedding orientation and tooling affect both compatibility and appearance. New stone and repairs may remain visible even when carefully matched; natural weathering is not an exact or predictable colour-matching process."
       ]}
@@ -118,6 +119,10 @@ const StoneMasonryRepairsPage = () => {
         {
           question: "What does stone masonry repair cost?",
           answer: "Access, stone sourcing, dressing, repair complexity, temporary support and the extent of damaged material affect cost. Samples, engineering or heritage requirements can add stages. We assess the site before defining the repair scope and quote."
+        },
+        {
+          question: "Can sandstone be restored?",
+          answer: "Often yes, where enough sound stone remains and the cause of damage can be addressed. Options can include compatible repair mortar, an inset piece of matching stone, or replacement of a failed block. Restoration is not the same as coating over decay. The remaining stone, moisture, salts and structural role decide what is suitable."
         }
       ]}
       contextNote={

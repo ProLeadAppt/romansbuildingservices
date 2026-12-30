@@ -58,9 +58,9 @@ test('home, service, suburb and pier-beam pages have git-backed date records', a
   }
   assert.equal(PAGE_DATES['case-studies/brick-repointing-victorian-terrace-paddington'].dateModified, '2026-12-24');
   assert.equal(PAGE_DATES['case-studies/stone-veneer-fireplace-inner-west'].dateModified, '2026-12-24');
-  assert.equal(PAGE_DATES.home.dateModified, '2026-12-20');
+  assert.equal(PAGE_DATES.home.dateModified, '2026-12-30');
   assert.equal(PAGE_DATES['services/foundation-repairs/pier-beam'].dateModified, '2026-12-25');
-  assert.equal(PAGE_DATES['suburbs/parramatta'].dateModified, '2026-12-25');
+  assert.equal(PAGE_DATES['suburbs/parramatta'].dateModified, '2026-12-30');
 });
 
 test('relevant foundation pages link to pier and beam foundation repair', () => {

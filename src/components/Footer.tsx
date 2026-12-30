@@ -25,6 +25,10 @@ const popularSuburbs = [
   { label: 'Newtown', to: '/suburbs/newtown' },
   { label: 'Balmain', to: '/suburbs/balmain' },
   { label: 'Inner West', to: '/areas/inner-west' },
+  { label: 'Sydney CBD', to: '/areas/sydney-cbd' },
+  { label: 'Richmond', to: '/suburbs/richmond' },
+  { label: 'Ultimo', to: '/suburbs/ultimo' },
+  { label: 'Woollahra', to: '/suburbs/woollahra' },
   { label: 'Strathfield', to: '/suburbs/strathfield' },
 ];
 
@@ -164,7 +168,7 @@ export const Footer = () => {
               </li>
               <li className="flex items-center gap-3 font-body text-sm text-white/40">
                 <MapPin className="w-4 h-4 flex-shrink-0" />
-                Serving the Sydney CBD, the Inner West and greater Sydney.
+                Serving the Sydney CBD, the Inner West and across Sydney. Monday to Saturday, 9am to 5pm.
               </li>
               <li>
                 <a

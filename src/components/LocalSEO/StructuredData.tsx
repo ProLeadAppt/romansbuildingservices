@@ -14,9 +14,16 @@ export const BUSINESS_INFO = {
   email: "romanspropertyservices@gmail.com",
   website: "https://romansbuildingservices.com",
   abn: "85 004 290 080",
-  areaServed: ["Sydney CBD", "Balmain", "Inner West", "Sydney", "Western Sydney", "North Richmond", "Richmond", "Kurmond", "Kurrajong", "Penrith", "Windsor", "Blacktown"],
+  areaServed: ["Sydney", "Sydney CBD", "Inner West", "Balmain", "Eastern Suburbs", "North Shore", "Northern Beaches", "Western Sydney", "Hawkesbury", "North Richmond", "Richmond", "Kurmond", "Kurrajong", "Penrith", "Windsor", "Blacktown"],
   // Back-compat alias used by some consumers
-  serviceAreas: ["Sydney CBD", "Balmain", "Inner West", "Sydney", "Western Sydney"],
+  serviceAreas: ["Sydney", "Sydney CBD", "Inner West", "Balmain", "Western Sydney", "Hawkesbury"],
+  hoursDisplay: "Monday to Saturday, 9am to 5pm",
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "09:00",
+    closes: "17:00",
+  },
   services: [
     "Masonry Services",
     "Building Restoration",
@@ -37,7 +44,11 @@ export const BUSINESS_INFO = {
     "Underpinning",
     "Lime mortar",
     "Tuckpointing",
-    "Retaining walls"
+    "Retaining walls",
+    "Bricklaying",
+    "Bricklayer",
+    "Stonemason",
+    "Masonry contractor"
   ],
   established: "1995",
   foundingDate: "1995-01-01",
@@ -105,7 +116,7 @@ const localBusinessSchema: SchemaObject = {
   name: BUSINESS_INFO.name,
   legalName: BUSINESS_INFO.legalName,
   description:
-    "Professional stonework, masonry restoration and structural repair services in the Sydney CBD, Balmain, the Inner West and across Sydney. Specialising in heritage stone restoration, masonry repairs, and structural stonework with 30+ years experience.",
+    "Sydney stonemason, bricklayer and masonry contractor. Stonework, masonry restoration and structural repairs in the Sydney CBD, Balmain, the Inner West and across Sydney, including the Hawkesbury. Heritage stone restoration, masonry repairs and structural stonework since 1995.",
   url: toCanonicalPageUrl(BUSINESS_INFO.website),
   telephone: BUSINESS_INFO.telephone,
   email: BUSINESS_INFO.email,
@@ -139,7 +150,7 @@ const localBusinessSchema: SchemaObject = {
     availableLanguage: "English",
     areaServed: BUSINESS_INFO.areaServed
   },
-  // Visits are by appointment; omit clock times until actual hours are confirmed.
+  openingHoursSpecification: BUSINESS_INFO.openingHoursSpecification,
   founder: {
     "@type": "Person",
     "@id": FOUNDER_ID,
@@ -208,9 +219,8 @@ const DEFAULT_ARTICLE_IMAGE = {
 // Shared provider facts already published for the business. Typed as
 // Organization, not LocalBusiness: Google's local-business rich result
 // requires an address, and these pages do not publish one. Repeating a
-// LocalBusiness here (with no address and no areaServed) was the shared
-// rich-results error. No street address, coordinates, opening hours,
-// reviews, map or prices are added.
+// LocalBusiness here (with no address) was the shared rich-results error.
+// No street address, coordinates, reviews, map or prices are added.
 const serviceProvider: SchemaObject = {
   "@type": "Organization",
   "@id": BUSINESS_ID,
@@ -222,7 +232,12 @@ const serviceProvider: SchemaObject = {
   foundingDate: BUSINESS_INFO.foundingDate,
   image: [BUSINESS_INFO.images.main, BUSINESS_INFO.images.masonry, BUSINESS_INFO.images.heritage],
   logo: BUSINESS_INFO.logo,
-  sameAs: BUSINESS_INFO.sameAs
+  sameAs: BUSINESS_INFO.sameAs,
+  areaServed: BUSINESS_INFO.areaServed.map((area) => ({
+    "@type": "Place",
+    name: area
+  })),
+  openingHoursSpecification: BUSINESS_INFO.openingHoursSpecification
 };
 
 export const ServiceSchema = ({

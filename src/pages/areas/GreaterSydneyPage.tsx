@@ -52,7 +52,7 @@ const GreaterSydneyPage = () => (
       <div className="container mx-auto px-4 max-w-3xl">
         <div>
           <p className="font-body text-text-secondary mb-6">
-            Romans Building Services focuses on Hawkesbury and Western Sydney. This existing Sydney metro guide remains available for enquiries about older brick homes, apartment blocks and retaining walls in Parramatta, Burwood, Concord, Homebush and surrounding suburbs. Include your suburb when discussing availability and scope.
+            Romans works across Sydney, including <a href="/suburbs/parramatta/" className="font-semibold text-navy underline">Parramatta</a>, <a href="/suburbs/burwood/" className="font-semibold text-navy underline">Burwood</a>, Concord, Homebush and surrounding suburbs. This metro guide covers older brick homes, apartment blocks and retaining walls. Include your suburb when discussing availability and scope.
           </p>
           <p className="font-body text-text-secondary mb-6">
             Cracked brickwork, deteriorated mortar and leaning walls can have different causes. Share the movement history, previous repairs and any drainage or engineering information. Ground conditions and the appropriate repair need property-specific assessment rather than assumptions about the suburb.

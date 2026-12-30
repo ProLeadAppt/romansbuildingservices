@@ -13,7 +13,7 @@ const StructuralRepairsPage = () => {
     heroImage="/gallery/thumbs/romansstone_1574104761_2180071211265247711_2394650725.webp"
     intro={[
       "Cracked masonry, sagging lintels and bulging walls need assessment before a repair is chosen. Some cracks are cosmetic; others relate to movement or failure of structural elements. Appearance or crack width alone cannot establish the cause or confirm that a building is safe.",
-      "Romans carries out crack stitching, lintel replacement, load-bearing wall repairs and reinforcement across the Hawkesbury, Western Sydney and wider Sydney. Structural engineers assess and design structural repairs where required; our team carries out the agreed building work.",
+      "Romans carries out crack stitching, lintel replacement, load-bearing wall repairs and reinforcement across Sydney, including the CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney. Structural engineers assess and design structural repairs where required; our team carries out the agreed building work.",
       "A repair scope should address the cause as well as the visible damage. If masonry is loose, a wall is leaning or there is sudden movement, keep people away from the affected area and seek urgent professional advice. For immediate danger, contact emergency services."
     ]}
     features={[

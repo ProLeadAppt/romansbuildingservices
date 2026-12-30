@@ -237,7 +237,7 @@ export default function AboutPage() {
             { label: 'Services', href: '/services', sublabel: 'What we actually do on site' },
             { label: 'Repair advice', href: '/learn', sublabel: 'Understand symptoms, materials and repair options' },
             { label: 'Repair references', href: '/case-studies', sublabel: 'Repair questions and related services' },
-            { label: 'Our local service focus', href: '/areas/hawkesbury-western-sydney', sublabel: 'Hawkesbury and Western Sydney enquiry guidance' },
+            { label: 'Service areas across Sydney', href: '/areas', sublabel: 'CBD, Inner West, Hawkesbury and wider Sydney' },
           ]}
           columns={2}
           background="off-white"

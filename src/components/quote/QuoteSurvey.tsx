@@ -395,7 +395,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
               Where and when?
             </StepHeading>
             <p className="font-body text-text-muted mb-6">
-              Tell us your suburb so we can check availability. Our focus is Hawkesbury and Western Sydney. Photos are optional.
+              Tell us your suburb so we can check availability. We work across Sydney, including the CBD, Inner West and Hawkesbury. Photos are optional.
             </p>
 
             <div className="space-y-5">
