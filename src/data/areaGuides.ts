@@ -34,7 +34,7 @@ export const areaGuides = [
     short: 'Older brickwork, mortar and heritage materials.',
     description: 'Guidance for terrace masonry, period brickwork and repointing. Check the original materials, previous repairs and property-specific heritage requirements before changing the wall.',
     href: '/areas/inner-west',
-    places: ['Newtown', 'Leichhardt', 'Balmain', 'Rozelle', 'Glebe', 'Strathfield'],
+    places: ['Enfield', 'Newtown', 'Leichhardt', 'Balmain', 'Rozelle', 'Glebe', 'Strathfield'],
   },
   {
     name: 'Sydney Metro',
@@ -48,6 +48,6 @@ export const areaGuides = [
     short: 'Regional masonry and restoration guidance.',
     description: 'Masonry and restoration enquiries in North Richmond, Richmond, Kurmond, Kurrajong, Penrith, Windsor, Blacktown and surrounding areas. Share your suburb, photographs and repair details to discuss availability.',
     href: '/areas/hawkesbury-western-sydney',
-    places: ['The Slopes', 'North Richmond', 'Richmond', 'Kurmond', 'Kurrajong', 'Penrith', 'Windsor', 'Blacktown'],
+    places: ['North Richmond', 'Richmond', 'Kurmond', 'Kurrajong', 'Penrith', 'Windsor', 'Blacktown'],
   },
 ];

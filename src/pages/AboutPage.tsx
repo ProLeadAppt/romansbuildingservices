@@ -58,7 +58,7 @@ export default function AboutPage() {
     <>
       <SEO
         title="Minas Romanakis, Sydney Stonemason Since 1995 | Romans"
-        description="Meet Minas Romanakis of Romans Building Services. Masonry and heritage restoration since 1995 across the Sydney CBD, Inner West and wider Sydney."
+        description="Meet Minas Romanakis of Romans Building Services. Based at 51 Beaumaris St, Enfield NSW 2136, serving Sydney since 1995."
         canonical="/about"
       />
       <PersonSchema />
@@ -108,11 +108,11 @@ export default function AboutPage() {
                 </div>
                 <div className="text-center">
                   <dt className="font-body text-xs text-text-muted uppercase tracking-wider mb-1">
-                    Service area
+                    Base
                   </dt>
-                  <dd className="font-heading text-base text-navy leading-tight">Sydney, NSW</dd>
+                  <dd className="font-heading text-base text-navy leading-tight">Enfield NSW 2136</dd>
                   <p className="font-body text-xs text-text-muted mt-1">
-                    CBD, Inner West and wider Sydney enquiries
+                    51 Beaumaris St, Inner West. Serving the CBD and wider Sydney
                   </p>
                 </div>
                 <div className="text-center">

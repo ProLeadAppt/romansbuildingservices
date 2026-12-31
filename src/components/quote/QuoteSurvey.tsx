@@ -410,7 +410,7 @@ export const QuoteSurvey = ({ variant, headingLevel, onClose, initialService }: 
                   autoComplete="address-level2"
                   value={data.suburb}
                   onChange={(e) => setData((d) => ({ ...d, suburb: e.target.value }))}
-                  placeholder="e.g. Windsor or 2756"
+                  placeholder="e.g. Enfield or 2136"
                   aria-required="true"
                   className="w-full border-2 border-stone-200 rounded-lg px-4 py-3 font-body text-navy focus:outline-none focus:border-navy"
                 />

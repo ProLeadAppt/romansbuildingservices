@@ -5,7 +5,14 @@ import { toCanonicalPageUrl, toAbsoluteMediaUrl } from '@/lib/seoUrls';
 export const BUSINESS_INFO = {
   name: "Romans Building Services",
   legalName: "Romans Building Services",
-  serviceLocality: "Sydney, NSW",
+  serviceLocality: "Enfield, NSW",
+  streetAddress: "51 Beaumaris St",
+  addressLocality: "Enfield",
+  addressRegion: "NSW",
+  postalCode: "2136",
+  addressCountry: "AU",
+  addressDisplay: "51 Beaumaris St, Enfield NSW 2136",
+  mapSearchUrl: "https://www.google.com/maps/search/?api=1&query=51+Beaumaris+St+Enfield+NSW+2136",
   // E.164 form for schema.org. The display form is 0414 922 276.
   // Assembled at runtime to keep source readable for code review.
   telephone: ["+", "61", "414", "922", "276"].join(""),
@@ -129,8 +136,15 @@ const localBusinessSchema: SchemaObject = {
     value: BUSINESS_INFO.abn,
     propertyID: "ABN"
   },
-  hasMap: "https://maps.app.goo.gl/UpfsPkQJJpw5avzw6",
-  // Service-area business: no public street address or home coordinates.
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: BUSINESS_INFO.streetAddress,
+    addressLocality: BUSINESS_INFO.addressLocality,
+    addressRegion: BUSINESS_INFO.addressRegion,
+    postalCode: BUSINESS_INFO.postalCode,
+    addressCountry: BUSINESS_INFO.addressCountry
+  },
+  hasMap: BUSINESS_INFO.mapSearchUrl,
   areaServed: BUSINESS_INFO.areaServed.map((area) => ({
     "@type": "Place",
     name: area,
@@ -218,12 +232,12 @@ const DEFAULT_ARTICLE_IMAGE = {
 };
 
 // Shared provider facts already published for the business. Typed as
-// Organization, not LocalBusiness: Google's local-business rich result
-// requires an address, and these pages do not publish one. Repeating a
-// LocalBusiness here (with no address) was the shared rich-results error.
-// openingHoursSpecification belongs on LocalBusiness and Place, not
-// Organization, so hours stay on the homepage LocalBusiness entity.
-// No street address, coordinates, reviews, map or prices are added.
+// Organization, not LocalBusiness: repeating LocalBusiness on every service
+// page duplicated the homepage entity. openingHoursSpecification belongs on
+// LocalBusiness and Place, not Organization, so hours stay on the homepage
+// LocalBusiness entity. The Enfield street address is published here for NAP
+// consistency. Coordinates are omitted because a house-level pin for 51
+// Beaumaris St was not available from OpenStreetMap Nominatim.
 const serviceProvider: SchemaObject = {
   "@type": "Organization",
   "@id": BUSINESS_ID,
@@ -233,6 +247,14 @@ const serviceProvider: SchemaObject = {
   url: toCanonicalPageUrl(BUSINESS_INFO.website),
   taxID: BUSINESS_INFO.abn,
   foundingDate: BUSINESS_INFO.foundingDate,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: BUSINESS_INFO.streetAddress,
+    addressLocality: BUSINESS_INFO.addressLocality,
+    addressRegion: BUSINESS_INFO.addressRegion,
+    postalCode: BUSINESS_INFO.postalCode,
+    addressCountry: BUSINESS_INFO.addressCountry
+  },
   image: [BUSINESS_INFO.images.main, BUSINESS_INFO.images.masonry, BUSINESS_INFO.images.heritage],
   logo: BUSINESS_INFO.logo,
   sameAs: BUSINESS_INFO.sameAs,
@@ -468,7 +490,7 @@ export const ContactPageSchema = () => {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     name: `Contact ${BUSINESS_INFO.name}`,
-    description: `Contact Romans Building Services. Call ${BUSINESS_INFO.phoneDisplay} or email ${BUSINESS_INFO.email} for a quote.`,
+    description: `Contact Romans Building Services at ${BUSINESS_INFO.addressDisplay}. Call ${BUSINESS_INFO.phoneDisplay} or email ${BUSINESS_INFO.email} for a quote.`,
     url: toCanonicalPageUrl('/contact'),
     mainEntity: {
       "@id": BUSINESS_ID

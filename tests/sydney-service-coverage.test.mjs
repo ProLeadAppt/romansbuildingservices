@@ -13,9 +13,11 @@ test('home leads with the Sydney CBD, keeps Sydney-wide scope and does not name 
   assert.match(doc.title, /Sydney CBD.*Inner West/i);
   assert.match(visible, /Sydney CBD/i);
   assert.match(visible, /Balmain/i);
-  assert.doesNotMatch(visible, /Enfield/i);
+  assert.match(visible, /Enfield/i);
+  assert.match(visible, /51 Beaumaris St, Enfield NSW 2136/);
   assert.match(visible, /across Sydney/i);
   assert.doesNotMatch(visible + doc.title + (doc.querySelector('meta[name="description"]')?.content ?? ''), /Hawkesbury/i);
+  assert.doesNotMatch(visible, /The Slopes|2756/);
   assert.ok(doc.querySelector('a[href="/areas/"]'));
   assert.ok(doc.querySelector('a[href="/areas/sydney-cbd/"]'));
   assert.ok(doc.querySelector('a[href="/suburbs/balmain/"]'));
@@ -31,7 +33,12 @@ test('home leads with the Sydney CBD, keeps Sydney-wide scope and does not name 
   assert.equal(business.openingHoursSpecification.opens, '09:00');
   assert.equal(business.openingHoursSpecification.closes, '17:00');
   assert.deepEqual(business.openingHoursSpecification.dayOfWeek, ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']);
-  assert.equal(business.address, undefined);
+  assert.equal(business.address.streetAddress, '51 Beaumaris St');
+  assert.equal(business.address.addressLocality, 'Enfield');
+  assert.equal(business.address.addressRegion, 'NSW');
+  assert.equal(business.address.postalCode, '2136');
+  assert.equal(business.address.addressCountry, 'AU');
+  assert.equal(business.hasMap, 'https://www.google.com/maps/search/?api=1&query=51+Beaumaris+St+Enfield+NSW+2136');
   assert.equal(business.geo, undefined);
   dom.window.close();
 });

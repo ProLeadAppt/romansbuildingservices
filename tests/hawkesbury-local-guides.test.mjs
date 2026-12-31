@@ -99,7 +99,10 @@ for (const slug of slugs) test(`${slug}: actual template renders metadata, local
   assert.match(doc.body.textContent, /not a record of projects in this suburb/);
   assert.ok(doc.querySelector('a[href="tel:0414922276"]'));
   assert.ok([...doc.querySelectorAll('button')].some(b => /quote|enquir|discuss/i.test(b.textContent)));
-  assert.doesNotMatch(body, /streetAddress|GeoCoordinates|searchatlas\.com/);
+  assert.doesNotMatch(body, /GeoCoordinates|searchatlas\.com/);
+  assert.match(body, /"streetAddress":"51 Beaumaris St"/);
+  assert.match(body, /"addressLocality":"Enfield"/);
+  assert.doesNotMatch(body, /The Slopes|2756/);
   dom.window.close();
 });
 

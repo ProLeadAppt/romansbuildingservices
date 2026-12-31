@@ -21,7 +21,7 @@ const MasonryPage = () => {
         { title: 'Remedial Building', href: '/services/remedial-building' },
       ]}
       intro={[
-      "Romans is a Sydney masonry contractor for brick, block and stone work on homes, strata and commercial properties. Based in The Slopes and working across the Sydney CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney, we handle retaining walls, chimneys, sandstone, tuckpointing, repointing and brick rebuilds.",
+      "Romans is a Sydney masonry contractor for brick, block and stone work on homes, strata and commercial properties. Based at 51 Beaumaris St, Enfield NSW 2136 in the Inner West, and working across the Sydney CBD, Inner West, Hawkesbury, Western Sydney and wider Sydney, we handle retaining walls, chimneys, sandstone, tuckpointing, repointing and brick rebuilds.",
       "Loose mortar, cracked bricks and damaged stone can have different causes. We inspect the masonry, water entry, movement and previous repairs before recommending repointing, local repairs or rebuilding. Structural concerns may need assessment and a repair design from an engineer.",
       "For older and heritage buildings, the repair needs to suit the existing brick, stone and mortar. We consider material compatibility as well as colour and joint profile, with heritage advice and approvals checked where required."
     ]}
