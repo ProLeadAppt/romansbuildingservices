@@ -101,7 +101,9 @@ test('structured page and collection URLs share the canonical policy', () => {
   assert.equal(service.provider['@type'], 'Organization');
   assert.equal(service.provider.priceRange, undefined);
   assert.equal(service.provider.taxID, '85 004 290 080');
-  assert.equal(service.provider.address, undefined);
+  assert.equal(service.provider.address.streetAddress, '51 Beaumaris St');
+  assert.equal(service.provider.address.addressLocality, 'Enfield');
+  assert.equal(service.provider.address.postalCode, '2136');
   assert.equal(service.provider.geo, undefined);
   assert.equal(service.provider.openingHoursSpecification, undefined);
   assert.ok(Array.isArray(service.provider.areaServed));
@@ -115,7 +117,13 @@ test('structured page and collection URLs share the canonical policy', () => {
   assert.equal(service.image, 'https://romansbuildingservices.com/gallery/full/romansstone_1572378831_2165593056404182319_2394650725.webp');
   assert.equal(service.brand.name, 'Romans Building Services');
   const business = renderSchema(schemas.LocalBusinessSchema).find(entry => [].concat(entry['@type']).includes('LocalBusiness'));
-  for (const field of ['address', 'geo', 'about', 'serviceType']) assert.equal(business[field], undefined);
+  for (const field of ['geo', 'about', 'serviceType']) assert.equal(business[field], undefined);
+  assert.equal(business.address.streetAddress, '51 Beaumaris St');
+  assert.equal(business.address.addressLocality, 'Enfield');
+  assert.equal(business.address.addressRegion, 'NSW');
+  assert.equal(business.address.postalCode, '2136');
+  assert.equal(business.address.addressCountry, 'AU');
+  assert.equal(business.hasMap, 'https://www.google.com/maps/search/?api=1&query=51+Beaumaris+St+Enfield+NSW+2136');
   assert.ok(business.knowsAbout.includes('Heritage restoration'));
   assert.ok(business.knowsAbout.some(entry => entry.name === 'Stonemasonry'));
   const [fallback] = renderSchema(schemas.ServiceSchema, { service: 'Masonry' });

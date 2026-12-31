@@ -29,7 +29,8 @@ test('reviewed standalone metadata stays useful and compact before rendering', (
     assert.match(description, /Sydney/);
   }
   const about = fs.readFileSync('src/pages/AboutPage.tsx', 'utf8');
-  assert.doesNotMatch(about, /based in The Slopes|Based in|Enfield/);
+  assert.doesNotMatch(about, /based in The Slopes|The Slopes|2756/);
+  assert.match(about, /51 Beaumaris St, Enfield NSW 2136/);
 });
 
 test('reported description-length warnings are addressed without changing canonical routes', { skip: !fs.existsSync('dist/areas/index.html') }, () => {
@@ -60,7 +61,7 @@ test('shared gallery navigation bypasses the old /projects redirect', () => {
   assert.match(fs.readFileSync('netlify.toml', 'utf8'), /from = "\/projects"/);
 });
 
-test('structured data uses valid property types and keeps service area identity private', { skip: !fs.existsSync('dist/areas/index.html') }, () => {
+test('structured data uses valid property types and publishes the Enfield address', { skip: !fs.existsSync('dist/areas/index.html') }, () => {
   for (const route of ['', 'suburbs/newtown', 'services/remedial-building']) {
     const dom = readRoute(route);
     const schema = [...dom.window.document.querySelectorAll('script[type="application/ld+json"]')].flatMap(s => JSON.parse(s.textContent));
@@ -68,7 +69,10 @@ test('structured data uses valid property types and keeps service area identity 
       if (!value || typeof value !== 'object') return;
       const types = [].concat(value['@type'] || []);
       if (types.includes('LocalBusiness')) {
-        for (const prop of ['serviceType', 'about', 'address', 'geo']) assert.equal(value[prop], undefined, `${route}: ${prop}`);
+        for (const prop of ['serviceType', 'about', 'geo']) assert.equal(value[prop], undefined, `${route}: ${prop}`);
+        assert.equal(value.address.streetAddress, '51 Beaumaris St', route);
+        assert.equal(value.address.addressLocality, 'Enfield', route);
+        assert.equal(value.address.postalCode, '2136', route);
       }
       if (types.includes('ServiceChannel')) assert.equal(value.servicePhone['@type'], 'ContactPoint');
       if (types.includes('Offer')) assert.equal(value.availability, undefined, route);

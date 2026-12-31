@@ -166,9 +166,13 @@ export const Footer = () => {
                   romanspropertyservices@gmail.com
                 </a>
               </li>
-              <li className="flex items-center gap-3 font-body text-sm text-white/40">
-                <MapPin className="w-4 h-4 flex-shrink-0" />
-                Serving the Sydney CBD, the Inner West and across Sydney. Monday to Saturday, 9am to 5pm.
+              <li className="flex items-start gap-3 font-body text-sm text-white/40">
+                <MapPin className="w-4 h-4 flex-shrink-0 mt-0.5" />
+                <span>
+                  51 Beaumaris St, Enfield NSW 2136
+                  <span className="block">Inner West base. Serving the Sydney CBD, the Inner West and across Sydney.</span>
+                  <span className="block">Monday to Saturday, 9am to 5pm.</span>
+                </span>
               </li>
               <li>
                 <a

@@ -70,7 +70,7 @@ export default function RepairQuotesPage() {
  <ol><li>The exact area and elements being repaired</li><li>The proposed method and materials</li><li>Access, protection and any temporary support</li><li>What is retained, repaired and replaced</li><li>Exclusions and any separate specialist work</li><li>How newly discovered defects or changes will be discussed</li><li>Price, applicable taxes, payment terms and the basis for scheduling</li></ol>
  <p>If two quotes differ substantially, check whether they include the same work. Ask about the difference before assuming they are equivalent.</p>
  <h2>Planning a repair locally?</h2>
- <p>For an enquiry in North Richmond, Richmond, Kurmond, Kurrajong, Windsor, The Slopes, Penrith or Blacktown, include your suburb so we can discuss the job and practical next steps.</p>
+ <p>For an enquiry in North Richmond, Richmond, Kurmond, Kurrajong, Windsor, Penrith or Blacktown, include your suburb so we can discuss the job and practical next steps. Romans is based at 51 Beaumaris St, Enfield NSW 2136 in the Inner West and serves these Hawkesbury and Western Sydney areas.</p>
  <p>Romans Building Services works on brick, stone, sandstone, block and concrete repairs. Send a wide photograph, a close photograph and a brief description of the problem. We can discuss whether the next step is a site assessment or advice from another specialist before a repair is scoped.</p>
  <p><Link to="/contact">Discuss your repair with Romans</Link>, or call <a href="tel:+61414922276">Minas on 0414 922 276</a>.</p>
  <p><em>This guide provides general information. It does not replace an assessment of your building or property-specific engineering or heritage advice.</em></p>

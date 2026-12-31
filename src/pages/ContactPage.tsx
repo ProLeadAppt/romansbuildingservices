@@ -41,7 +41,7 @@ export default function ContactPage() {
     <>
       <SEO
         title="Contact Romans | Sydney CBD, Inner West & Greater Sydney"
-        description="Call Minas on 0414 922 276 to discuss masonry repairs, heritage restoration or remedial work in the Sydney CBD, Inner West and across Sydney."
+        description="Call Minas on 0414 922 276 to discuss masonry repairs from 51 Beaumaris St, Enfield NSW 2136, serving the Sydney CBD, Inner West and across Sydney."
         canonical="/contact"
       />
       <ContactPageSchema />
@@ -121,10 +121,18 @@ export default function ContactPage() {
                   <div className="flex items-center gap-3 mb-3">
                     <MapPin className="w-5 h-5 text-navy" />
                     <span className="text-text-muted font-semibold text-sm uppercase tracking-wide">
-                      Service Area
+                      Address
                     </span>
                   </div>
-                  <p className="text-text-primary font-semibold">Sydney CBD, the Inner West and across Sydney</p>
+                  <p className="text-text-primary font-semibold">51 Beaumaris St, Enfield NSW 2136</p>
+                  <p className="text-text-muted text-sm mt-2">Based in the Inner West. Serving the Sydney CBD, the Inner West and across Sydney.</p>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=51+Beaumaris+St+Enfield+NSW+2136"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center mt-3 text-navy hover:text-navy-light transition-colors font-semibold underline">
+                    View Enfield address on a map
+                  </a>
                 </div>
 
                 <div className="bg-bg-light rounded-lg p-6">

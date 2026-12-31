@@ -12,17 +12,23 @@ for (const path of ['/contact/', '/about/', '/areas/', '/areas/hawkesbury-wester
   test(`locality-only relocation renders ${path}`, async ({ page }) => {
     await page.goto(path);
     await expect(page.locator('main h1')).toHaveCount(1);
-    await expect(page.locator('footer')).toContainText('The Slopes, NSW');
-    if (path === '/contact/') await expect(page.locator('main')).toContainText('Monday to Saturday, 9am to 5pm');
+    await expect(page.locator('footer')).toContainText('51 Beaumaris St, Enfield NSW 2136');
+    if (path === '/contact/') {
+      await expect(page.locator('main')).toContainText('Monday to Saturday, 9am to 5pm');
+      await expect(page.locator('main')).toContainText('51 Beaumaris St, Enfield NSW 2136');
+    }
     const text = await page.locator('body').innerText();
-    expect(text).not.toMatch(/streetAddress|Strathfield.{0,12}2135|based in Strathfield|home base|\d+ minutes from|same-day/i);
+    expect(text).not.toMatch(/The Slopes|2756|Strathfield.{0,12}2135|based in Strathfield|home base|\d+ minutes from|same-day/i);
     const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
     expect(canonical).toBe(`https://romansbuildingservices.com${path}`);
     const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
     expect(schemas.length).toBeGreaterThan(0);
     for (const schema of schemas) {
       JSON.parse(schema);
-      expect(schema).not.toMatch(/-33\.8796|151\.0942|streetAddress|"postalCode":"2135"/);
+      expect(schema).not.toMatch(/-33\.8796|151\.0942|"postalCode":"2135"|The Slopes|2756/);
+      if (schema.includes('LocalBusiness') || schema.includes('"streetAddress"')) {
+        expect(schema).toMatch(/51 Beaumaris St/);
+      }
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBeTruthy();
   });

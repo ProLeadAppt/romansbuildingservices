@@ -12,9 +12,10 @@ const { featuredGuides } = evaluate('src/data/adviceGuides.ts', 'featuredGuides'
 const areas = areaGuides.map((area) => ({ type: 'area', title: area.name, description: area.description, href: area.href, keywords: area.places }));
 
 test('confirmed local coverage is discoverable through its existing regional guide', () => {
-  for (const query of ['North Richmond', 'Richmond', 'Kurmond', 'Kurrajong', 'Penrith', 'Windsor', 'Blacktown', 'The Slopes']) {
+  for (const query of ['North Richmond', 'Richmond', 'Kurmond', 'Kurrajong', 'Penrith', 'Windsor', 'Blacktown']) {
     assert.ok(searchSite(areas, query).results.some((result) => result.href === '/areas/hawkesbury-western-sydney'), query);
   }
+  assert.ok(searchSite(areas, 'Enfield').results.some((result) => result.href === '/areas/inner-west'));
   assert.equal(areas.length, 7);
   assert.ok(areas.every((area) => area.href.startsWith('/areas/')), 'Do not invent thin suburb landing pages');
 });
