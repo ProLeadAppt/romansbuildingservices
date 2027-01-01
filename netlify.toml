@@ -12,6 +12,11 @@
   # Cache Chrome between builds in Netlify's persistent cache dir.
   PUPPETEER_CACHE_DIR = "/opt/build/cache/puppeteer"
 
+# Keep hashed JS/CSS from recent production deploys so old tabs and crawlers
+# can still load them. See docs/asset-retention.md.
+[[plugins]]
+  package = "./netlify/plugins/retain-assets"
+
 [[redirects]]
   from = "/case-studies/heritage-sandstone-seawall-vaucluse"
   to = "/case-studies/heritage-sandstone-seawall-mosman/"
@@ -129,6 +134,13 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Production builds fetch this file to restore still-retained hashed assets.
+[[headers]]
+  for = "/asset-history.json"
+  [headers.values]
+    Content-Type = "application/json; charset=utf-8"
+    Cache-Control = "public, max-age=0, must-revalidate"
 
 # Make answer-engine knowledge files fast, explicit and crawlable.
 [[headers]]
