@@ -10,6 +10,19 @@ const QuoteSurveyModal = lazy(() => import('@/components/quote').then((m) => ({ 
 import SinglePageApp from './pages/SinglePageApp'
 import './index.css'
 
+const PRELOAD_RELOAD_KEY = 'vite-preload-reload'
+
+window.addEventListener('vite:preloadError', (event) => {
+  event.preventDefault()
+  try {
+    if (sessionStorage.getItem(PRELOAD_RELOAD_KEY)) return
+    sessionStorage.setItem(PRELOAD_RELOAD_KEY, '1')
+  } catch {
+    return
+  }
+  window.location.reload()
+})
+
 function ConversionClickTracking() {
   useEffect(() => {
     const trackPhoneClick = (event: MouseEvent) => {
